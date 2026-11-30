@@ -1,0 +1,42 @@
+src/dashboard/apigateway/apigateway/biz/skill/writer.py
+  s_831d536b4ef050::t_a8e0f0f9c18ebf 121-139,147-173,180,190,196,200,202,204-206,212,214,219-222,228-230,239
+src/dashboard/apigateway/apigateway/biz/skill/package.py
+  s_831d536b4ef050::t_ac0905e7df2289 18-19,40,136-145,152,194-195,202-203,223-228,232-233,240
+  s_831d536b4ef050::t_3d16e18cab572e 229-231
+src/dashboard/apigateway/apigateway/biz/skill/syncer.py
+  s_831d536b4ef050::t_60e001da648c3a 111-112
+  s_831d536b4ef050::t_4f403057308430 18,23,31,37-43,100-110,113-137,183-185,218-269
+src/dashboard/apigateway/apigateway/biz/skill/constants.py
+  s_831d536b4ef050::t_753bdb0d24353d 38-46
+src/dashboard/apigateway/apigateway/apps/skill/management/commands/sync_platform_skills.py
+  s_831d536b4ef050::t_9793e328b9d301 27,30,52,54,63-68,73,83-87,90-100,102
+src/dashboard/apigateway/apigateway/biz/skill/bundle.py
+  s_831d536b4ef050::t_3c99abd2f0ab4f 1-28,30-106,108-134,136-148,150-179,181-228
+  s_831d536b4ef050::t_02dc7c6cc1d5b2 29,135,149,180
+  s_831d536b4ef050::t_2f4520096424aa 107
+src/dashboard/apigateway/apigateway/tests/apps/skill/management/commands/test_sync_platform_skills.py
+  s_831d536b4ef050::t_282e97bd9839df 68-74,82-83,109-114,134-135,137
+  s_831d536b4ef050::t_f552571f8d845f 67
+src/dashboard/apigateway/apigateway/biz/skill/__init__.py
+  s_831d536b4ef050::t_109efbc887369b 19,24,31,56
+src/dashboard/apigateway/apigateway/biz/skill/portable/declaration.py
+  s_831d536b4ef050::t_08d8b466a9c372 29,273-275,534-536,556-560,569-571,612-620,622
+src/dashboard/apigateway/apigateway/apps/skill/models.py
+  s_831d536b4ef050::t_29297118063a33 137-138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a88d7c6a050f2ff090d3be237e14e44837da6c52",
+  "prompts": {},
+  "sessions": {
+    "s_831d536b4ef050": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "67bb43bb-2263-46a1-8889-6241cd9e7bc1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

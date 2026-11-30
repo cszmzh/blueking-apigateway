@@ -1,0 +1,27 @@
+src/dashboard/apigateway/apigateway/biz/skill/AGENTS.md
+  s_831d536b4ef050::t_819801d2e7dafd 7-10,14-16,20-32,34
+  s_831d536b4ef050::t_a7da6d339b5b27 257-264
+  s_831d536b4ef050::t_4c7756f12bc0b6 48-54
+  s_831d536b4ef050::t_17a52bb9646e0f 35
+  s_831d536b4ef050::t_9ff971832234cf 72-87
+src/dashboard/apigateway/apigateway/data/AGENTS.md
+  s_831d536b4ef050::t_8a262fd6cf7882 7-11
+docs/ddd-ubiquitous-language.md
+  s_831d536b4ef050::t_afe4c614f8b76f 202-203
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e0aa4422d14326e788a337affc1fb2b9bfdaa654",
+  "prompts": {},
+  "sessions": {
+    "s_831d536b4ef050": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "67bb43bb-2263-46a1-8889-6241cd9e7bc1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

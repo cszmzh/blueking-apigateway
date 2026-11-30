@@ -1,0 +1,23 @@
+src/dashboard/apigateway/apigateway/tests/apis/v2/open/test_views.py
+  s_831d536b4ef050::t_3c53ca4a898c92 1652-1670,1672-1694
+  s_831d536b4ef050::t_53f96542c6cfce 1671
+  s_831d536b4ef050::t_29e3e18964bd80 27
+src/dashboard/apigateway/apigateway/apis/v2/open/serializers.py
+  s_831d536b4ef050::t_a885579a5aa1a8 653
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "40a6826b24144c51e2b6c8949353d4531c411e24",
+  "prompts": {},
+  "sessions": {
+    "s_831d536b4ef050": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "67bb43bb-2263-46a1-8889-6241cd9e7bc1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

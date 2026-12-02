@@ -1,0 +1,55 @@
+src/dashboard/apigateway/apigateway/biz/skill/generator/resource.py
+  s_821e76a52b88c7::t_a9820b9f47558f 169-170
+src/dashboard/apigateway/apigateway/tests/apps/skill/management/commands/test_sync_platform_skills.py
+  s_53f9f89cf39279::t_4f205606954736 116-123
+src/dashboard/apigateway/apigateway/biz/skill/bundle.py
+  s_53f9f89cf39279::t_3a79303a18119f 99
+  s_53f9f89cf39279::t_7ef29d206b0caf 40
+  s_53f9f89cf39279::t_48f577a63c3407 115
+  s_53f9f89cf39279::t_f7a454124631d3 209-210,216-219
+src/dashboard/apigateway/apigateway/data/skill/bundles/bk-apigateway-skill-creator/SKILL.md
+  s_53f9f89cf39279::t_9491c80d97d592 276
+src/dashboard/apigateway/apigateway/biz/skill/AGENTS.md
+  s_821e76a52b88c7::t_c53a988de73643 80-82
+src/dashboard/apigateway/apigateway/apps/skill/management/commands/sync_platform_skills.py
+  s_53f9f89cf39279::t_58f5de32b99a21 84-94
+src/dashboard/apigateway/apigateway/locale/en/LC_MESSAGES/django.po
+  s_53f9f89cf39279::t_e3b8992dbdbc70 4022-4071
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_package.py
+  s_821e76a52b88c7::t_d670ff6f8e6690 88-95,98,106-107,110
+src/dashboard/apigateway/apigateway/biz/skill/generator/renderer.py
+  s_53f9f89cf39279::t_804a651040799b 67
+src/dashboard/apigateway/apigateway/tests/biz/skill/generator/test_constants.py
+  s_821e76a52b88c7::t_3c5b3b5efb8aa3 60-77
+  s_821e76a52b88c7::t_254154ffc9a5a3 18,24,28,32
+src/dashboard/apigateway/apigateway/biz/skill/package.py
+  s_821e76a52b88c7::t_4814c0d5f1d552 136-137,139-141,143-145
+  s_821e76a52b88c7::t_b9faf8bc87ab14 225
+  s_821e76a52b88c7::t_25b32defa5ada0 222-223
+src/dashboard/apigateway/apigateway/biz/skill/generator/declaration.py
+  s_53f9f89cf39279::t_e34c508949a57e 609-612,615,618-619
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "49a81a30dce1fbcb8559a048b494052c47b4c72c",
+  "prompts": {},
+  "sessions": {
+    "s_53f9f89cf39279": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "feff8758-e522-468a-9e17-d07595e7ff11",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    },
+    "s_821e76a52b88c7": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "eb65ebe7-19cb-4914-91a4-39c22924e137",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

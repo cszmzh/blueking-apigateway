@@ -1,0 +1,35 @@
+src/dashboard/apigateway/apigateway/biz/skill/generator/constants.py
+  s_821e76a52b88c7::t_e43a24f9dfe4e1 20
+  s_821e76a52b88c7::t_1899b5ce184fe0 39
+src/dashboard/apigateway/apigateway/biz/skill/resource_loader.py
+  s_821e76a52b88c7::t_7cef112553b4d8 79
+src/dashboard/apigateway/apigateway/locale/en/LC_MESSAGES/django.po
+  s_821e76a52b88c7::t_2a7e79a1bb2afb 3973-3976
+src/dashboard/apigateway/apigateway/tests/biz/skill/generator/test_constants.py
+  s_821e76a52b88c7::t_685f738f6dc2ea 39
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_resource_loader.py
+  s_821e76a52b88c7::t_524d551571ce35 295-297,299
+src/dashboard/apigateway/apigateway/data/skill/bundles/bk-apigateway-skill-creator/SKILL.md
+  s_821e76a52b88c7::t_759034f2d31bed 105
+src/dashboard/apigateway/apigateway/biz/skill/generator/resource.py
+  s_821e76a52b88c7::t_8714b74b317285 200-201
+  s_821e76a52b88c7::t_1760bb5eeec55b 210,212-213
+  s_821e76a52b88c7::t_ea9e3ff40c1fef 20
+  s_821e76a52b88c7::t_adfbfeea47dff3 32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "07e44c11b8585ffa84ef62f6f3e51068f3c49c05",
+  "prompts": {},
+  "sessions": {
+    "s_821e76a52b88c7": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "eb65ebe7-19cb-4914-91a4-39c22924e137",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+src/dashboard/apigateway/apigateway/data/apigw-definitions/bk-apigateway-definition.yaml
+  s_e502e6aa8eaa24::t_02e813f54e8d26 42
+  s_e502e6aa8eaa24::t_22540f73dc034c 54
+  s_e502e6aa8eaa24::t_1cf6772494bdf3 48
+src/dashboard/apigateway/apigateway/apis/v2/open/serializers.py
+  s_e502e6aa8eaa24::t_d41ba8c62a7d7e 293-295
+src/dashboard/apigateway/apigateway/apis/v2/open/views.py
+  s_e502e6aa8eaa24::t_e55b5168f2ba43 433-441
+  s_e502e6aa8eaa24::t_112d3ab1d8767e 444
+  s_e502e6aa8eaa24::t_97b6ee2900c799 442
+src/dashboard/apigateway/apigateway/data/apigw-definitions/bk-apigateway-resources.yaml
+  s_e502e6aa8eaa24::t_d3d9de644921c7 3433,3441-3442
+  s_e502e6aa8eaa24::t_2dff3b92d262d9 3503-3517,3526-3543,3550,3554,3603
+src/dashboard/apigateway/apigateway/tests/apis/v2/open/test_views.py
+  s_e502e6aa8eaa24::t_9b1be4c92e534a 27
+  s_e502e6aa8eaa24::t_44a1fd92b955d5 2313
+  s_e502e6aa8eaa24::t_785f1659aae876 2325,2327-2329,2335,2342,2349-2350,2352-2353,2380-2381
+  s_e502e6aa8eaa24::t_d28be7ce6423f4 2417
+  s_e502e6aa8eaa24::t_9cadeef75a6d05 2278
+  s_e502e6aa8eaa24::t_658ddae1bcd335 2301,2333,2351,2399,2415
+  s_e502e6aa8eaa24::t_624c5007f92886 2224-2277,2279-2281
+  s_e502e6aa8eaa24::t_a3018acc54316c 2343-2348,2354-2379,2382-2385
+  s_e502e6aa8eaa24::t_4ff97cda2144f6 2212-2223,2282-2283,2285-2287,2295-2300,2302,2304-2309,2311,2317,2324,2326,2330-2332,2334,2336-2341,2386-2398,2400-2414,2416,2418-2432
+  s_e502e6aa8eaa24::t_a2f04f1365ae9a 2284
+  s_e502e6aa8eaa24::t_568bdea250e33d 38
+  s_e502e6aa8eaa24::t_715074a13a7c65 2211
+  s_e502e6aa8eaa24::t_87ab8e216aece4 2288-2294,2303,2310,2312,2314-2316,2318-2323
+src/dashboard/apigateway/apigateway/data/apidocs/zh/v2_open_list_mcp_server.md
+  s_e502e6aa8eaa24::t_70229feb2e3391 88
+  s_e502e6aa8eaa24::t_5bddce122646ad 3-5
+  s_e502e6aa8eaa24::t_48c972268871a8 35
+  s_e502e6aa8eaa24::t_6fd6e2e2ea3c8e 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "452afde268a9806db13a3761d29fc4fa9330b5cd",
+  "prompts": {},
+  "sessions": {
+    "s_e502e6aa8eaa24": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "a5b56493-3fc2-4b2e-9d55-e4d18b719960",
+        "model": "grok-4.7"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

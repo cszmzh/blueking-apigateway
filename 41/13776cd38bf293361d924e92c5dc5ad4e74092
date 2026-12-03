@@ -1,0 +1,85 @@
+src/dashboard/apigateway/apigateway/apis/v2/open/serializers.py
+  s_c836e268f373ec::t_90dbe4e78345eb 44,878
+src/dashboard/apigateway/apigateway/biz/skill/AGENTS.md
+  s_c836e268f373ec::t_3475458fc969db 29
+  s_c836e268f373ec::t_3d6dfef8741806 32
+  s_c836e268f373ec::t_fb629d24a85303 54-57
+  s_c836e268f373ec::t_cb04fdea1859f4 78
+  s_c836e268f373ec::t_d008b770738e2e 79-86
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_bundle.py
+  s_c836e268f373ec::t_517db1bd26e6c3 25
+  s_c836e268f373ec::t_3e4afb5a4ffca4 127
+  s_c836e268f373ec::t_9800698f9c21ca 69,74-79
+  s_c836e268f373ec::t_7f0d97178179ec 67,72
+  s_c836e268f373ec::t_9331c176cd2a9b 88
+  s_c836e268f373ec::t_53534e92cd0bc8 105-107
+  s_c836e268f373ec::t_3f746bb8e94d14 154,159
+  s_c836e268f373ec::t_542b63b051383a 103-104,108-109
+  s_c836e268f373ec::t_e17ddb900ed1a4 162-165
+  s_c836e268f373ec::t_bc60a3ca5a8c6e 185,189,192
+src/dashboard/apigateway/apigateway/biz/skill/package.py
+  s_c836e268f373ec::t_f3d8a00cbffd05 217-218
+  s_c836e268f373ec::t_762d5bb9f3f87f 134-135,137,139-146
+  s_c836e268f373ec::t_d39f9735ab7477 188
+  s_c836e268f373ec::t_d8a114daa1ab9d 196
+docs/ddd-ubiquitous-language.md
+  s_c836e268f373ec::t_20dde320fc5c16 202
+src/dashboard/apigateway/apigateway/biz/skill/uploader.py
+  s_c836e268f373ec::t_9cb5f71e870fc4 229-232
+  s_c836e268f373ec::t_d9633b018b249f 122-126
+  s_c836e268f373ec::t_9c3b865c5fe260 282-285,287-290
+src/dashboard/apigateway/apigateway/biz/skill/writer.py
+  s_c836e268f373ec::t_5210544b1bf9e3 36
+  s_c836e268f373ec::t_74c71c5b6e4fad 218
+  s_c836e268f373ec::t_a558ba92ebcf16 176,179,185,189,191,193-195,201,205,209-210
+  s_c836e268f373ec::t_54c8373ed292d1 125-126
+  s_c836e268f373ec::t_76e0f8dd20e260 147
+src/dashboard/apigateway/apigateway/data/apidocs/zh/v2_open_check_skill_declaration.md
+  s_c836e268f373ec::t_2cdc47a93be3bc 15,23,63,79,89,102-104
+src/dashboard/apigateway/apigateway/biz/skill/constants.py
+  s_c836e268f373ec::t_af647a5e4df891 47
+src/dashboard/apigateway/apigateway/data/apigw-definitions/bk-apigateway-resources.yaml
+  s_c836e268f373ec::t_fae32624a148d3 4553
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_package.py
+  s_c836e268f373ec::t_24d0865e355888 36,89-90,93,95-96,103,106,112-114
+src/dashboard/apigateway/apigateway/tests/apis/v2/open/test_views.py
+  s_c836e268f373ec::t_90dbe4e78345eb 46,2430,2448
+  s_c836e268f373ec::t_c67e3def303adb 2411
+src/dashboard/apigateway/apigateway/apis/v2/open/views.py
+  s_c836e268f373ec::t_90dbe4e78345eb 1192
+src/dashboard/apigateway/apigateway/biz/skill/syncer.py
+  s_c836e268f373ec::t_92ca5abc2495e6 107,111
+  s_c836e268f373ec::t_de9437556b1db8 224
+  s_c836e268f373ec::t_55e05abc042403 228
+  s_c836e268f373ec::t_00cd8e8fba12f2 32
+  s_c836e268f373ec::t_ae5cc9d3eadc2a 120
+  s_c836e268f373ec::t_d950684796d3b9 237
+src/dashboard/apigateway/apigateway/biz/skill/bundle.py
+  s_c836e268f373ec::t_0cd2936343b075 20-21,28,44,57-61,70
+  s_c836e268f373ec::t_ddfc258de86f35 24,33-34
+  s_c836e268f373ec::t_808b6801a913f6 43,47-48,53,62-65,67-69
+src/dashboard/apigateway/apigateway/tests/apps/skill/management/commands/test_sync_platform_skill_bundles.py
+  s_c836e268f373ec::t_3b15403558d96b 56
+  s_c836e268f373ec::t_e6e0d5fd0d3be0 35
+  s_c836e268f373ec::t_c21abf12bbbf61 48-49
+  s_c836e268f373ec::t_3f4f958e0c74f1 65
+src/dashboard/apigateway/apigateway/data/skill/bundles/bk-apigateway-skill-creator/SKILL.md
+  s_c836e268f373ec::t_25eb5a91f98a57 41,59
+  s_c836e268f373ec::t_fae32624a148d3 269
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4113776cd38bf293361d924e92c5dc5ad4e74092",
+  "prompts": {},
+  "sessions": {
+    "s_c836e268f373ec": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "243c9d09-85dc-4444-9c60-b44ff01b5e4f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

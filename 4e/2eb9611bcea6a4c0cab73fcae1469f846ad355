@@ -1,0 +1,32 @@
+src/dashboard/apigateway/apigateway/apps/skill/models.py
+  s_c836e268f373ec::t_19951828e16f68 117-121
+docs/ddd-ubiquitous-language.md
+  s_c836e268f373ec::t_33d4ba0e84d1c4 198
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_uploader.py
+  s_c836e268f373ec::t_f23fafe925754e 158
+  s_c836e268f373ec::t_b01d54dd3dcab5 57,66
+src/dashboard/apigateway/apigateway/apis/web/skill/views.py
+  s_c836e268f373ec::t_b01d54dd3dcab5 85
+src/dashboard/apigateway/apigateway/biz/skill/uploader.py
+  s_c836e268f373ec::t_355b1243830838 20,59-60,85,124,152,160-161,185,191-192,195,202,205-206,208,213-214,235-236,238,240,285
+src/dashboard/apigateway/apigateway/biz/skill/AGENTS.md
+  s_c836e268f373ec::t_39907d7ddc1a9d 177-180
+src/dashboard/apigateway/apigateway/biz/skill/writer.py
+  s_c836e268f373ec::t_76dd93d2e92563 264,266-267
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4e2eb9611bcea6a4c0cab73fcae1469f846ad355",
+  "prompts": {},
+  "sessions": {
+    "s_c836e268f373ec": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "243c9d09-85dc-4444-9c60-b44ff01b5e4f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

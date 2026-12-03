@@ -1,0 +1,20 @@
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_shipped_declarations.py
+  s_e4ff68f06383fb::t_66e703bda3850d 20-21
+  s_e4ff68f06383fb::t_38e7da6748df98 41-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4a56c6d6e7d3f679d31232f00b597b2d465e6393",
+  "prompts": {},
+  "sessions": {
+    "s_e4ff68f06383fb": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "3a23b2d4-de7b-4e94-8afa-32ed2a84bc66",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

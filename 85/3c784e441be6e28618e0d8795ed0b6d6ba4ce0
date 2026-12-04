@@ -1,0 +1,23 @@
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_archive.py
+  s_4db7459e9d8c21::t_e4d564948350cd 81-82
+  s_4db7459e9d8c21::t_636e8a3b262d4c 25
+src/dashboard/apigateway/apigateway/biz/skill/constants.py
+  s_4db7459e9d8c21::t_cb65b6df40c5ab 54
+  s_4db7459e9d8c21::t_0c6fa5109ee77a 53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "853c784e441be6e28618e0d8795ed0b6d6ba4ce0",
+  "prompts": {},
+  "sessions": {
+    "s_4db7459e9d8c21": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "102fa4c5-e74e-4086-98a9-1255d4e8d8c2",
+        "model": "grok-4.7"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

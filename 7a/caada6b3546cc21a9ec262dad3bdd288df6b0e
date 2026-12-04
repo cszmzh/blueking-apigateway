@@ -1,0 +1,67 @@
+src/dashboard/apigateway/apigateway/apps/skill/management/commands/sync_platform_skill_bundles.py
+  s_93424040f386e5::t_55017fc9b27be3 20,24-30,60-62,70-77,89
+src/dashboard/apigateway/apigateway/biz/skill/syncer.py
+  s_93424040f386e5::t_b237c3e30e7632 18-21,41,44,64-65,68,73,77,85,88,93,99,101-102,108-109,111,116,119-120,123,127,129-130,136-171,191,197,200-201,238,241-242,244,254,256-263
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_syncer.py
+  s_93424040f386e5::t_1edfd56f97597b 336
+  s_93424040f386e5::t_4344350f4885e2 273,275-278,280,282-288,290-291,294-297,299-309
+  s_93424040f386e5::t_7e5415ccdb9ad9 361
+  s_93424040f386e5::t_583f90ba7b875e 25,27
+  s_93424040f386e5::t_bc9a4cc472e74b 83-85
+src/dashboard/apigateway/apigateway/data/skill/bundles/bk-apigateway-skill-creator/SKILL.md
+  s_c5a46bf091445b::t_1c414044f47c2e 83,87-88
+src/dashboard/apigateway/apigateway/biz/skill/writer.py
+  s_93424040f386e5::t_3d02b943f8e299 146-155
+src/dashboard/apigateway/apigateway/apps/skill/management/commands/sync_platform_skill_declarations.py
+  s_93424040f386e5::t_25b81749d1b4f6 20,25-31,77-79,91-98,110
+src/dashboard/apigateway/apigateway/tests/apps/skill/management/commands/test_sync_platform_skill_declarations.py
+  s_93424040f386e5::t_292498babd367a 101-111,115-119
+  s_93424040f386e5::t_2cacbddbbf6690 112-114
+  s_93424040f386e5::t_6dc996eb575ee2 95-97
+src/dashboard/apigateway/apigateway/tests/apps/skill/management/commands/test_sync_platform_skill_bundles.py
+  s_93424040f386e5::t_ca31e2d1ab8746 75-77
+  s_93424040f386e5::t_3c6fa1b8afb0fd 78,81-90,94-101
+  s_93424040f386e5::t_d8b2580d6aa344 91-93
+  s_93424040f386e5::t_8274453ba1f0a4 102-103
+  s_93424040f386e5::t_c53136983cb1f6 79-80
+src/dashboard/apigateway/apigateway/biz/skill/__init__.py
+  s_93424040f386e5::t_0318a16b523f18 29-35
+  s_93424040f386e5::t_918a1063e12cf8 73
+  s_93424040f386e5::t_618c7b69fa9f90 56,63-64
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_bundle.py
+  s_93424040f386e5::t_d4b072821dab95 161
+  s_93424040f386e5::t_19dc6324304a2c 155,159,162
+  s_93424040f386e5::t_a5248992f06623 23-29,36-40
+  s_93424040f386e5::t_d85848b069aa97 164-167,169-170
+  s_93424040f386e5::t_09ebe64162025e 42
+  s_93424040f386e5::t_ff538c807a2b83 41,160,163
+src/dashboard/apigateway/apigateway/biz/skill/AGENTS.md
+  s_93424040f386e5::t_e0acb9ec2de01d 13-16
+  s_93424040f386e5::t_9c449cef8df031 17
+  s_93424040f386e5::t_fa91076f96bd40 173
+  s_93424040f386e5::t_b5cb9ec479e5f0 35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7acaada6b3546cc21a9ec262dad3bdd288df6b0e",
+  "prompts": {},
+  "sessions": {
+    "s_93424040f386e5": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "e2afe2c3-5ee6-430d-8156-331849cbd754",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    },
+    "s_c5a46bf091445b": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d4b48495-c7a3-47fd-b86a-48fd6e8ba83c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

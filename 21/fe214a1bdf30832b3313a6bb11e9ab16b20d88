@@ -1,0 +1,76 @@
+src/dashboard/apigateway/apigateway/data/apidocs/zh/v2_open_list_skills.md
+  s_afe3f8144875a5::t_88b1ff40863cf6 3
+  s_afe3f8144875a5::t_b0d788ca3bb8d9 1-2,4-81
+src/dashboard/apigateway/apigateway/data/apidocs/zh/v2_open_download_skill.md
+  s_afe3f8144875a5::t_4dde9eca9e830d 1-2,4-77
+  s_afe3f8144875a5::t_174eb30ba3735e 3
+test/cases/dashboard/03-v2-native/plan.js
+  s_afe3f8144875a5::t_9aba7307c4e500 236-259
+test/cases/dashboard/01-open-api/02-v2-open/20-skill-download.bru
+  s_afe3f8144875a5::t_ad386a81e8fbd7 2-4
+  s_afe3f8144875a5::t_908692a8b67055 14
+  s_afe3f8144875a5::t_9d20929e10a274 1
+  s_afe3f8144875a5::t_42fa6582953c23 5-7,11-13
+  s_afe3f8144875a5::t_69268eb4da81cc 15-17
+src/dashboard/apigateway/apigateway/tests/apis/v2/open/test_views.py
+  s_afe3f8144875a5::t_4b4aa2966d5e1f 2912,2914-2918,2921,2925
+  s_afe3f8144875a5::t_991d3b5fc6bd55 2767-2870,2872-2911,2913,2919-2920,2922-2924,2926-2954
+  s_afe3f8144875a5::t_fd086e88d83f03 49-50,52-59,62
+  s_afe3f8144875a5::t_574b47c80a5224 19,21
+  s_afe3f8144875a5::t_bc11b9ef93fcf1 2871
+src/dashboard/apigateway/apigateway/data/apidocs/en/v2_open_list_skills.md
+  s_afe3f8144875a5::t_4e3aab02c4c5f0 1-2,4-81
+  s_afe3f8144875a5::t_834abf885de61b 3
+src/dashboard/apigateway/apigateway/data/apigw-definitions/bk-apigateway-resources.yaml
+  s_afe3f8144875a5::t_62e53900fa1f12 4545-4728
+test/cases/dashboard/01-open-api/02-v2-open/19-skill-list.bru
+  s_afe3f8144875a5::t_8018573eef0ed6 37-44
+  s_afe3f8144875a5::t_a27f2ec601d885 2-4
+  s_afe3f8144875a5::t_ce64d61a98024e 14
+  s_afe3f8144875a5::t_ea78d4dab6fc25 1
+  s_afe3f8144875a5::t_6b947f049d3a52 5-7,11-13
+  s_afe3f8144875a5::t_f694a4ea09f817 15-17,34-36
+  s_afe3f8144875a5::t_f4c75ee10215bf 45
+src/dashboard/apigateway/apigateway/biz/skill/AGENTS.md
+  s_afe3f8144875a5::t_e89bb989d5a16e 23-26
+docs/ddd-ubiquitous-language.md
+  s_afe3f8144875a5::t_3a47622833c91c 211
+  s_afe3f8144875a5::t_010ae83102ce80 196
+src/dashboard/apigateway/apigateway/apis/v2/open/serializers.py
+  s_afe3f8144875a5::t_a432c313abc0f6 905-965,967-971
+  s_afe3f8144875a5::t_90c29477979fb3 966
+  s_afe3f8144875a5::t_ea8c5e3520de8f 41
+test/README.md
+  s_afe3f8144875a5::t_1b7c1881f7cf29 150
+  s_afe3f8144875a5::t_53628a8aca1340 152
+src/dashboard/apigateway/apigateway/data/apidocs/en/v2_open_download_skill.md
+  s_afe3f8144875a5::t_e7f951c5b8f229 1-2,4-54,56-77
+  s_afe3f8144875a5::t_cb2bc54b8a6456 55
+  s_afe3f8144875a5::t_e7ba7da7f24145 3
+src/dashboard/apigateway/apigateway/apis/v2/open/views.py
+  s_afe3f8144875a5::t_185fafa3d23abf 1212-1266
+  s_afe3f8144875a5::t_61c0aaf841f88f 81
+  s_afe3f8144875a5::t_d4f52c1c675a58 19
+  s_afe3f8144875a5::t_271eebca3019fb 56-61
+src/dashboard/apigateway/apigateway/apis/v2/open/urls.py
+  s_afe3f8144875a5::t_484d3f844290e5 173-174,181-185
+  s_afe3f8144875a5::t_24bc3abb24f2ec 186
+test/cases/dashboard/03-v2-native/requests.js
+  s_afe3f8144875a5::t_fbcda12b29f979 67-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "21fe214a1bdf30832b3313a6bb11e9ab16b20d88",
+  "prompts": {},
+  "sessions": {
+    "s_afe3f8144875a5": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ece6f212-5d59-4120-95a5-ab3fa248a8fb",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

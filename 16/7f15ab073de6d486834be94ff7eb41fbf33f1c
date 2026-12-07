@@ -1,0 +1,56 @@
+src/dashboard/apigateway/apigateway/tests/apis/v2/open/test_views.py
+  s_d3100bf2fc2796::t_27b93e8745cc1d 2459
+  s_d3100bf2fc2796::t_723beccc678a14 2432,2437-2439
+  s_d3100bf2fc2796::t_ea64d7af27b9a8 2409-2417,2419-2420
+src/dashboard/pyproject.toml
+  s_d3100bf2fc2796::t_7f90a3c476540d 324-325,491-492
+src/dashboard/apigateway/apigateway/biz/skill/AGENTS.md
+  s_d3100bf2fc2796::t_01488f78fe7fc3 34
+  s_d3100bf2fc2796::t_843ffc311d3c4f 192-196
+src/dashboard/apigateway/apigateway/apis/web/skill/views.py
+  s_d3100bf2fc2796::t_123045f1742838 74-76
+  s_d3100bf2fc2796::t_453189dc3141af 88
+src/dashboard/apigateway/apigateway/apis/v2/open/views.py
+  s_d3100bf2fc2796::t_f110d4ed021a96 78
+  s_d3100bf2fc2796::t_069f32e21820be 1176-1177,1179-1185,1197-1203,1205
+  s_d3100bf2fc2796::t_ca03ed609a7c84 32
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_uploader.py
+  s_d3100bf2fc2796::t_8a18825eec44d4 285-287
+  s_d3100bf2fc2796::t_c90eca09219929 57,77,79,232,234,253,264-265,294,298,302-303,306,308,312,316,321-322,324,337,341
+src/dashboard/apigateway/apigateway/data/apidocs/zh/v2_open_check_skill_declaration.md
+  s_d3100bf2fc2796::t_05869a9812d6b4 13-16,43,47-58,60-61,63,66-67,69,72-73,75,77-78,83,87-90,92-93,95,97-98,103,105,107-111,113-115,117,119-124,126,130-131
+src/dashboard/apigateway/apigateway/data/apigw-definitions/bk-apigateway-resources.yaml
+  s_d3100bf2fc2796::t_ea1e491f6faba0 4526
+src/dashboard/apigateway/apigateway/biz/skill/uploader.py
+  s_d3100bf2fc2796::t_19d83068edf32f 82
+  s_d3100bf2fc2796::t_7bea00d80e632b 118
+  s_d3100bf2fc2796::t_991e6d233b0589 20,22-23
+  s_d3100bf2fc2796::t_f953c8ca951991 149,157,162,165
+  s_d3100bf2fc2796::t_aaeb94c0525649 198,200-202
+  s_d3100bf2fc2796::t_a32f78c8ab85ce 309
+  s_d3100bf2fc2796::t_dcb6cd15b6f1cc 181
+  s_d3100bf2fc2796::t_9a0ac9ce7ec81f 111
+src/dashboard/apigateway/apigateway/data/skill/bundles/bk-apigateway-skill-creator/SKILL.md
+  s_d3100bf2fc2796::t_db150416500b1a 265,267-269
+src/dashboard/apigateway/apigateway/apis/v2/open/serializers.py
+  s_d3100bf2fc2796::t_6b1fbcecb9aaef 887-889,896,898-899
+src/dashboard/apigateway/apigateway/tests/apis/web/skill/test_views.py
+  s_d3100bf2fc2796::t_428e92ab490c6f 36
+  s_d3100bf2fc2796::t_901db9db1d2a46 135-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "167f15ab073de6d486834be94ff7eb41fbf33f1c",
+  "prompts": {},
+  "sessions": {
+    "s_d3100bf2fc2796": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ec4ffdf4-c3b5-4e92-998d-e9ed1e3b1db8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

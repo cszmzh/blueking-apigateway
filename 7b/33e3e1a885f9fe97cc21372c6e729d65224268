@@ -1,0 +1,38 @@
+src/dashboard/apigateway/apigateway/tests/apis/v2/open/test_views.py
+  s_b5f90c5c7a1ad9::t_e518f68e775452 2918
+src/dashboard/apigateway/apigateway/data/apidocs/zh/v2_open_download_skill.md
+  s_b5f90c5c7a1ad9::t_e89821c6f3293c 74-77
+  s_b5f90c5c7a1ad9::t_cd2b3d0b15a2a6 49
+src/dashboard/apigateway/apigateway/data/apidocs/en/v2_open_download_skill.md
+  s_b5f90c5c7a1ad9::t_c580f8a61a4a33 49
+  s_b5f90c5c7a1ad9::t_0f8a1c5047648a 74-77
+src/dashboard/apigateway/apigateway/apis/v2/open/views.py
+  s_b5f90c5c7a1ad9::t_63fd319e76de79 1259-1260
+src/dashboard/apigateway/apigateway/biz/skill/skill.py
+  s_b5f90c5c7a1ad9::t_b6627aaa7a32e9 280,282-294
+  s_b5f90c5c7a1ad9::t_4f624ff7fa43a4 18
+  s_b5f90c5c7a1ad9::t_490a8721c80c93 281
+  s_b5f90c5c7a1ad9::t_f7dff9cb788eb0 279
+src/dashboard/apigateway/apigateway/biz/skill/AGENTS.md
+  s_b5f90c5c7a1ad9::t_e9e726cdb93b6a 47
+  s_b5f90c5c7a1ad9::t_65c59794bc07aa 25-29
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_skill.py
+  s_b5f90c5c7a1ad9::t_951c7fb55fbec4 207-209,212
+  s_b5f90c5c7a1ad9::t_09dcd64aef188f 203-206,210-211,213-225
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7b33e3e1a885f9fe97cc21372c6e729d65224268",
+  "prompts": {},
+  "sessions": {
+    "s_b5f90c5c7a1ad9": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ba641e64-8984-4a2b-8fa5-c7c45254c4e3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+src/dashboard/apigateway/apigateway/data/skill/bundles/bk-apigateway-skill-creator/SKILL.md
+  s_3ab7eab52cc57e::t_6d0cef3e065a06 119
+  s_3ab7eab52cc57e::t_23a252317a853b 303
+src/dashboard/apigateway/apigateway/biz/skill/bundle.py
+  s_3ab7eab52cc57e::t_53134948585589 29
+  s_3ab7eab52cc57e::t_d26272906df194 70
+  s_3ab7eab52cc57e::t_d7c053967f90e9 87-100
+  s_3ab7eab52cc57e::t_ea3dd8b9781e37 51
+  s_3ab7eab52cc57e::t_12e88de46d4fcd 20-21
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_bundle.py
+  s_3ab7eab52cc57e::t_bd17abcc36056f 105-109
+src/dashboard/apigateway/apigateway/locale/en/LC_MESSAGES/django.po
+  s_3ab7eab52cc57e::t_20ba47d7b4bb8b 4042-4048
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ca4c7ee335d2fa299b6e3e280a7ee08f619d7122",
+  "prompts": {},
+  "sessions": {
+    "s_3ab7eab52cc57e": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "c5bee372-3742-4320-ade9-857322c1d7e6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

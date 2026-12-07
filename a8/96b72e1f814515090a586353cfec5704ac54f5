@@ -1,0 +1,1056 @@
+src/dashboard/apigateway/apigateway/biz/skill/renderer.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 135,140,317
+src/dashboard/apigateway/apigateway/biz/iam/__init__.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 34,63
+src/dashboard-front/src/views/resource-management/components/response-params/utils.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-368
+src/dashboard/apigateway/apigateway/tests/utils/test_stage_publish_lock.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-57
+src/dashboard-front/src/hooks/__tests__/use-mcp-permission.spec.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-377
+src/dashboard-front/src/layout/platform-tools/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 52,54-57,67-68,77-84,136-137,139,226
+src/dashboard/apigateway/apigateway/tests/apps/permission/management/commands/test_backfill_itsm_approver.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 28,35-72,79,83,103,111,131,135,160,168,173,176,199,207,217,233-308
+src/dashboard-front/src/utils/downloadFile.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 21-31,34,36-73
+src/dashboard/apigateway/apigateway/tests/controller/tasks/test_release.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19,23,29-46
+  s_6dbaffd81628dc::t_929b0aab712178 47-48
+src/dashboard/apigateway/apigateway/apis/open/esb/permission/serializers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 24
+test/cases/dashboard/03-v2-native/open-get-gateway-public-key.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-29
+src/dashboard-front/src/views/api-docs/components/SDKInstructionContent.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 57,101
+src/dashboard-front/src/views/home/__tests__/create-gateway-repo-auth.spec.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-729
+test/cases/dashboard/02-inner-api/24-delete-gateway.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-19,23-24
+test/cases/dashboard/03-v2-native/open-lookup-mcp-server-app-permission-apply-records.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-29
+test/cases/dashboard/01-open-api/03-mcp-server/03-app-streamable-http-tools-call.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 8,31-34,36-61
+src/dashboard/apigateway/apigateway/tests/biz/rbac/test_members.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-30
+src/dashboard/apigateway/apigateway/apis/v2/inner/serializers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 34,761-762,766-767
+src/dashboard/apigateway/apigateway/tests/biz/mcp_server/test_permission.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 20-21,28-29,38-213
+test/cases/apisix/08-plugins/024-configured-plugins/folder.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-4
+src/dashboard/apigateway/apigateway/tests/biz/iam/test_renewal.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-247
+src/dashboard/apigateway/apigateway/apps/data_plane/management/commands/unbind_gateways_from_data_plane.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 30
+test/cases/dashboard/01-open-api/02-v2-open/09-mcp-server-batch-query.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 25-45
+src/dashboard/apigateway/apigateway/apis/web/gateway/views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 35-40,56,246,372
+src/dashboard-front/src/views/agent/components/SkillBasicInfo.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-341
+src/dashboard-front/src/views/resource-management/settings/components/DeleteResourceConfirmDialog.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-384
+test/cases/apisix/08-plugins/020-bk-access-token-source/no-header.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-22
+test/cases/dashboard/02-inner-api/19-renew-esb-permission.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 26-30,32-33
+src/dashboard-front/src/views/mcp-server/skill/detail/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-306
+src/dashboard-front/src/locales/en.json
+  s_6dbaffd81628dc::t_4aaf34de98c83a 617,1162-1170,1493-1496,1687,2209,2831-3069
+src/dashboard-front/src/views/resource-management/settings/import/components/PendingResourceTable.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 45,100-103,106,108,112-115,138
+test/cases/dashboard/01-open-api/02-v2-open/16-tools-time-get-current-unix-timestamp.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-34
+src/dashboard-front/src/views/resource-management/versions/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 23,34,39
+src/dashboard/apigateway/apigateway/tests/conf/test_celery_conf.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 20-22,30-102
+  s_6dbaffd81628dc::t_c258d3220a7c91 103-104
+test/cases/apisix/08-plugins/024-configured-plugins/17-uri-blocker-miss.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-18
+src/dashboard-front/src/views/platform-tools/cli/components/AdvancedUsage.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 22,47,64,71
+src/dashboard/apigateway/apigateway/apis/open/stage/serializers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 25-26,33-35,417,419-420,476,478-479
+test/sync/plugin-e2e/resources.yaml
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-341
+src/dashboard-front/docs/dependencies.md
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-27
+src/dashboard-front/src/views/home/GatewayGuide.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 84,109
+test/README.md
+  s_6dbaffd81628dc::t_4aaf34de98c83a 12,19-20,23-25,30-34,37-38,41-43,47-52,59-60,72,78,80-102,110-156
+src/dashboard-front/src/views/resource-management/settings/components/__tests__/delete-resource-confirm-dialog.spec.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-256
+test/cases/dashboard/02-inner-api/25-list-oauth2-client-scope-resources-app-delegated.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-19,23-33
+src/dashboard/apigateway/apigateway/biz/rbac/members.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-25
+test/cases/dashboard/03-v2-native/chain.js
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-160
+src/dashboard/apigateway/apigateway/apis/web/serializers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 21
+src/dashboard/apigateway/apigateway/biz/skill/uploader.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 112,160,187-189
+  s_6dbaffd81628dc::t_5a5e07fedcc47d 111,159
+src/dashboard/apigateway/apigateway/apis/v2/open/views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 50,284-286,434-443,445,615
+src/dashboard/apigateway/apigateway/tests/lint/test_api_boundaries.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-115
+src/dashboard-front/src/views/agent/mcp-market/components/DefaultMdGuideSlider.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-51
+src/dashboard-front/.agents/skills/bkui-builder/SKILL.md
+  s_6dbaffd81628dc::t_4aaf34de98c83a 11
+src/dashboard/apigateway/apigateway/apis/open/resource_version/serializers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 24,39
+src/dashboard-front/AGENTS.md
+  s_6dbaffd81628dc::t_4aaf34de98c83a 3,5,7,9-16,18,20,22-26,28,30,32,35-45,48-91
+src/dashboard/apigateway/apigateway/tests/apis/web/mcp_server/test_serializers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 53-119,198,264,500,523,547,571
+src/dashboard-front/src/assets/bk_icon_font/style.css
+  s_6dbaffd81628dc::t_4aaf34de98c83a 875-877
+src/mcp-proxy/AGENTS.md
+  s_6dbaffd81628dc::t_4aaf34de98c83a 79-80,93-97
+test/cases/apisix/08-plugins/024-configured-plugins/02-breaker-open.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-19
+src/dashboard-front/src/views/home/CreateGateway.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 264,266-273,502-504,531,534-542,666-677,836-857,859-860,862-892,896-912,929-933,937,940-944,946-967,970-972,975-976,980-994,1008-1011,1023-1048,1124,1135,1137-1138
+src/dashboard-front/src/views/resource-management/settings/edit/components/Standard.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 147,149
+src/dashboard-front/src/views/mcp-server/skill/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-521
+src/dashboard-front/src/views/personal-workbench/common/constants.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19,21,23-24,29,33
+src/dashboard-front/src/stores/useEnv.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 48,138-139
+test/cases/dashboard/02-inner-api/12-list-mcp-server-permissions.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-19,23-29,32-46
+test/sync/run.sh
+  s_6dbaffd81628dc::t_4aaf34de98c83a 47-49
+test/cases/apisix/08-plugins/023-bk-oauth2-app-access/37-app-token-no-permission.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19
+test/cases/dashboard/03-v2-native/mcp-proxy-app-streamable-http-get.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-30
+src/dashboard/pyproject.toml
+  s_6dbaffd81628dc::t_6f98012e24e6bc 350,537
+  s_6dbaffd81628dc::t_4aaf34de98c83a 8-9,256-258,262,286-290,298-306,336-346,348,356,429,474-486,503,527-532,534
+src/mcp-proxy/pkg/mcp/mcp_test.go
+  s_6dbaffd81628dc::t_4aaf34de98c83a 72,107,134,178,218,277,302,328,347,378,397,434,474,527,604,663,730,769,811,877
+test/cases/dashboard/03-v2-native/inner-cancel-resource-permission-apply-record.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-29
+src/dashboard/apigateway/apigateway/biz/bk_itsm/__init__.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19,29-30
+test/cases/apisix/08-plugins/024-configured-plugins/08-response-rewrite.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-20
+test/cases/dashboard/02-inner-api/15-retrieve-mcp-server-permission-record.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 8,17-19,23-40,42-53
+src/dashboard/apigateway/apigateway/biz/skill/skill.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 52,82,312,421
+test/cases/apisix/08-plugins/024-configured-plugins/18-query-rewrite.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-22
+src/dashboard-front/src/views/resource-management/settings/import/components/ExcludedResourceTable.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 33,58-60,63
+src/dashboard-front/src/views/resource-management/components/request-params/components/ScalarParameterTable.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-519
+src/dashboard-front/src/constants/gateway-permission.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 67-68,139
+  s_6dbaffd81628dc::t_8a24fcfd07ce67 140-142
+src/dashboard-front/src/views/personal-workbench/my-handled/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 36
+src/dashboard-front/src/views/mcp-server/route.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 69,72-97
+src/dashboard/apigateway/apigateway/tests/apis/v2/open/test_views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 27,38,409-463,2212-2431
+  s_6dbaffd81628dc::t_382a9ddb3b9ee5 2432-2433
+docs/ddd-ubiquitous-language.md
+  s_6dbaffd81628dc::t_4aaf34de98c83a 173
+src/dashboard-front/src/views/agent/mcp-market/components/ApplyPermissionDialog.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-274
+test/cases/dashboard/03-v2-native/sync-resource-doc.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-29
+src/dashboard/apigateway/apigateway/tests/biz/bk_itsm/test_approver.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-222
+src/dashboard-front/src/views/personal-workbench/__tests__/approver-display.spec.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-72
+test/cases/dashboard/01-open-api/01-v2-sync/07-get-public-key.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-39
+test/cases/apisix/08-plugins/024-configured-plugins/20-user-quota-first.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-22
+test/cases/dashboard/02-inner-api/17-list-esb-components.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 8,17-19,23-28,30-42
+src/dashboard/apigateway/apigateway/service/release/validation.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 28,61,82,89,104,111,244-254,279
+test/cases/apisix/08-plugins/023-bk-oauth2-app-access/24-switch-off-app-token.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19
+src/dashboard/lint/openapi/config.yaml
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-21
+test/cases/dashboard/03-v2-native/native-dashboard-gateway-delete.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-25
+src/dashboard-front/src/views/agent/skill/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-475
+src/dashboard-front/src/views/resource-management/components/BackConfig.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 122,299
+src/dashboard-front/src/views/api-docs/components/DocSdkSection.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 113,197
+src/dashboard-front/src/components/mcp/mcp-server-toolbar/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 24,28,31,41-63,128-138,143-151,157,174-180,190-203,230-231,239-240,244-249,267-268
+src/dashboard/apigateway/apigateway/common/exceptions.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 21-23,30-33
+src/dashboard-front/src/views/resource-management/components/request-params/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-631
+src/dashboard-front/src/views/resource-management/settings/import/use-resource-preview-columns.tsx
+  s_6dbaffd81628dc::t_4aaf34de98c83a 22,27-37,44,46-53,56,60-119,121-172,174-186
+test/cases/dashboard/03-v2-native/inner-list-gateway-released-resources.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-33
+test/cases/dashboard/01-open-api/01-v2-sync/10-list-resource-versions.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 22-41
+src/dashboard/apigateway/apigateway/apis/web/mcp_server/views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 54,1354-1380,1387-1388
+src/dashboard/apigateway/apigateway/tests/biz/gateway/test_gateway.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 37,663
+src/dashboard-front/package.json
+  s_6dbaffd81628dc::t_4aaf34de98c83a 26
+src/dashboard-front/src/views/monitor-alarm/routes.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 31,43
+src/dashboard-front/src/utils/url.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 18-20
+test/cases/apisix/08-plugins/023-bk-oauth2-app-access/31-switch-off-personal-delegated-token.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19
+test/cases/dashboard/01-open-api/02-v2-open/11-mcp-server-permission-list.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-34
+test/cases/dashboard/01-open-api/03-mcp-server/04-user-streamable-http-initialize.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 8,35-37,40-58
+test/cases/dashboard/03-v2-native/integrations.js
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-314
+test/cases/dashboard/03-v2-native/native-sdk-download.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-33
+src/dashboard/apigateway/apigateway/apis/open/gateway/serializers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 25-26
+src/dashboard-front/src/views/basic-info/components/EditAPIDoc.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 54,182,209
+test/cases/apisix/08-plugins/024-configured-plugins/04-validation-reject-body.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-26
+test/cases/dashboard/02-inner-api/11-retrieve-app-permission-record.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 8,17-19,23-43,45-55
+test/cases/dashboard/03-v2-native/inner-lookup-mcp-servers.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-39
+src/dashboard/apigateway/apigateway/components/bkpaas.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 572,587
+test/cases/dashboard/02-inner-api/06-apply-gateway-permission.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 27-29,33-35,37-44
+test/cases/dashboard/03-v2-native/open-get-released-resources.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-32
+src/dashboard/apigateway/apigateway/apps/rbac/tasks.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19,29,72
+test/cases/dashboard/02-inner-api/05-list-gateway-permission-resources.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-19,23-31,34-44
+src/dashboard-front/src/utils/markdown.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 20,52-53
+src/dashboard/apigateway/apigateway/data/apidocs/zh/v2_open_list_mcp_server.md
+  s_6dbaffd81628dc::t_4aaf34de98c83a 3-5,14,35,88
+src/dashboard/apigateway/apigateway/tests/biz/bk_itsm/test_bk_itsm.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 20-21,24,149-150,167-169,197-198,223-225,372-453
+src/dashboard/apigateway/apigateway/tests/apis/v2/inner/test_mcp_permission_display_names.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-138
+src/dashboard-front/src/hooks/index.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 27-28
+src/dashboard-front/src/views/api-docs/components/DocDetailSideContent.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 96
+test/cases/dashboard/01-open-api/02-v2-open/05-gateway-resource-detail.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 18-20,22-30,32-37
+.pre-commit-config.yaml
+  s_6dbaffd81628dc::t_4aaf34de98c83a 15
+src/dashboard-front/src/utils/__tests__/download-file.spec.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-56
+test/cases/apisix/08-plugins/023-bk-oauth2-app-access/36-app-token-audience-mismatch.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19
+test/cases/apisix/08-plugins/024-configured-plugins/10-body-limit-at-boundary.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-22
+test/cases/collection.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-7
+test/cases/dashboard/03-v2-native/native-dashboard-audit.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-29
+src/dashboard/apigateway/apigateway/tests/biz/release/test_release.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 321,354,372
+src/dashboard-front/src/components/base/ag-overflow-tags/__tests__/ag-overflow-tags.browser.spec.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19,24-27,37,39-42,46-47,49-57,60,63-65,68-84
+src/dashboard/apigateway/apigateway/biz/stage/stage.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 27-28,121,246
+src/dashboard/apigateway/apigateway/apis/web/release/views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 50,206
+src/dashboard-front/src/views/basic-info/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 787,808,1039,1244
+src/dashboard/apigateway/apigateway/apis/v2/inner/serializers_esb.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 25
+src/dashboard/apigateway/apigateway/tests/biz/gateway/test_members.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 18-19,21-23,36,42,160-369,643-718
+src/dashboard-front/src/components/ai/ai-chat-slider/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 59,90
+.gitignore
+  s_6dbaffd81628dc::t_4aaf34de98c83a 39-44
+src/dashboard-front/src/views/resource-management/components/response-params/components/ResponseParameterTable.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-579
+src/dashboard-front/src/views/resource-management/components/response-params/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-650
+test/cases/dashboard/01-open-api/01-v2-sync/05-create-resource-version.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 25-37
+test/cases/dashboard/03-v2-native/mcp-proxy-user-streamable-http-get.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-30
+src/dashboard/apigateway/apigateway/tests/apis/open/resource_version/test_views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 134
+src/dashboard/.dockerignore
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-12
+src/dashboard/apigateway/apigateway/tests/apis/web/resource/test_views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 33,634-669,1575-1649
+src/dashboard-front/src/views/mcp-server/components/ServerTools.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 269-271,297
+src/dashboard-front/src/assets/bk_icon_font/iconcool.js
+  s_6dbaffd81628dc::t_4aaf34de98c83a 2
+src/dashboard/apigateway/apigateway/apis/web/mcp_marketplace/serializers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 23
+test/cases/dashboard/03-v2-native/native-data-plane-call.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-32
+src/dashboard/apigateway/apigateway/biz/gateway/members.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 22,36,41-43,85-98,145,156,252-254,270-271,282-284,289-303
+test/cases/dashboard/01-open-api/01-v2-sync/06-release.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 26-50
+src/dashboard/apigateway/apigateway/tests/lint/test_check_api_consistency.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 13,524
+src/mcp-proxy/pkg/infra/proxy/config.go
+  s_6dbaffd81628dc::t_4aaf34de98c83a 32
+src/dashboard/apigateway/apigateway/tests/apis/test_validators.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-1180
+test/cases/dashboard/01-open-api/02-v2-open/01-gateway-list.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-33
+src/dashboard/apigateway/apigateway/tests/core/test_ai_backend_routing.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 23
+test/cases/dashboard/02-inner-api/27-list-oauth2-client-scope-mcp-servers-app-only.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-34
+src/dashboard-front/src/views/model-services/components/__tests__/ai-instance-name-list.spec.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-127
+src/dashboard-front/src/hooks/use-mcp-permission.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19,23,34,39-41,43-81,83-98,112,114-119,127-135,139-145
+src/dashboard-front/src/views/model-services/utils/__tests__/ai-backend-config.spec.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-412
+test/cases/apisix/08-plugins/024-configured-plugins/22-user-quota-other-resource.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-22
+src/dashboard-front/src/styles/navigation-layout.scss
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-103
+src/dashboard-front/src/views/resource-management/components/ResourceDocSlider.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 195,215,330
+test/cases/apisix/08-plugins/024-configured-plugins/05-validation-reject-header.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-22
+src/dashboard/apigateway/apigateway/tests/apps/rbac/test_tasks.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 26,66,72,75-79,83-87,90-91,93-108,110,114-118,121-124,126-128,131,134-135,138-147,149-150,152-156,159-160,162-163,165,168-169,171-174
+test/cases/apisix/08-plugins/024-configured-plugins/09-redirect.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-22
+src/dashboard/apigateway/apigateway/data/apigw-definitions/bk-apigateway-resources.yaml
+  s_6dbaffd81628dc::t_4aaf34de98c83a 3433,3441-3442,3503-3517,3526-3543,3550,3554,3603
+src/dashboard-front/docs/coding-style.md
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-599
+src/dashboard-front/src/views/mcp-server/AGENTS.md
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19-65
+src/dashboard/apigateway/apigateway/apis/validators.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-463
+src/mcp-proxy/pkg/infra/proxy/proxy.go
+  s_6dbaffd81628dc::t_4aaf34de98c83a 225-227,241,251
+test/cases/apisix/08-plugins/024-configured-plugins/03-validation-pass.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-26
+src/dashboard/apigateway/apigateway/apps/gateway/management/commands/recover_stage_publish.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 26,75
+src/dashboard/apigateway/apigateway/biz/mcp_server/__init__.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19,28
+src/dashboard-front/src/router/feature-flag-guard.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-82
+test/cases/environments/dev.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 16-21
+test/cases/dashboard/03-v2-native/sync-revoke-permission.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-25
+src/dashboard/apigateway/apigateway/service/gateway_name.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19,27,33
+src/dashboard/apigateway/apigateway/apis/web/permission/serializers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 22
+src/dashboard/apigateway/apigateway/tests/biz/resource/importer/test_openapi.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 25,1063-1118
+  s_6dbaffd81628dc::t_e73ac7fff7b711 1119
+src/dashboard-front/src/views/resource-management/components/schema-fields.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-270
+src/dashboard-front/src/assets/bk_icon_font/fonts/iconcool.svg
+  s_6dbaffd81628dc::t_4aaf34de98c83a 881-883
+src/dashboard/apigateway/apigateway/tests/apis/v2/inner/test_monitor_views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19-22,24-25,27,29-81,183-544
+src/dashboard/apigateway/apigateway/tests/common/test_schema.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 27,34
+src/dashboard/lint/openapi/check_api_consistency.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-1279
+src/dashboard-front/src/types/skill.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-206
+test/cases/dashboard/02-inner-api/21-list-esb-apply-records.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-19,23-28,30-43
+src/dashboard-front/src/utils/highlight.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-54
+src/dashboard/apigateway/apigateway/controller/oauth2_builtin.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-388
+src/dashboard/TESTING.md
+  s_6dbaffd81628dc::t_4aaf34de98c83a 73-111
+test/.dockerignore
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-2
+src/dashboard/apigateway/apigateway/biz/bk_itsm/approver.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-87
+src/dashboard/apigateway/apigateway/biz/gateway/__init__.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 31,57
+src/dashboard/apigateway/apigateway/tests/apis/web/mcp_server/test_permission_export_display_names.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-145
+src/dashboard/apigateway/apigateway/conf/default.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 638-639
+docs/design/resource-oauth2-app-access-design.md
+  s_6dbaffd81628dc::t_4aaf34de98c83a 227
+src/dashboard/apigateway/apigateway/tests/controller/tasks/test_clean_task.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 28
+src/dashboard/apigateway/apigateway/apis/web/docs/gateway/permission/views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 25,62-70,72,75,85
+test/cases/dashboard/01-open-api/02-v2-open/10-mcp-server-retrieve.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-42
+src/dashboard-front/src/services/source/skill.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-71
+test/cases/dashboard/01-open-api/03-mcp-server/06-user-streamable-http-tools-call.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 8,31-34,36-61
+src/dashboard/apigateway/apigateway/biz/skill/manager.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 38,69,80
+test/cases/dashboard/01-open-api/01-v2-sync/09-grant-permission.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 26-33
+src/dashboard/apigateway/apigateway/biz/rbac/__init__.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-27
+src/dashboard/apigateway/apigateway/tests/service/release/test_validation.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 22,25-29,120
+src/dashboard/AGENTS.md
+  s_6dbaffd81628dc::t_4aaf34de98c83a 26,37
+test/cases/apisix/08-plugins/024-configured-plugins/01-breaker-upstream-failure.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-22
+test/cases/dashboard/02-inner-api/08-list-app-permissions.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-19,23-25,28-38
+src/dashboard-front/src/views/personal-workbench/common/approver-display.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-54
+src/dashboard-front/src/views/model-services/utils/ai-backend-config.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 77-83,885-900,911-912,914,929-935,937-946,950-955
+src/dashboard-front/src/views/resource-management/settings/import/__tests__/resource-preview-tables.browser.spec.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-334
+test/cases/dashboard/03-v2-native/inner-cancel-mcp-server-permission-apply-record.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-29
+test/cases/dashboard/02-inner-api/14-list-mcp-server-permission-records.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-19,23-28,31-42
+src/dashboard/apigateway/apigateway/tests/service/test_data_plane.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 24,48,51-53
+src/dashboard/apigateway/apigateway/tests/apps/permission/management/commands/test_reconcile_oauth2_builtin_permissions.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 27,39
+test/cases/dashboard/03-v2-native/inner-itsm-callback.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-35
+src/dashboard-front/src/services/types/platform/setting.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 16,58
+src/dashboard/apigateway/apigateway/biz/stage/sync.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19,29,35-37,40-55,58,71-72,88,170,177,193
+src/dashboard-front/src/views/mcp-server/skill/components/UploadSlider.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-1068
+src/dashboard/apigateway/apigateway/tests/apis/test_backend_config.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 24
+src/dashboard-front/src/views/agent/components/SkillGetGuide.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-416
+src/dashboard-front/src/views/resource-management/settings/components/ResourceDocViewer.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 243,245,367
+test/cases/apisix/08-plugins/024-configured-plugins/14-traffic-label-match.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-18
+test/cases/dashboard/00-standalone/02-oauth2/31-list-gateway-permission-resources-oauth2-app.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-40
+src/dashboard/lint/check_gateway_not_exist.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-80
+src/dashboard/apigateway/apigateway/tests/biz/release/test_stage_publish_lock.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-119
+test/cases/dashboard/02-inner-api/20-list-esb-app-permissions.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-19,23-29,32-42
+src/dashboard-front/src/views/agent/components/SkillVersionTable.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-246
+src/dashboard/apigateway/apigateway/biz/data_plane/data_plane.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 25,43-45
+src/dashboard-front/src/stores/__tests__/useFeatureFlag-and-trace.spec.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 70-118
+test/cases/dashboard/01-open-api/01-v2-sync/01-sync-gateway.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 26-48
+src/dashboard-front/src/views/model-services/routes.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 31
+src/dashboard-front/src/views/resource-management/settings/components/ResourceDetail.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 536,891-893,895-896,898-906,919,936-937,994-1001,1361-1374
+src/dashboard-front/src/views/resource-management/AGENTS.md
+  s_6dbaffd81628dc::t_4aaf34de98c83a 5
+src/dashboard/apigateway/apigateway/biz/skill/writer.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 254,259
+src/dashboard/apigateway/apigateway/biz/mcp_server/permission.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 28-29,32,54-118
+src/dashboard/Makefile
+  s_6dbaffd81628dc::t_4aaf34de98c83a 16,24-25,30-33,207
+src/dashboard/apigateway/apigateway/tests/biz/permission/test_permission.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 20,25,27,35,42,49,55-369,430,446
+src/dashboard/apigateway/apigateway/tests/controller/test_oauth2_builtin.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-504
+src/dashboard-front/src/views/mcp-server/permission/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 730,803-807
+test/cases/apisix/08-plugins/024-configured-plugins/16-uri-blocker-match.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-18
+src/dashboard-front/src/views/personal-workbench/my-apply/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 36
+test/cases/dashboard/02-inner-api/16-list-esb-systems.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-19,23-30,32-41
+src/dashboard-front/src/components/mcp/mcp-access-config/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 54,95
+test/cases/dashboard/00-standalone/01-v1-open/get_public_key.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-22
+src/dashboard-front/src/views/resource-management/components/__tests__/schema-fields.spec.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-754
+src/dashboard/lint/ruff/scoped/check_mcp_permission_display_names.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-61
+test/cases/apisix/08-plugins/024-configured-plugins/15-traffic-label-miss.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-19
+src/dashboard/apigateway/apigateway/apis/web/resource_version/serializers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 21
+src/dashboard/apigateway/apigateway/tests/biz/mcp_server/test_category.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-70
+test/cases/dashboard/00-standalone/02-oauth2/26-list-oauth2-client-scope-resources-app-only.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-48
+test/cases/apisix/08-plugins/024-configured-plugins/19-query-add-preserves-value.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-18
+src/dashboard-front/src/views/stage-management/overview/detail-mode/components/ResourceDetails.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 378-379
+test/cases/apisix/08-plugins/024-configured-plugins/07-fault-injection-miss.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-18
+src/dashboard/apigateway/apigateway/apis/validate.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-44
+src/dashboard-front/src/views/agent/skill/detail/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-145
+test/cases/dashboard/01-open-api/01-v2-sync/02-add-related-apps.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 24-31
+test/cases/dashboard/03-v2-native/sync-lookup-resource-versions.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-30
+test/cases/dashboard/01-open-api/02-v2-open/17-tools-time-parse-datetime-to-timestamp.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 25-42
+test/cases/dashboard/01-open-api/02-v2-open/15-tools-time-get-datetime.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-34
+test/cases/dashboard/03-v2-native/inner-list-app-alarm-records.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-37
+src/dashboard-front/src/components/user/tenant-user-editor/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 82
+src/dashboard-front/src/types/mcp-server.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 341
+src/dashboard-front/src/App.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 179,195,197,203,210
+src/dashboard-front/src/layout/my-gateway/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 204-205,207-210,221,249,459-464,517,911-912,914,981,990,1029-1030,1034,1036,1039,1041-1046,1048-1050
+src/dashboard-front/.agents/skills/bkui-builder/references/code-snippets.md
+  s_6dbaffd81628dc::t_4aaf34de98c83a 3
+src/mcp-proxy/pkg/mcp/mcp_benchmark_test.go
+  s_6dbaffd81628dc::t_4aaf34de98c83a 92,200,219-225,409,440-446
+src/dashboard-front/src/views/resource-management/components/request-params/import-utils.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-195
+src/dashboard-front/src/views/agent/components/AgentMarketHome.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-480
+src/dashboard/apigateway/apigateway/controller/publisher/publish.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 29
+src/dashboard/apigateway/apigateway/biz/bk_itsm/bk_itsm.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 22,30-34,36,202,276
+test/cases/dashboard/02-inner-api/07-apply-mcp-server-permission.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 27-31,33-38,40-48
+test/cases/dashboard/03-v2-native/inner-lookup-gateways.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-31
+src/dashboard/apigateway/apigateway/apis/v2/open/serializers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 26,294-296
+src/dashboard/apigateway/apigateway/apps/permission/management/commands/backfill_itsm_approver.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 26-29,57,118,123,142,189
+src/dashboard/apigateway/apigateway/tests/apis/web/release/test_views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 64,99,384
+src/dashboard-front/src/views/personal-workbench/my-pending/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 36
+test/cases/dashboard/01-open-api/02-v2-open/07-mcp-server-list.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-19,22-34
+test/cases/apisix/08-plugins/024-configured-plugins/21-user-quota-exceeded.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-23
+test/cases/dashboard/01-open-api/02-v2-open/08-mcp-server-categories-list.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-37
+test/cases/dashboard/02-inner-api/09-list-app-permission-records.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-19,23-29,32-44
+test/cases/fixtures/dashboard.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-179
+src/dashboard-front/src/views/resource-management/components/request-params/components/FieldSettingsPopover.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-718
+src/dashboard/apigateway/apigateway/tests/apps/rbac/test_missing_iam_users.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 35,93
+src/dashboard/apigateway/apigateway/utils/stage_publish_lock.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-30
+test/cases/dashboard/01-open-api/02-v2-open/14-user-mcp-server-list.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-34
+src/dashboard/apigateway/apigateway/tests/biz/data_plane/test_data_plane.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 24,40
+test/cases/dashboard/02-inner-api/13-list-mcp-server-app-permissions.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-19,23-29,32-46
+test/cases/dashboard/03-v2-native/open-get-released-resource.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-30
+src/dashboard/apigateway/apigateway/tests/lint/test_mcp_permission_display_names.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-164
+test/cases/dashboard/01-open-api/03-mcp-server/05-user-streamable-http-tools-list.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 8,28-31,33-53
+src/dashboard/apigateway/apigateway/apis/web/permission/views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 32,397,406-410
+src/dashboard/apigateway/apigateway/apis/web/docs/gateway/permission/serializers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 21
+src/dashboard/apigateway/apigateway/common/exception_handler.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 33,39,88-89
+  s_6dbaffd81628dc::t_21e3606a61f3ec 90
+src/dashboard-front/src/views/basic-info/components/__tests__/edit-basic-info-dialog.spec.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 25,29-30,34-35,48,53,78-85,89-93,105-111,157-158,217-234
+  s_6dbaffd81628dc::t_86da2027a161c9 235
+test/cases/dashboard/00-standalone/01-v1-open/list-stages.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-21
+src/dashboard/apigateway/apigateway/data/AGENTS.md
+  s_6dbaffd81628dc::t_4aaf34de98c83a 23
+test/cases/dashboard/01-open-api/01-v2-sync/04-sync-resources.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 25-59
+src/dashboard-front/src/views/api-docs/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 471-494
+src/dashboard/apigateway/apigateway/biz/release/gateway_releaser.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 40,191-192
+src/dashboard/apigateway/apigateway/tests/biz/gateway/test_saver.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 28,387
+src/dashboard/apigateway/apigateway/biz/permission/manager.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 24,175-176
+test/cases/dashboard/02-inner-api/02-retrieve-gateway.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-19,23-27,29-36
+src/dashboard/apigateway/apigateway/biz/mcp_server/mcp_server.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 68,88,145-153,236-241,244,248-252,256,319-320
+test/sync/plugin-e2e/definition.yaml
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-24
+test/cases/dashboard/01-open-api/03-mcp-server/01-app-streamable-http-initialize.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 8,35-37,40-58
+src/dashboard/apigateway/apigateway/tests/biz/permission/test_manager.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 23,41,79-81,186,396,704-735
+test/cases/dashboard/03-v2-native/inner-delete-resource-permission-apply-record.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-25
+test/cases/apisix/08-plugins/023-bk-oauth2-app-access/22-app-token-on-user-resource.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19
+src/dashboard/lint/ruff/scoped/no-legacy-response.toml
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-12
+src/dashboard/apigateway/apigateway/biz/permission/__init__.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19,31,45-46
+src/dashboard/apigateway/apigateway/biz/release/release_handler.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 34,104
+src/dashboard/apigateway/apigateway/tests/biz/permission/test_application.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-78
+src/dashboard-front/README.md
+  s_6dbaffd81628dc::t_4aaf34de98c83a 24
+src/dashboard-front/src/styles/skill-detail.scss
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-33
+src/dashboard-front/src/views/mcp-server/detail/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 324
+src/mcp-proxy/pkg/mcp/mcp.go
+  s_6dbaffd81628dc::t_4aaf34de98c83a 394-395,441
+test/cases/dashboard/01-open-api/01-v2-sync/03-sync-stages.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 41-62
+src/dashboard/apigateway/apigateway/apis/web/setting/views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 44-46
+src/dashboard-front/src/views/model-services/components/AIInstanceNameList.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 4-5,20,25-28,31-32,35,38-39
+src/dashboard-front/src/views/agent/mcp-market/detail/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-665
+src/dashboard-front/src/assets/bk_icon_font/iconcool.json
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1
+test/cases/dashboard/03-v2-native/open-tools-log-query-by-request-id.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-34
+src/dashboard/apigateway/apigateway/apps/permission/management/commands/reconcile_oauth2_builtin_permissions.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 21
+src/dashboard/apigateway/apigateway/biz/skill/schema_converter.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 115,264
+src/dashboard-front/src/components/base/ag-table-empty/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 46,63,70,85,98,105
+src/dashboard-front/src/layout/components/content-header/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-106
+src/dashboard-front/src/services/http/middleware/response.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 67
+test/cases/dashboard/01-open-api/02-v2-open/18-well-known-oauth-protected-resource.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 13-33
+src/dashboard/apigateway/apigateway/apps/data_plane/management/commands/bind_gateways_to_data_plane.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 34
+src/dashboard/apigateway/apigateway/biz/skill/refs.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 87
+src/dashboard/apigateway/apigateway/tests/apis/test_permission_apply_tenant.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-162
+src/dashboard-front/src/views/personal-workbench/components/Form.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 74,105,122-123,151
+src/dashboard-front/src/components/user/user-selector/__tests__/user-selector.spec.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 23-27,95,100,129-130
+src/dashboard/apigateway/apigateway/apis/web/stage/serializers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 27-31,162-163
+test/cases/apisix/08-plugins/023-bk-oauth2-app-access/23-delegated-token-on-app-resource.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19
+test/cases/apisix/08-plugins/023-bk-oauth2-app-access/20-delegated-token-ok.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19
+src/dashboard-front/src/components/user/user-selector/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 20,26,35,63,68,84
+src/dashboard-front/docs/architecture.md
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-313
+src/dashboard-front/src/views/resource-management/components/response-params/types.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-73
+test/cases/dashboard/03-v2-native/open-list-gateway-app-permissions.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-32
+test/cases/dashboard/01-open-api/02-v2-open/13-mcp-app-permission-apply-records.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-33
+test/cases/dashboard/02-inner-api/04-check-allow-apply-by-gateway.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-19,23-25,27-34
+test/cases/dashboard/02-inner-api/10-renew-app-permission.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 26-28,32-33
+test/cases/apisix/08-plugins/023-bk-oauth2-app-access/21-app-token-ok.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19
+test/cases/dashboard/02-inner-api/22-retrieve-esb-apply-record.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 8,17-19,23-33,35-44
+test/cases/dashboard/03-v2-native/open-apply-gateway-permission.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-31
+src/dashboard/apigateway/apigateway/tests/core/management/commands/test_sync_gateway.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-12
+src/dashboard-front/src/views/basic-info/components/EditBasicInfoDialog.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 189,223,235
+src/dashboard/apigateway/apigateway/apis/v2/inner/views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 55,74,629-631,894-897,1107-1109,1171,1201-1203
+src/dashboard/apigateway/apigateway/tests/apps/rbac/test_managers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 221,224-234,251,254-257,269,292,295-298,300-301
+src/dashboard-front/src/views/resource-management/components/request-params/components/RequestParamsJsonSlider.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-356
+src/dashboard-front/src/views/resource-management/components/request-params/components/BodyParameterTable.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-681
+src/dashboard/apigateway/apigateway/biz/iam/authorization.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 26-27
+src/dashboard/apigateway/apigateway/apis/v2/inner/monitor_views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19-20,24,26-29,31,33-35,79-268
+test/cases/run.sh
+  s_6dbaffd81628dc::t_4aaf34de98c83a 3-7,19-21,23-24,26-45
+src/dashboard/apigateway/apigateway/apis/v2/inner/urls.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 39,45
+test/cases/dashboard/03-v2-native/native-dashboard-pending-api-applications.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-30
+src/dashboard/apigateway/apigateway/tests/apis/web/gateway/test_display_name.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 10
+src/dashboard-front/src/views/resource-management/components/response-params/components/ResponseParamsJsonSlider.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-241
+test/cases/dashboard/03-v2-native/native-dashboard-gateway-status.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-29
+test/cases/dashboard/00-standalone/01-v1-open/list-all-gateways.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-25
+test/cases/dashboard/02-inner-api/28-lookup-released-resources-oauth2-app-flags.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 8,17-19,23-37
+test/cases/dashboard/03-v2-native/sync-generate-sdk.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-38
+test/cases/apisix/08-plugins/023-bk-oauth2-app-access/28-personal-app-delegated-token-ok.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19
+src/dashboard-front/src/services/types/skill.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-174
+src/dashboard/apigateway/apigateway/tests/apis/test_drf_boundary.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-169
+test/cases/dashboard/01-open-api/02-v2-open/03-gateway-retrieve.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-34
+src/dashboard-front/src/views/resource-management/versions/components/TopBar.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 31
+src/dashboard/apigateway/apigateway/core/management/commands/sync_gateway.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 22,26,73-76
+src/dashboard/apigateway/apigateway/biz/mcp_server/category.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-69
+src/dashboard/apigateway/apigateway/apis/web/ai_backend/adapter.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 8
+src/dashboard-front/src/views/model-services/components/AddModelService.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 251-253,267,415
+src/dashboard-front/src/constants/index.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 342-373
+test/cases/dashboard/03-v2-native/plan.js
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-714
+src/dashboard-front/src/views/platform-tools/cli/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 2
+src/dashboard/apigateway/apigateway/biz/resource_doc/importer/parsers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 186,189,191-192
+src/dashboard/apigateway/apigateway/tests/apis/web/docs/gateway/permission/test_views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 150,188-193,207,209-210,231,307
+src/dashboard/lint/ruff/check_global.sh
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-7
+src/dashboard-front/src/views/platform-tools/routes.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 51-53
+src/dashboard/apigateway/apigateway/tests/apps/gateway/management/commands/test_recover_stage_publish.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 38,41,47,79,115-140
+  s_6dbaffd81628dc::t_3a2859eee5c52d 141-143
+src/dashboard/apigateway/apigateway/apps/permission/constants.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 111-114
+src/dashboard/apigateway/apigateway/apps/rbac/managers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 196,211,224-225,236-238
+src/dashboard/apigateway/apigateway/apis/web/label/serializers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 23
+src/dashboard-front/src/views/resource-management/settings/import/__tests__/resource-preview-columns.spec.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-278
+src/mcp-proxy/pkg/mcp/mcp_load_test.go
+  s_6dbaffd81628dc::t_4aaf34de98c83a 23,25-27,33-34,135,157,180,203,225,263,273,302,312,337,378-490,649
+src/dashboard-front/src/views/platform-tools/cli/components/QuickStart.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 28,34,51,76,85,102,117,125
+test/cases/dashboard/01-open-api/01-v2-sync/13-sync-mcp-servers.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 8,36-51
+test/cases/dashboard/02-inner-api/18-apply-esb-permission.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 8,27-31,33-35,37-42
+src/dashboard-front/src/services/source/gateway/skill.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-131
+src/dashboard-front/src/views/resource-management/versions/components/VersionList.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 280-304,323
+src/dashboard/apigateway/apigateway/apis/web/resource/serializers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 29,428-429
+src/dashboard-front/src/views/agent/routes.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-85
+test/cases/dashboard/03-v2-native/inner-delete-gateway-maintainers.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-27
+src/dashboard/apigateway/apigateway/biz/openapi/openapi.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 20-21,50-93,202-203,205,207-211
+test/cases/dashboard/02-inner-api/01-list-gateways.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-19,23-25,28-35
+src/dashboard/apigateway/apigateway/apis/AGENTS.md
+  s_6dbaffd81628dc::t_4aaf34de98c83a 21-30,40-53,71-85
+test/cases/apisix/08-plugins/024-configured-plugins/11-body-limit-over-boundary.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-22
+src/dashboard-front/src/views/mcp-server/components/AuthApplications.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 272-276,278,287,303
+test/cases/dashboard/03-v2-native/inner-list-app-request-logs.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-47
+src/dashboard-front/src/views/operate-data/route.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 32,44,56
+test/cases/dashboard/02-inner-api/03-list-mcp-servers.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-19,23-25,28-43
+src/dashboard-front/src/services/http/__tests__/response-middleware.spec.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 20,110-114
+  s_6dbaffd81628dc::t_3c91777641d482 115
+src/dashboard-front/src/services/types/gateway/resource.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 280-296
+  s_6dbaffd81628dc::t_288bb341e970e3 279
+src/dashboard/apigateway/apigateway/biz/resource_version/resource_version.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 23-24,36,38,58-81
+src/dashboard/apigateway/apigateway/biz/skill/package.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 67,98
+test/cases/dashboard/00-standalone/02-oauth2/29-lookup-released-resources-oauth2-app-flags-switch-off.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-38
+src/dashboard-front/src/services/source/gateway/resource.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 28,95-101
+  s_6dbaffd81628dc::t_01cea1d7369491 102
+src/dashboard/apigateway/apigateway/biz/skill/declaration.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 137,205,228,237-238,377,384,419,447,466,548,561
+src/dashboard/apigateway/apigateway/tests/biz/mcp_server/test_mcp_server.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 24,29-30,50-55,60,2221-2381,2542-2579,2616-2617,2619
+test/cases/dashboard/02-inner-api/23-deactivate-gateway.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 24-26,30-31
+test/cases/dashboard/03-v2-native/inner-delete-mcp-server-permission-apply-record.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-25
+src/dashboard-front/src/views/agent/components/MarketDetail.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-319
+src/dashboard/apigateway/apigateway/tests/service/test_gateway_name.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 21,71,74
+test/cases/dashboard/00-standalone/02-oauth2/30-list-oauth2-client-scope-mcp-servers-app-delegated.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-29
+src/dashboard/apigateway/apigateway/biz/mcp_server/audit.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 29,37
+src/dashboard-front/src/types/router.d.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 22-29,36-44
+test/cases/dashboard/03-v2-native/native-dashboard-mcp.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-27
+src/dashboard/apigateway/apigateway/biz/mcp_server/AGENTS.md
+  s_6dbaffd81628dc::t_4aaf34de98c83a 25-31
+test/cases/dashboard/03-v2-native/inner-monitor-alarm-callback.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-39
+src/dashboard/apigateway/apigateway/apis/web/gateway/serializers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 25-26
+src/dashboard-front/src/layout/components/content-header/keys.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-22
+src/dashboard-front/src/views/resource-management/components/request-params/types.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-129
+test/cases/apisix/08-plugins/019-bk-username-required/no-header.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-22
+test/cases/dashboard/03-v2-native/native-dashboard-approve-mcp-application.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-29
+src/dashboard/apigateway/apigateway/biz/skill/AGENTS.md
+  s_6dbaffd81628dc::t_4aaf34de98c83a 67-70,72-74,76-87
+test/cases/dashboard/03-v2-native/open-mcp-server-app-permissions-apply.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-34
+src/dashboard-front/src/locales/cn.json
+  s_6dbaffd81628dc::t_4aaf34de98c83a 617,1159-1167,1493-1496,1687,2831-3069
+test/cases/apisix/08-plugins/024-configured-plugins/13-cache-hit.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-23
+src/dashboard/lint/check.sh
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-6
+src/dashboard-front/eslint.config.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 35-56
+src/dashboard-front/src/stores/useFeatureFlag.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 22-47,52,55-57,60,62,76-77,80,82-115
+test/cases/dashboard/01-open-api/03-mcp-server/02-app-streamable-http-tools-list.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 8,28-31,33-53
+src/dashboard-front/src/services/types/gateway/skill.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-124
+src/dashboard/lint/ruff/scoped/mcp-permission-display-names.toml
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-11
+src/dashboard/apigateway/apigateway/biz/skill/archive.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 58,69,71-72
+src/dashboard/apigateway/apigateway/tests/apis/web/setting/test_views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 120-142
+src/dashboard-front/src/layout/personal-workbench/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 66,68-72,84,87,98-113,167-168,170,185,188-190,241-243,247,250
+src/dashboard-front/src/views/agent/components/AgentMarketBanner.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-68
+test/cases/dashboard/03-v2-native/native-dashboard-gateway.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-27
+src/dashboard/apigateway/apigateway/apis/open/permission/serializers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 24-28
+src/dashboard-front/src/views/audit-log/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 47,104,124,157,163,199,205-206,404,408-409,412
+src/dashboard/apigateway/apigateway/apps/permission/tasks.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 27,35-36,48,66-110,244-249
+src/dashboard/apigateway/apigateway/tests/apis/v2/inner/test_views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 55,206-213,223-227,462-628,1590,1593,1598-1601,1641,1770,1773,1778,1812
+src/dashboard-front/src/components/base/ag-overflow-tags/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 54,58,75,82
+src/dashboard/apigateway/apigateway/tests/lint/test_api_settings_only.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-231
+test/cases/apisix/08-plugins/024-configured-plugins/06-fault-injection-match.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-18
+test/cases/fixtures/run.sh
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-15
+test/cases/dashboard/03-v2-native/open-get-gateway-public-key-new.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-30
+src/dashboard/apigateway/apigateway/tests/apis/web/permission/test_views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 30,293-401
+  s_6dbaffd81628dc::t_7cfaaea1d2173c 402-403
+src/dashboard/apigateway/apigateway/biz/iam/renewal.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-85
+src/dashboard/apigateway/apigateway/biz/skill/frontmatter.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 44,73-74
+src/dashboard/apigateway/apigateway/tests/apps/permission/test_tasks.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19,21-22,24-25,28-29,35,38,336-554
+src/dashboard-front/src/router/index.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 21,54-55,78-106,185-190,225
+src/dashboard/apigateway/apigateway/apis/web/backend/serializers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 25
+src/dashboard-front/src/views/member-management/constants.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 69-72
+src/dashboard/apigateway/apigateway/tests/biz/rbac/__init__.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-17
+src/dashboard-front/src/views/permission/apply/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 55,71
+test/cases/dashboard/03-v2-native/open-list-current-app-permissions.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-44
+src/dashboard-front/src/views/agent/components/SkillFiles.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-387
+test/cases/apisix/08-plugins/024-configured-plugins/12-cache-miss.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-27
+src/dashboard/lint/ruff/global/stage-publish-lock.toml
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-9
+test/cases/dashboard/01-open-api/02-v2-open/04-gateway-resources-list.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-19,22-41
+src/dashboard/apigateway/apigateway/controller/tasks/syncing.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 27
+src/dashboard-front/src/components/mcp/mcp-server-card/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 27-30,51-53,210-212,218,262-264,267,294-304,306-317,319,338,356
+src/dashboard-front/src/views/agent/mcp-market/components/GuideLine.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-291
+src/dashboard/apigateway/apigateway/service/data_plane.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 22,39
+src/dashboard-front/src/views/agent/mcp-market/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-328
+src/dashboard/apigateway/apigateway/biz/permission/permission.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 21-22,25-26,29,32,43-44,52-56,58,65,73,212-269,312-387
+  s_6dbaffd81628dc::t_3a008ba43aad85 388
+test/cases/dashboard/03-v2-native/open-lookup-gateways.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-29
+src/dashboard-front/src/views/agent/components/AgentMarketCategorize.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-248
+src/mcp-proxy/pkg/infra/proxy/server.go
+  s_6dbaffd81628dc::t_4aaf34de98c83a 24,45,96-158
+  s_6dbaffd81628dc::t_6b4f963b661426 159
+src/dashboard/apigateway/apigateway/tests/biz/resource_doc/impoter/test_parsers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 18-19,22-23,26,28-29,191-198,220-221,226-322
+src/dashboard/apigateway/apigateway/tests/apis/web/mcp_server/test_views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 584,3903-3906,3964-3965
+src/dashboard-front/src/views/resource-management/settings/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 319-328,339,517,655-672,1283,1285,1287-1292,1296-1321,1480,1483-1492,1494-1496,1564-1571,1576
+src/dashboard/apigateway/apigateway/controller/tasks/release.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 30
+test/cases/dashboard/03-v2-native/native-dashboard-approve-api-application.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-29
+src/dashboard/apigateway/apigateway/apps/mcp_server/tasks.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 32,34,453-455
+src/dashboard/apigateway/apigateway/apis/web/mcp_server/serializers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 25,42,356,598,1094-1115
+src/dashboard/apigateway/apigateway/tests/biz/stage/test_stage.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 27,84,150,165,184
+src/dashboard/apigateway/apigateway/tests/apis/v2/sync/test_views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1239
+src/dashboard/apigateway/apigateway/tests/apis/web/gateway_member/test_views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 18-19,142-146,174-176,196-200,212-214,216-231
+src/dashboard/apigateway/apigateway/tests/components/test_bkpaas.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 223,234,236
+src/dashboard/apigateway/apigateway/tests/conf/test_mcp_settings.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-37
+src/dashboard-front/src/assets/bk_icon_font/demo.html
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1088-1090,1252-1255,2727,2729,2971-2976
+src/dashboard-front/src/router/__tests__/feature-flag-guard.spec.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-192
+src/dashboard/apigateway/apigateway/data/apigw-definitions/bk-apigateway-definition.yaml
+  s_6dbaffd81628dc::t_4aaf34de98c83a 42,48,55
+test/cases/dashboard/01-open-api/01-v2-sync/08-list-permissions.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-47
+test/cases/dashboard/01-open-api/02-v2-open/12-mcp-app-permission-list.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-43
+src/dashboard/lint/AGENTS.md
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-55
+src/dashboard/apigateway/apigateway/apis/v2/sync/serializers.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 28-40,562,564-565,590,592-593,866
+src/dashboard/apigateway/apigateway/tests/apis/web/gateway/test_views.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 36,333,340-341,343-346,351,373,379,395-397,549-586
+  s_6dbaffd81628dc::t_841986f118159a 587
+src/dashboard-front/src/components/base/ag-code-block/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-223
+test/cases/apisix/08-plugins/023-bk-oauth2-app-access/29-personal-app-app-token.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 19
+src/dashboard-front/src/views/resource-management/versions/components/ResourceDetail.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 499-500
+src/dashboard-front/src/hooks/use-navigation-layout.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-70
+src/dashboard-front/src/router/gateway-role-guard.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 85-89
+test/cases/dashboard/01-open-api/01-v2-sync/11-get-resource-version-latest.bru
+  s_6dbaffd81628dc::t_4aaf34de98c83a 17-34
+src/dashboard-front/src/views/personal-workbench/components/ApplyTable.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-1248
+src/dashboard-front/src/views/resource-management/components/request-params/utils.ts
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-375
+test/cases/dashboard/03-v2-native/requests.js
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-98
+src/dashboard-front/src/layout/agent/Index.vue
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-155
+src/dashboard/apigateway/apigateway/biz/permission/application.py
+  s_6dbaffd81628dc::t_4aaf34de98c83a 1-99
+src/dashboard-front/package-lock.json
+  s_6dbaffd81628dc::t_a342274ba87e5d 6666-6667
+src/dashboard-front/pnpm-lock.yaml
+  s_6dbaffd81628dc::t_a706d289bf29da 6661-6662
+src/dashboard/uv.lock
+  s_6dbaffd81628dc::t_593d557d90a8f0 168,176,880,887,889,1003,1008,1010
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a896b72e1f814515090a586353cfec5704ac54f5",
+  "prompts": {},
+  "sessions": {
+    "s_6dbaffd81628dc": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "610fa2dd-9721-483f-b137-dee2d2cbd9fd",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

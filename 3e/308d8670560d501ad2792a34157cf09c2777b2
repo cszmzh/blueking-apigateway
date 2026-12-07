@@ -1,0 +1,27 @@
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_skill.py
+  s_d3ff137067a839::t_706d646e3f91f4 179,182,184-189
+  s_d3ff137067a839::t_8357fa833c468b 183
+src/dashboard/apigateway/apigateway/apis/web/skill_marketplace/serializers.py
+  s_d3ff137067a839::t_664342bdcc4dad 57-61
+src/dashboard/apigateway/apigateway/tests/apis/web/skill_marketplace/test_views.py
+  s_d3ff137067a839::t_edb5616fab9028 126
+src/dashboard/apigateway/apigateway/biz/skill/skill.py
+  s_d3ff137067a839::t_7146ef4f9ad187 206-212
+  s_d3ff137067a839::t_e6b9675e72c3ff 190,192-195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3e308d8670560d501ad2792a34157cf09c2777b2",
+  "prompts": {},
+  "sessions": {
+    "s_d3ff137067a839": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "6cf88626-9c14-4bcd-a328-df6b864a5127",
+        "model": "grok-4.7"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+src/dashboard/apigateway/apigateway/data/apidocs/zh/v2_open_check_skill_declaration.md
+  s_7a2a5b69d891b6::t_4a8a59046b2c5e 7
+src/dashboard/apigateway/apigateway/data/AGENTS.md
+  s_7a2a5b69d891b6::t_9d4941c90af3d2 5-6
+src/dashboard/apigateway/apigateway/data/skill/bundles/bk-apigateway-skill-creator/SKILL.md
+  s_7a2a5b69d891b6::t_79121c646a71e3 136
+src/dashboard/apigateway/apigateway/data/apidocs/en/v2_open_check_skill_declaration.md
+  s_7a2a5b69d891b6::t_7dade5fc62d388 1-17,19-120
+  s_7a2a5b69d891b6::t_0fe6d3757e89ea 18
+src/dashboard/apigateway/apigateway/biz/skill/declaration.py
+  s_7a2a5b69d891b6::t_803d9bb710e37c 59
+  s_7a2a5b69d891b6::t_98a0ab349f7d04 471-481
+src/dashboard/apigateway/apigateway/biz/skill/constants.py
+  s_7a2a5b69d891b6::t_e337d41abe1add 55-56
+src/dashboard/apigateway/apigateway/biz/skill/AGENTS.md
+  s_7a2a5b69d891b6::t_2e8f9e7fa241f2 237-238
+src/dashboard/apigateway/apigateway/locale/en/LC_MESSAGES/django.po
+  s_7a2a5b69d891b6::t_2172444946a0e3 209-212
+  s_7a2a5b69d891b6::t_639a3b277d9a2c 3833-3835
+  s_7a2a5b69d891b6::t_df474d1901524c 3831-3832
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_declaration.py
+  s_7a2a5b69d891b6::t_6590acf0a926a2 280-295
+  s_7a2a5b69d891b6::t_576b0e8d60c768 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "39e42b75ebcd438c6b62b1ec42f12c756b7b648b",
+  "prompts": {},
+  "sessions": {
+    "s_7a2a5b69d891b6": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "f7e9a79f-b980-4385-bc80-0307cb121f0b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

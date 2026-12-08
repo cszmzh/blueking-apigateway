@@ -1,0 +1,64 @@
+src/dashboard/apigateway/apigateway/tests/apis/web/resource_doc/test_views.py
+  s_97d9d26b46aba5::t_412d6b6cd1baa1 69-91
+  s_97d9d26b46aba5::t_6dbb70c5105503 25
+src/dashboard/apigateway/apigateway/apis/v2/sync/views.py
+  s_97d9d26b46aba5::t_03c84fe7fdd43a 282-285
+  s_97d9d26b46aba5::t_adf656e62e796c 45-49
+src/dashboard/apigateway/apigateway/data/apidocs/zh/v2_sync_resource_doc.md
+  s_97d9d26b46aba5::t_4336cabd8debf4 20-23
+test/cases/dashboard/03-v2-native/integrations.js
+  s_97d9d26b46aba5::t_bd985b0c9cf18a 185,188-191
+  s_97d9d26b46aba5::t_e899922bb486ab 203-206
+src/dashboard/apigateway/apigateway/biz/resource_doc/importer/parsers.py
+  s_97d9d26b46aba5::t_9f8ffe091c1ee7 19,21
+  s_97d9d26b46aba5::t_e0c666db5879b5 29
+  s_97d9d26b46aba5::t_2cde62b66e0dae 90,97
+  s_97d9d26b46aba5::t_4776b3cf980a0c 89,98-99
+  s_97d9d26b46aba5::t_e6b962988dc366 96
+  s_97d9d26b46aba5::t_7baa150f1f48cc 109-110,120,122,126-142
+  s_97d9d26b46aba5::t_6260e5348a1b83 125
+src/dashboard/apigateway/apigateway/tests/biz/resource_doc/impoter/test_parsers.py
+  s_97d9d26b46aba5::t_448338e190de1f 191-196,206
+  s_97d9d26b46aba5::t_35293656545e63 28
+  s_97d9d26b46aba5::t_d703ab04431902 166-181
+  s_97d9d26b46aba5::t_48859bf3430422 197-198,207
+  s_97d9d26b46aba5::t_eea0812dd009d7 18-19,23,26,29
+  s_97d9d26b46aba5::t_1aabfb9f924d53 131-165
+src/dashboard/apigateway/apigateway/biz/resource_doc/exceptions.py
+  s_97d9d26b46aba5::t_de9e16f6413081 30-43
+  s_97d9d26b46aba5::t_db4541bb34d140 18
+src/dashboard/apigateway/apigateway/biz/resource_doc/__init__.py
+  s_97d9d26b46aba5::t_eb4804813a81b1 20
+  s_97d9d26b46aba5::t_14bcd2090b54bc 33
+src/dashboard/apigateway/apigateway/apis/web/resource_doc/views.py
+  s_97d9d26b46aba5::t_c233be559bfdf7 101-105
+  s_97d9d26b46aba5::t_944d06dae1157f 31-36
+  s_97d9d26b46aba5::t_f4a9cae7f638ee 71-75
+src/dashboard/apigateway/apigateway/tests/apis/open/resource_doc/test_views.py
+  s_97d9d26b46aba5::t_27afbcb30507bb 18-22
+  s_97d9d26b46aba5::t_8917d2b90f4b4d 43-64
+src/dashboard/apigateway/apigateway/tests/apis/v2/sync/test_views.py
+  s_97d9d26b46aba5::t_3bed14df68d05d 42
+  s_97d9d26b46aba5::t_4ce47bc529934e 105-127
+src/dashboard/apigateway/apigateway/locale/en/LC_MESSAGES/django.po
+  s_97d9d26b46aba5::t_ba885518f3a88e 97-106
+src/dashboard/apigateway/apigateway/apis/open/resource_doc/views.py
+  s_97d9d26b46aba5::t_b2b71d4c748a24 66-69
+  s_97d9d26b46aba5::t_2fea6ad5b6a3af 29-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7f6c6e7c39a7e82ca6ff5aa070930b6994a8694c",
+  "prompts": {},
+  "sessions": {
+    "s_97d9d26b46aba5": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "3b282e76-38e4-4e13-9aff-68b4deeffde8",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

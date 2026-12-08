@@ -1,0 +1,51 @@
+src/dashboard/apigateway/apigateway/data/skill/bundles/bk-apigateway-skill-creator/SKILL.md
+  s_3c002da637dc0e::t_5960500ec01897 211
+  s_3c002da637dc0e::t_780d42c1cb043f 101
+  s_3c002da637dc0e::t_8e995cd4803a14 117
+  s_3c002da637dc0e::t_b4bccdb92150b1 32
+  s_3c002da637dc0e::t_378f3e8c3fa812 83,85
+  s_3c002da637dc0e::t_3f6c1ec66adb60 48
+  s_3c002da637dc0e::t_862a9e9290dc7e 25
+  s_3c002da637dc0e::t_6acffbbaeb0597 5
+  s_3c002da637dc0e::t_3d9cfb1b7ecd8c 23
+  s_3c002da637dc0e::t_2953548d1b5c71 70-71
+  s_3c002da637dc0e::t_edcd550dbcbbaa 49
+  s_3c002da637dc0e::t_620f092fbd876b 26-29
+  s_3c002da637dc0e::t_ea0116e5b6d65d 54
+  s_3c002da637dc0e::t_9619a4f77986c8 7
+  s_3c002da637dc0e::t_d0995b35ba72ab 142,144
+  s_3c002da637dc0e::t_a25aff7a4cc196 245
+  s_3c002da637dc0e::t_3a37dbd27b8ac4 15-16
+src/dashboard/apigateway/apigateway/data/skill/references/how-to-call-apis.md
+  s_3c002da637dc0e::t_946f79d4a8f757 3,5,7-9,14,17,21-30,32-35,39,45,48,52,57-58,60,62,64-66,70-72,79,83-91,93
+src/dashboard/apigateway/apigateway/data/skill/templates/SKILL.md.j2
+  s_3c002da637dc0e::t_5f280dfcbb4d9f 16,30,40,50,60-67,86,88-89,96
+  s_3c002da637dc0e::t_578e645950fc00 69
+  s_3c002da637dc0e::t_d4c71b403b6c57 20
+src/dashboard/apigateway/apigateway/data/skill/references/permissions.md
+  s_3c002da637dc0e::t_45d2c987115194 3,5,7,11,15
+src/dashboard/apigateway/apigateway/tests/biz/skill/fixtures/expected/job-plan-run-and-log.md
+  s_3c002da637dc0e::t_7fca0a80307400 11,15,25,36,47,57-64,66,296,298-299,307
+src/dashboard/apigateway/apigateway/data/skill/bundles/bk-apigateway-skill-creator/assets/declaration.yaml
+  s_3c002da637dc0e::t_c40209edc4ac08 28
+  s_3c002da637dc0e::t_07385fe524f913 45
+src/dashboard/apigateway/apigateway/biz/skill/AGENTS.md
+  s_3c002da637dc0e::t_69f6e72361ed10 55-60
+  s_3c002da637dc0e::t_450103a6a1cbfd 267-268
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d46ebd3835baf4ee3b472a42abc733ae1015c1f6",
+  "prompts": {},
+  "sessions": {
+    "s_3c002da637dc0e": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "51232ac2-1630-4c06-b763-29eb1c3b45b3",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

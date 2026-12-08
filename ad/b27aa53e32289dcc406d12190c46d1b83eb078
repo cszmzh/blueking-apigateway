@@ -1,0 +1,48 @@
+src/dashboard/apigateway/apigateway/tests/biz/iam/test_authorization.py
+  s_5d2baa8df7342d::t_12eb8bba2bee20 71-106
+  s_5d2baa8df7342d::t_58a263907c5b13 23,29
+  s_5d2baa8df7342d::t_4913da72bac352 42-50
+src/dashboard/apigateway/apigateway/biz/iam/auth.py
+  s_5d2baa8df7342d::t_527d8c17e08e04 22,34-37
+src/dashboard/apigateway/apigateway/tests/biz/iam/test_auth_cache.py
+  s_5d2baa8df7342d::t_2d636070072c3c 1-76
+src/dashboard/apigateway/apigateway/biz/iam/authorization.py
+  s_5d2baa8df7342d::t_cf457e4c245efe 127-131,133
+  s_5d2baa8df7342d::t_22b6db3a32dfd6 41
+  s_5d2baa8df7342d::t_7e7c1e6db76a33 132
+src/dashboard/apigateway/apigateway/biz/iam/auth_cache.py
+  s_5d2baa8df7342d::t_7f93e4124f7ff5 1-51,53,55-72
+  s_f8eadae1814cc6::t_b977e00c7d240c 52,54
+src/dashboard/apigateway/apigateway/tests/biz/gateway/test_members.py
+  s_5d2baa8df7342d::t_c047149170e80b 497
+  s_5d2baa8df7342d::t_34b03875581be3 538,540
+  s_5d2baa8df7342d::t_5f2f0744f1f560 465-470,472-482,484-496,498-537,539,541-542
+  s_5d2baa8df7342d::t_41ba0ba16a2e0f 40
+  s_5d2baa8df7342d::t_ee484b141538bd 471
+  s_5d2baa8df7342d::t_cad72d4d0ec839 483
+  s_5d2baa8df7342d::t_0e1223eaea967a 26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "adb27aa53e32289dcc406d12190c46d1b83eb078",
+  "prompts": {},
+  "sessions": {
+    "s_5d2baa8df7342d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d42bc49e-7471-4774-8969-413dccfb70e3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    },
+    "s_f8eadae1814cc6": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "334359d3-2ecd-4983-acef-a99ec8a9dcef",
+        "model": "grok-4.7"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

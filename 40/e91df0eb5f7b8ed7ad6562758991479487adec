@@ -1,0 +1,25 @@
+src/dashboard/apigateway/apigateway/tests/biz/iam/test_auth_cache.py
+  s_7d9743bb3d26de::t_4e2721441c60ac 75
+src/dashboard/apigateway/apigateway/tests/biz/iam/test_authorization.py
+  s_7d9743bb3d26de::t_b375490bcaa168 83,92
+  s_7d9743bb3d26de::t_3c96179ef46327 63
+  s_7d9743bb3d26de::t_a528456ad49cfa 75
+src/dashboard/apigateway/apigateway/biz/iam/authorization.py
+  s_7d9743bb3d26de::t_b4926b2d920f46 132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "40e91df0eb5f7b8ed7ad6562758991479487adec",
+  "prompts": {},
+  "sessions": {
+    "s_7d9743bb3d26de": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2a73f9ff-7a3e-4609-b2fe-a388f9e107ee",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

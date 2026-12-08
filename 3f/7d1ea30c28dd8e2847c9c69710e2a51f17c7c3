@@ -1,0 +1,35 @@
+src/dashboard/apigateway/apigateway/apis/v2/sync/views.py
+  s_97d9d26b46aba5::t_ab521e972f1107 45
+src/dashboard/apigateway/apigateway/apis/web/resource_doc/views.py
+  s_97d9d26b46aba5::t_ab521e972f1107 31
+src/dashboard/apigateway/apigateway/tests/biz/resource_doc/impoter/test_parsers.py
+  s_97d9d26b46aba5::t_592611eeaa0801 172-173
+  s_97d9d26b46aba5::t_c43c88ac5526cb 28
+src/dashboard/apigateway/apigateway/biz/resource_doc/exceptions.py
+  s_97d9d26b46aba5::t_ab521e972f1107 18
+src/dashboard/apigateway/apigateway/tests/apis/web/resource_doc/test_views.py
+  s_97d9d26b46aba5::t_ab521e972f1107 25
+src/dashboard/apigateway/apigateway/biz/resource_doc/importer/parsers.py
+  s_97d9d26b46aba5::t_8605170b95af4c 108,118-125,127,130
+  s_97d9d26b46aba5::t_145243fdc641e3 88-89,95-96
+  s_97d9d26b46aba5::t_708b202f269c46 20
+  s_97d9d26b46aba5::t_7f5e5b5c2946fe 28
+src/dashboard/apigateway/apigateway/apis/open/resource_doc/views.py
+  s_97d9d26b46aba5::t_ab521e972f1107 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3f7d1ea30c28dd8e2847c9c69710e2a51f17c7c3",
+  "prompts": {},
+  "sessions": {
+    "s_97d9d26b46aba5": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "3b282e76-38e4-4e13-9aff-68b4deeffde8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

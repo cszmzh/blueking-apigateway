@@ -1,0 +1,19 @@
+src/dashboard/apigateway/apigateway/biz/resource_doc/importer/parsers.py
+  s_97d9d26b46aba5::t_eba5ee41d74c6c 88-89,95-98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e01d75ab8c214ab749d341e6a0a76b379a7bf5b2",
+  "prompts": {},
+  "sessions": {
+    "s_97d9d26b46aba5": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "3b282e76-38e4-4e13-9aff-68b4deeffde8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

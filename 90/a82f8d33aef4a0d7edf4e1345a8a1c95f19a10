@@ -1,0 +1,159 @@
+src/dashboard/apigateway/apigateway/biz/skill/validator.py
+  s_ef94e86f1944b8::t_0db6fd8c02e2dc 137
+  s_ef94e86f1944b8::t_dcc142a3ec646f 225,227-228
+  s_ef94e86f1944b8::t_7effc09cef935a 150-155,157
+  s_ef94e86f1944b8::t_2786f596234c7e 22
+  s_ef94e86f1944b8::t_e89d249729767f 170-171
+  s_ef94e86f1944b8::t_9bf5683db26ac9 20-21,23
+  s_ef94e86f1944b8::t_9bc282a796ecdb 234-236
+  s_ef94e86f1944b8::t_a353c6e7ee0aa7 286-308,310,317-320
+  s_ef94e86f1944b8::t_ac3c91132b94fd 199
+  s_ef94e86f1944b8::t_74fceafac5cd78 62-63,66-67,75
+  s_ef94e86f1944b8::t_d54393a1f4a598 309,311-316
+src/dashboard/apigateway/apigateway/biz/skill/uploader.py
+  s_ef94e86f1944b8::t_baa90c47048f0d 268,276-277
+src/dashboard/apigateway/apigateway/data/skill/bundles/bk-apigateway-skill-creator/SKILL.md
+  s_ef94e86f1944b8::t_54a112a91dc215 66
+  s_ef94e86f1944b8::t_e98363e7b2952c 325-326
+  s_ef94e86f1944b8::t_701cf3bd5e9b5e 270-273
+  s_ef94e86f1944b8::t_6169b2e9f2322e 102,104-108
+  s_ef94e86f1944b8::t_f5145e88864b29 140-142
+  s_ef94e86f1944b8::t_c16b13feb1dc57 151-175
+src/dashboard/apigateway/apigateway/data/skill/bundles/bk-apigateway-skill-creator/assets/declaration.yaml
+  s_ef94e86f1944b8::t_8371e9bda84713 47-48
+  s_ef94e86f1944b8::t_390e7216022723 51-61
+  s_ef94e86f1944b8::t_bba048e1c2763c 24
+src/dashboard/apigateway/apigateway/data/skill/bundles/bk-apigateway-skill-creator/skill.yaml
+  s_ef94e86f1944b8::t_acb6372dc2f925 10,12
+src/dashboard/apigateway/apigateway/biz/skill/declaration.py
+  s_ef94e86f1944b8::t_476f3f39251dfc 501-502
+  s_ef94e86f1944b8::t_0d6cabf8b0608f 431
+  s_ef94e86f1944b8::t_7da1d04b7d3bec 23
+  s_ef94e86f1944b8::t_0d06182a0307e8 520-521
+  s_ef94e86f1944b8::t_61e89a7f5c9459 435-444
+  s_ef94e86f1944b8::t_7e9457274b407f 454-456
+  s_ef94e86f1944b8::t_c5e519a228a8c5 411-430,432-434,445-453,457-480
+  s_ef94e86f1944b8::t_b2c520c6a0dfc2 547-574
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_schema_converter.py
+  s_ef94e86f1944b8::t_047883215241f2 21,27
+  s_ef94e86f1944b8::t_70d0c516ddd2e9 268-270
+  s_ef94e86f1944b8::t_02a19c634036e7 230,232-236,239-240,243-267,271-289
+  s_ef94e86f1944b8::t_74fea3e9f495b3 29,193,211,224,242
+src/dashboard/apigateway/apigateway/biz/skill/AGENTS.md
+  s_ef94e86f1944b8::t_2bf55cac9a8ae2 115-116
+  s_ef94e86f1944b8::t_15a380c37322d7 148-153,155,157-160
+  s_ef94e86f1944b8::t_07b5c79f78fd77 203
+  s_ef94e86f1944b8::t_88f693200e7a6b 113-114,117-123,127-133
+  s_ef94e86f1944b8::t_a9996b0d04243c 196-197
+  s_ef94e86f1944b8::t_b4ef906a6bf82f 183-187,189-190
+  s_ef94e86f1944b8::t_e495a32df1c268 167-168,170-172
+  s_ef94e86f1944b8::t_5aceee09279012 124-126
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_renderer.py
+  s_ef94e86f1944b8::t_8f1ecdf70db86d 27-33
+  s_ef94e86f1944b8::t_c0bae8acbd4c76 387-476
+src/dashboard/apigateway/apigateway/data/skill/references/how-to-call-apis.md
+  s_ef94e86f1944b8::t_9bdbfd9c5ff0b7 69
+  s_ef94e86f1944b8::t_4f116e2232bd44 10
+  s_ef94e86f1944b8::t_c3a0855afbf807 15
+  s_ef94e86f1944b8::t_3a8ce9d3b3e25d 94-104
+src/dashboard/apigateway/apigateway/data/skill/templates/SKILL.md.j2
+  s_ef94e86f1944b8::t_97df21ba89377d 66-77
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_validator.py
+  s_ef94e86f1944b8::t_d91042e34caec4 23
+  s_ef94e86f1944b8::t_9b1ce082e54ecf 160,162-163
+  s_ef94e86f1944b8::t_0dcfc2519c826b 171,174
+  s_ef94e86f1944b8::t_597662adc78eb6 232,234-235,245-247,249-251,253-269
+  s_ef94e86f1944b8::t_ecb2f35280467d 233,236-244,248,252
+  s_ef94e86f1944b8::t_47875408dda271 428-429,441-442,449-450,457,460,476,483,507-508
+  s_ef94e86f1944b8::t_70d0c516ddd2e9 471-473
+  s_ef94e86f1944b8::t_3761c1599fe2b7 417-427,430-440,443-448,451-456,458-459,461-470,474-475,477-482,484-506,509-556
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_resource_loader.py
+  s_ef94e86f1944b8::t_36b9e1f938839d 366-400
+  s_ef94e86f1944b8::t_11dd406936be2e 350-365,401-410,412-466,474,480,482-492
+  s_ef94e86f1944b8::t_a8f1a8a372e149 200,203,210-230
+  s_ef94e86f1944b8::t_df50f52f6192c0 22-27
+  s_ef94e86f1944b8::t_8665f840e385dd 411
+  s_ef94e86f1944b8::t_d23bb225d4adbd 467-473,475-479,481
+src/dashboard/apigateway/apigateway/biz/skill/syncer.py
+  s_ef94e86f1944b8::t_263ff49efcbeb3 194-196
+  s_ef94e86f1944b8::t_2f32f6a2465a3e 180-181,184,186-193
+src/dashboard/apigateway/apigateway/biz/skill/resource_loader.py
+  s_ef94e86f1944b8::t_fa32c886da7c01 128-132
+  s_ef94e86f1944b8::t_046b22e0ae9573 269-274
+  s_ef94e86f1944b8::t_dd22259fb64e5a 20-22,26
+  s_ef94e86f1944b8::t_9f303a0ca88962 74-75
+  s_ef94e86f1944b8::t_8989f8a95f12fb 212-224,226-229,231,236-237
+  s_ef94e86f1944b8::t_d7fae67fe4fb00 363
+  s_ef94e86f1944b8::t_80e64b7886af9c 161,204,207,276
+  s_ef94e86f1944b8::t_d15786db1e7c40 72-73
+  s_ef94e86f1944b8::t_3bcee685d14bc7 70-71
+  s_ef94e86f1944b8::t_d674b6c09a0579 46
+  s_ef94e86f1944b8::t_425399bb2b7e93 225,230,232-235
+  s_ef94e86f1944b8::t_6e8c183b150d41 300,302-304
+  s_ef94e86f1944b8::t_5b20e1273a2644 172-173,175,183,196
+  s_ef94e86f1944b8::t_b2af2b9e613dd2 346-350
+  s_ef94e86f1944b8::t_bafe5f515ea3d0 48
+  s_ef94e86f1944b8::t_eeb316ee050b83 162-165
+  s_ef94e86f1944b8::t_afb16008f6a8e9 140,145,152-153
+  s_ef94e86f1944b8::t_73ba1eaba3cb37 193
+  s_ef94e86f1944b8::t_f2f88da18adb21 166-171,174,176-182,184-192,194-195,197-203,205-206,208-211,239-243,245,247-249,254,256,262,275,278-289
+src/dashboard/apigateway/apigateway/tests/biz/skill/conftest.py
+  s_ef94e86f1944b8::t_747112753dd699 111-131
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_package.py
+  s_ef94e86f1944b8::t_a293afce8bfe6c 225-247
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_declaration.py
+  s_ef94e86f1944b8::t_3a04cb0fda71b2 525-613
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_uploader.py
+  s_ef94e86f1944b8::t_70d0c516ddd2e9 219-221
+  s_ef94e86f1944b8::t_e8c1b4a123d529 208-218,222-236
+  s_ef94e86f1944b8::t_99923e09ab3259 32-33
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_syncer.py
+  s_ef94e86f1944b8::t_4b7a0d3a73ce7f 371-403
+  s_ef94e86f1944b8::t_5d5a5b5b91ccc5 29
+src/dashboard/apigateway/apigateway/locale/en/LC_MESSAGES/django.po
+  s_ef94e86f1944b8::t_1c126d221cf3f0 4125-4127
+  s_ef94e86f1944b8::t_e4b8a5c39ed245 3832,3993-4017,4019-4027
+  s_ef94e86f1944b8::t_595b3586a9dd4c 3833-3860
+  s_ef94e86f1944b8::t_f1ba1e44b3f573 3831
+  s_ef94e86f1944b8::t_ffff1d68909562 4123-4124
+docs/ddd-ubiquitous-language.md
+  s_ef94e86f1944b8::t_3d4f5bde46f6f3 203
+src/dashboard/apigateway/apigateway/biz/skill/schema_converter.py
+  s_ef94e86f1944b8::t_18ec9518311eea 175-176,180,183-191,196-197,205-206
+  s_ef94e86f1944b8::t_8436c8708de381 222-234
+  s_ef94e86f1944b8::t_5dac1454dd5c29 29-32
+  s_ef94e86f1944b8::t_202c3d719f26dc 272-288
+src/dashboard/apigateway/apigateway/tests/biz/skill/static_provider.py
+  s_ef94e86f1944b8::t_e78b99e1d718d4 150-152
+  s_ef94e86f1944b8::t_c2ea8cfc19e141 103-104
+  s_ef94e86f1944b8::t_569d2b55084456 131-136
+  s_ef94e86f1944b8::t_19cf03b34144b7 22,34-35,38-42,44-45,49-50,52,54-56,58,61,63-71
+src/dashboard/apigateway/apigateway/biz/skill/renderer.py
+  s_ef94e86f1944b8::t_202d55a0df17e9 405,413-421,423-425,427
+  s_ef94e86f1944b8::t_a3e2199e586a40 41
+  s_ef94e86f1944b8::t_b453ae086883cd 169-172
+  s_ef94e86f1944b8::t_0ce55d484fb8be 27
+  s_ef94e86f1944b8::t_90173d3d8cc49c 403
+  s_ef94e86f1944b8::t_8cbc8c11687c92 430,433
+  s_ef94e86f1944b8::t_c063ae11980156 431-432,436-438
+  s_ef94e86f1944b8::t_7d941369d40285 333-343,346,349-350
+  s_ef94e86f1944b8::t_20d1f4561f5963 393-394
+  s_ef94e86f1944b8::t_21521f5b8a0c39 402
+  s_ef94e86f1944b8::t_00a782db17224e 362,376-379,381
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "90a82f8d33aef4a0d7edf4e1345a8a1c95f19a10",
+  "prompts": {},
+  "sessions": {
+    "s_ef94e86f1944b8": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "30c4e97b-9088-401d-a5ba-abc0b5d41f23",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

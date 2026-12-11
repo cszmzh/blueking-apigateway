@@ -1,0 +1,94 @@
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_shipped_declarations.py
+  s_5255b857191805::t_7246ac6fcd0ce5 32-41
+  s_5255b857191805::t_7764c5e3fbabdf 56-62,66
+src/dashboard/apigateway/apigateway/biz/skill/AGENTS.md
+  s_5255b857191805::t_52f7fdb788992c 311-317
+src/dashboard/apigateway/apigateway/tests/apps/skill/management/commands/test_sync_platform_skill_declarations.py
+  s_5255b857191805::t_219d4432fe492a 129-143,146-151,153-160,162-164,166-168,175
+src/dashboard/apigateway/apigateway/data/skill/declarations/bcs-workload-pod.yaml
+  s_5255b857191805::t_b60c4fb67fc46b 1-82
+src/dashboard/apigateway/apigateway/data/skill/declarations/bkdata-dataquery-sync.yaml
+  s_5255b857191805::t_4a0599a8637a33 1-117
+src/dashboard/apigateway/apigateway/data/skill/declarations/bkflow-batch-states-detail.yaml
+  s_5255b857191805::t_3d7b4b37febefe 1-70
+src/dashboard/apigateway/apigateway/data/skill/declarations/bkflow-create-track.yaml
+  s_5255b857191805::t_923f0307b893df 1-87
+src/dashboard/apigateway/apigateway/data/skill/declarations/bkflow-operate-track.yaml
+  s_5255b857191805::t_31dcadc1871499 1-76
+src/dashboard/apigateway/apigateway/data/skill/declarations/bkiam-direct-auth.yaml
+  s_5255b857191805::t_480827bdd8c68b 1-278
+src/dashboard/apigateway/apigateway/data/skill/declarations/costops-gpu-usage.yaml
+  s_5255b857191805::t_0cc7fc48c3d587 1-78
+src/dashboard/apigateway/apigateway/data/skill/declarations/devops-app-build-list-status-detail.yaml
+  s_5255b857191805::t_6e8e4be271cf02 1-346
+src/dashboard/apigateway/apigateway/data/skill/declarations/devops-app-build-variables.yaml
+  s_5255b857191805::t_123f733370f8ab 1-204
+src/dashboard/apigateway/apigateway/data/skill/declarations/devops-build-artifact-download.yaml
+  s_5255b857191805::t_ef94a66928b574 1-89
+src/dashboard/apigateway/apigateway/data/skill/declarations/devops-build-list-detail-log.yaml
+  s_5255b857191805::t_e844f44f2578bf 1-319
+src/dashboard/apigateway/apigateway/data/skill/declarations/devops-build-log-download.yaml
+  s_5255b857191805::t_3f44e96fdfb5ee 1-197
+src/dashboard/apigateway/apigateway/data/skill/declarations/devops-codecc-defect-metrics.yaml
+  s_5255b857191805::t_8e477d5b4647cb 1-280
+src/dashboard/apigateway/apigateway/data/skill/declarations/devops-codecc-gongfeng-defect.yaml
+  s_5255b857191805::t_6ff267c7cdb589 1-314
+src/dashboard/apigateway/apigateway/data/skill/declarations/devops-codecc-task-repos.yaml
+  s_5255b857191805::t_10ff7c5f61c9c1 1-158
+src/dashboard/apigateway/apigateway/data/skill/declarations/devops-pipeline-recent-builds.yaml
+  s_5255b857191805::t_529c8324015db6 1-261
+src/dashboard/apigateway/apigateway/data/skill/declarations/devops-v3-build-list-status-detail.yaml
+  s_5255b857191805::t_b5c434d857a4a6 1-275
+src/dashboard/apigateway/apigateway/data/skill/declarations/gse-proc-operate.yaml
+  s_5255b857191805::t_a14d9f9f33f6d7 1-310
+src/dashboard/apigateway/apigateway/data/skill/declarations/iam-group-belong-auth.yaml
+  s_5255b857191805::t_57d0bfbc2adcb3 1-210
+src/dashboard/apigateway/apigateway/data/skill/declarations/iam-policy-query-by-actions.yaml
+  s_5255b857191805::t_6036b4dbacba3d 1-263
+src/dashboard/apigateway/apigateway/data/skill/declarations/itsm4-ticket-list-detail.yaml
+  s_5255b857191805::t_02343d1b7000da 1-316
+src/dashboard/apigateway/apigateway/data/skill/declarations/job-plan-status-batch-log.yaml
+  s_5255b857191805::t_b50cf8ce3b5794 1-369
+src/dashboard/apigateway/apigateway/data/skill/declarations/job-script-status-log.yaml
+  s_5255b857191805::t_f5f42f9900e073 1-496
+src/dashboard/apigateway/apigateway/data/skill/declarations/job-transfer-status-log.yaml
+  s_5255b857191805::t_f3635334ce5f1e 1-538
+src/dashboard/apigateway/apigateway/data/skill/declarations/job-v4-status-object-log.yaml
+  s_5255b857191805::t_ac823966825f03 1-93
+src/dashboard/apigateway/apigateway/data/skill/declarations/monitor-promql-strategy-alert.yaml
+  s_5255b857191805::t_74f2aa95d3c187 1-451
+src/dashboard/apigateway/apigateway/data/skill/declarations/nodeman-install-track.yaml
+  s_5255b857191805::t_9414bf61a637ce 1-83
+src/dashboard/apigateway/apigateway/data/skill/declarations/oncall-incident-post-note.yaml
+  s_5255b857191805::t_fd248f19971960 1-260
+src/dashboard/apigateway/apigateway/data/skill/declarations/paasv3-deploy-track.yaml
+  s_5255b857191805::t_bcbd4d047f975b 1-94
+src/dashboard/apigateway/apigateway/data/skill/declarations/sops-create-start-track.yaml
+  s_5255b857191805::t_eac52b8757d2cb 1-110
+src/dashboard/apigateway/apigateway/data/skill/declarations/sops-node-job-log.yaml
+  s_5255b857191805::t_20f9d9ac816b5e 1-81
+src/dashboard/apigateway/apigateway/data/skill/declarations/sops-task-diagnose.yaml
+  s_5255b857191805::t_419e8677af7ccb 1-96
+src/dashboard/apigateway/apigateway/data/skill/declarations/sops-task-list-batch-status.yaml
+  s_5255b857191805::t_1da1f5a89bad2d 1-90
+src/dashboard/apigateway/apigateway/data/skill/declarations/sops-task-operate.yaml
+  s_5255b857191805::t_b9b681e19ac9c1 1-78
+src/dashboard/apigateway/apigateway/data/skill/declarations/sops-template-recent-tasks.yaml
+  s_5255b857191805::t_ac0c77fb5e869f 1-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d05adf73e6447f539124d6d97b3c3dd23377ad08",
+  "prompts": {},
+  "sessions": {
+    "s_5255b857191805": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "7e2e380b-b00f-40cc-8ac1-3a6ad4fe638f",
+        "model": "grok-4.7"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

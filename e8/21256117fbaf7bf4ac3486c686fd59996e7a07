@@ -1,0 +1,60 @@
+src/dashboard/apigateway/apigateway/biz/skill/uploader.py
+  s_4189495e9940a2::t_747a8cf5fea092 360
+  s_4189495e9940a2::t_7b21b941721870 349-351
+src/dashboard/apigateway/apigateway/locale/en/LC_MESSAGES/django.po
+  s_4189495e9940a2::t_2ab36c626c931f 4169,4175-4178
+  s_4189495e9940a2::t_0835ac42b7c5d6 4168,4170-4171
+  s_4189495e9940a2::t_8f52d7c1c626ea 4249-4252
+  s_4189495e9940a2::t_9c421944ee0ab3 3796-3797
+  s_4189495e9940a2::t_838f5dc030d75e 3937-3938
+  s_4189495e9940a2::t_61cea47838695e 3956,3959,3963,3966,3970,3972
+  s_4189495e9940a2::t_1dbb651b07853b 3764-3765,3769-3771
+src/dashboard/apigateway/apigateway/biz/skill/declaration.py
+  s_4189495e9940a2::t_9557954dc7da70 806
+  s_4189495e9940a2::t_87295d1886d7b5 250-252
+  s_4189495e9940a2::t_0e4a1f30568cf4 165
+  s_4189495e9940a2::t_0409ad22b1ea30 346
+  s_4189495e9940a2::t_c741bc69a29611 777
+  s_4189495e9940a2::t_215ce2100b6297 200
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_validator.py
+  s_4189495e9940a2::t_ed252c2cf79c2e 133
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_bundle.py
+  s_4189495e9940a2::t_6daf0899035f5f 99
+src/dashboard/apigateway/apigateway/biz/skill/refs.py
+  s_4189495e9940a2::t_049c9dd0df49ac 70-72,81,84
+src/dashboard/apigateway/apigateway/tests/apis/v2/open/test_views.py
+  s_4189495e9940a2::t_8e640991e16f6b 2710
+src/dashboard/apigateway/apigateway/data/skill/bundles/bk-apigateway-skill-creator/assets/declaration.yaml
+  s_4189495e9940a2::t_f4ab9228fc7199 23,25
+src/dashboard/apigateway/apigateway/data/skill/bundles/bk-apigateway-skill-creator/SKILL.md
+  s_4189495e9940a2::t_f186dd00fa171c 259
+  s_4189495e9940a2::t_826499a59ef4c9 122
+src/dashboard/apigateway/apigateway/biz/skill/validator.py
+  s_4189495e9940a2::t_61d97eec6c3b4c 221
+src/dashboard/apigateway/apigateway/data/apidocs/en/v2_open_check_skill_declaration.md
+  s_4189495e9940a2::t_dc72f5aab4af00 48,60
+src/dashboard/apigateway/apigateway/data/apidocs/zh/v2_open_check_skill_declaration.md
+  s_4189495e9940a2::t_c39640321e9d37 48,60
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_declaration.py
+  s_4189495e9940a2::t_599d86c1a6a8f6 695
+  s_4189495e9940a2::t_2073e9436eecd7 522
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_uploader.py
+  s_4189495e9940a2::t_2370b8fa8cbbce 193
+  s_4189495e9940a2::t_06d7855d998a23 200-202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e821256117fbaf7bf4ac3486c686fd59996e7a07",
+  "prompts": {},
+  "sessions": {
+    "s_4189495e9940a2": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2c031251-85a3-45f1-a2a9-27c6b21f85d9",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

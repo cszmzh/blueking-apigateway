@@ -1,0 +1,63 @@
+src/dashboard/apigateway/apigateway/tests/apps/permission/test_managers.py
+  s_8179eeabb1bbee::t_1175baab7f9b51 262-277
+src/dashboard/apigateway/apigateway/conf/celery_conf.py
+  s_8179eeabb1bbee::t_99d8bde255085e 99-102
+src/dashboard/apigateway/apigateway/tests/apps/mcp_server/test_managers.py
+  s_8179eeabb1bbee::t_3b7b67fac87a5b 1-56
+src/dashboard/apigateway/apigateway/tests/apps/permission/test_tasks.py
+  s_8179eeabb1bbee::t_8b2d7c5b3096ab 390-399
+  s_8179eeabb1bbee::t_2d66645f1000cc 37
+src/dashboard/apigateway/apigateway/biz/bk_itsm/bk_itsm.py
+  s_8179eeabb1bbee::t_e3467a1d07ebe8 206-211
+  s_8179eeabb1bbee::t_9adad8a16ca4f2 20
+  s_8179eeabb1bbee::t_7ba15eef3a823c 56-58,60-61,74-91
+  s_8179eeabb1bbee::t_732ec331cc7302 228
+  s_8179eeabb1bbee::t_64a7a75bfbfd85 282-287,300-304
+  s_8179eeabb1bbee::t_3ea669d58faf7c 59,97
+  s_8179eeabb1bbee::t_89079d159dd6a6 62-73,106,118-120,122,128-141,150,154-161
+src/dashboard/apigateway/apigateway/apps/permission/models.py
+  s_8179eeabb1bbee::t_b7e49c6bda3e68 201-202
+src/dashboard/apigateway/apigateway/tests/components/test_bkitsm.py
+  s_8179eeabb1bbee::t_ea74fdcb1ab842 34
+  s_8179eeabb1bbee::t_cef470e6a11df8 25,28
+  s_8179eeabb1bbee::t_a85759c9803194 354-398
+src/dashboard/apigateway/apigateway/components/bkitsm.py
+  s_8179eeabb1bbee::t_40431294226ebc 112-137
+  s_8179eeabb1bbee::t_8a657fa2986345 357-389
+  s_8179eeabb1bbee::t_c784289b4b6120 24,33
+  s_8179eeabb1bbee::t_826da039dd1762 34
+src/dashboard/apigateway/apigateway/tests/biz/bk_itsm/test_bk_itsm.py
+  s_8179eeabb1bbee::t_a98958c0e34444 353-466
+src/dashboard/apigateway/apigateway/biz/bk_itsm/__init__.py
+  s_8179eeabb1bbee::t_44de6af609867d 21,26,30
+src/dashboard/apigateway/apigateway/apps/permission/managers.py
+  s_8179eeabb1bbee::t_7cfe03d9e3f259 209-214
+src/dashboard/apigateway/apigateway/apps/mcp_server/managers.py
+  s_8179eeabb1bbee::t_abe9b4957642a5 19,27-28
+  s_8179eeabb1bbee::t_7bae85621ea5a0 72-79
+  s_8179eeabb1bbee::t_91b49b0784c151 29
+src/dashboard/apigateway/apigateway/tests/biz/bk_itsm/test_ticket_sync.py
+  s_8179eeabb1bbee::t_140428469be8a4 1-292
+src/dashboard/apigateway/apigateway/apps/permission/tasks.py
+  s_8179eeabb1bbee::t_719d8e20491331 256-264
+  s_8179eeabb1bbee::t_8e15580119cbef 48-52
+src/dashboard/apigateway/apigateway/biz/bk_itsm/ticket_sync.py
+  s_8179eeabb1bbee::t_1df2dde88babf9 69
+  s_8179eeabb1bbee::t_892b9f2feb2814 1-68,70-164
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2bcc098716df1a885e6baa5933fb55f7964e4ae2",
+  "prompts": {},
+  "sessions": {
+    "s_8179eeabb1bbee": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1b27657f-a319-418d-8669-8ea65fb6f9e5",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+src/dashboard/apigateway/apigateway/conf/default.py
+  s_8071c38aa9493d::t_41ca8cddfd8f2d 690-691
+src/dashboard/apigateway/apigateway/tests/service/test_bk_itsm.py
+  s_8071c38aa9493d::t_acb3a82f629cd5 637-648,652,659,662
+src/dashboard/apigateway/apigateway/service/bk_itsm.py
+  s_8071c38aa9493d::t_f9bbd8f6e07f1f 292-296
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "82d36318a31e0fd286e6f3d6acd3468cebec590b",
+  "prompts": {},
+  "sessions": {
+    "s_8071c38aa9493d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "7c2a3764-f1c8-45f9-89eb-2bda439089a4",
+        "model": "grok-4.7"
+      },
+      "human_author": null
+    }
+  }
+}

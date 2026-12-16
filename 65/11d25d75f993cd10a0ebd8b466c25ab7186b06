@@ -1,0 +1,275 @@
+.github/workflows/dashboard-front.yml
+  s_c3a26e56dda46d::t_f8af877450d7d7 97-99
+src/core-api/pkg/server/router.go
+  s_c3a26e56dda46d::t_d0c7e0310cb564 22,24,39,64-65,67-70
+src/core-api/pkg/server/router_test.go
+  s_c3a26e56dda46d::t_d6a3d531336ec8 28,30,32,37,124-156
+src/dashboard-front/AGENTS.md
+  s_c3a26e56dda46d::t_3657aa3562b8d2 28
+src/dashboard-front/docs/architecture.md
+  s_c3a26e56dda46d::t_658e94fd00e503 307-308
+src/dashboard-front/index.prod.html
+  s_c3a26e56dda46d::t_58684f33e65c57 67-89,102-103,109-115,117-118,123-125,130-149
+src/dashboard-front/package-lock.json
+  s_c3a26e56dda46d::t_f3beb8dad9a7bc 4667,7144
+src/dashboard-front/package.json
+  s_c3a26e56dda46d::t_44a8b5c2bd62e5 31
+src/dashboard-front/scripts/__tests__/check-chunk-cycles.spec.ts
+  s_c3a26e56dda46d::t_f576e7f69e2afd 1-193
+src/dashboard-front/scripts/__tests__/prod-html-preload.spec.ts
+  s_c3a26e56dda46d::t_461242e8cfc450 1-196
+src/dashboard-front/scripts/__tests__/vite-icon-font.spec.ts
+  s_c3a26e56dda46d::t_29b708362f148e 1-110
+src/dashboard-front/scripts/check-chunk-cycles.d.mts
+  s_c3a26e56dda46d::t_262f25378d418f 1-57
+src/dashboard-front/scripts/check-chunk-cycles.mjs
+  s_c3a26e56dda46d::t_4ac276faebbc38 1-205
+src/dashboard-front/scripts/vite-icon-font.d.mts
+  s_c3a26e56dda46d::t_9a98676947a838 1-22
+src/dashboard-front/scripts/vite-icon-font.mjs
+  s_c3a26e56dda46d::t_29b011e8e61908 1-121
+src/dashboard-front/src/components/base/ag-code-editor/async.ts
+  s_c3a26e56dda46d::t_761e4338a96b86 1-26
+src/dashboard-front/src/components/base/ag-table/README.md
+  s_c3a26e56dda46d::t_bd986fb6b9c71d 15,560-564
+src/dashboard-front/src/components/base/ag-table/__tests__/tdesign-locale.spec.ts
+  s_c3a26e56dda46d::t_892a2108352ad0 1-166
+src/dashboard-front/src/components/base/ag-table/tdesign-locale.ts
+  s_c3a26e56dda46d::t_8e168e1c7de633 1-107
+src/dashboard-front/src/components/base/ag-table/use-tdesign-table-adapter.ts
+  s_c3a26e56dda46d::t_fd0d94c5462621 22,62
+src/dashboard-front/src/components/plugin/plugin-manage/config-editor/__tests__/yaml.spec.ts
+  s_c3a26e56dda46d::t_602b82a354b0ea 71-81
+src/dashboard-front/src/components/plugin/plugin-manage/config-editor/yaml.ts
+  s_c3a26e56dda46d::t_7d77fdad4fadd3 19,24,40-41
+src/dashboard-front/src/components/release/publish-event-slider/Index.vue
+  s_c3a26e56dda46d::t_831297900cc8b9 80,98
+src/dashboard-front/src/components/resource-protocol/request-params/components/RequestParamsJsonSlider.vue
+  s_c3a26e56dda46d::t_18aa593f8aac31 111,138
+src/dashboard-front/src/components/resource-protocol/response-params/components/ResponseParamsJsonSlider.vue
+  s_c3a26e56dda46d::t_51e4b849a825a7 90,106
+src/dashboard-front/src/locales/__tests__/locales.spec.ts
+  s_c3a26e56dda46d::t_a5f99b9ee6c7ce 1-57
+src/dashboard-front/src/locales/index.ts
+  s_c3a26e56dda46d::t_aa8ee528134e21 22-61,64-66,71-75,80,83
+src/dashboard-front/src/utils/__tests__/highlight.spec.ts
+  s_c3a26e56dda46d::t_9a6a583025583c 1-53
+src/dashboard-front/src/utils/highlight.ts
+  s_c3a26e56dda46d::t_7229a530d7f22d 19-60,71-74,83-87,90
+src/dashboard-front/src/views/audit-log/detail/Index.vue
+  s_c3a26e56dda46d::t_ade960a256e71d 91
+src/dashboard-front/src/views/basic-info/Index.vue
+  s_c3a26e56dda46d::t_d9162ed0060782 554-557,796
+src/dashboard-front/src/views/home/Index.vue
+  s_c3a26e56dda46d::t_8fdabe78f4e781 52-54,437-438
+src/dashboard-front/src/views/platform-tools/toolbox/components/Base64Decoder.vue
+  s_c3a26e56dda46d::t_e92d67cbd5ca37 105,191
+src/dashboard-front/src/views/platform-tools/toolbox/components/JsonFormat.vue
+  s_c3a26e56dda46d::t_21049b90780c5d 99,135
+src/dashboard-front/src/views/platform-tools/toolbox/components/JwtDecoder.vue
+  s_c3a26e56dda46d::t_3afcc847c45477 86,123
+src/dashboard-front/src/views/platform-tools/toolbox/components/UrlDecoder.vue
+  s_c3a26e56dda46d::t_0668b08b8de932 105,185
+src/dashboard-front/src/views/resource-management/settings/components/TmplExampleSideslider.vue
+  s_c3a26e56dda46d::t_8b1f651ec58c92 30,40
+src/dashboard-front/src/views/resource-management/settings/import/components/ResourcePluginPreviewSlider.vue
+  s_c3a26e56dda46d::t_6c1aab51244ac9 65,98-104
+src/dashboard-front/src/views/stage-management/components/ReleaseProgrammableEvent.vue
+  s_c3a26e56dda46d::t_5d5dfe739d30f2 138,162,286-293
+src/dashboard-front/src/views/stage-management/overview/card-mode/components/StageCardItem.vue
+  s_c3a26e56dda46d::t_c60e791c037d63 191,219-221
+src/dashboard-front/vite.config.ts
+  s_c3a26e56dda46d::t_6cfb1e2ae71a4d 12-16,21-27,44,68-69,72-87,96-173
+src/dashboard-front/vitest.config.ts
+  s_c3a26e56dda46d::t_7636396f5a778e 116-120
+src/dashboard/apigateway/apigateway/account/middlewares.py
+  s_c3a26e56dda46d::t_00a4c591e8779e 31-32,68
+src/dashboard/apigateway/apigateway/apis/open/monitor/serializers.py
+  s_c3a26e56dda46d::t_d2f00ac4b8458a 22-23,29
+src/dashboard/apigateway/apigateway/apis/open/resource/serializers.py
+  s_c3a26e56dda46d::t_6d4304af6f6a20 33-34
+src/dashboard/apigateway/apigateway/apis/open/stage/serializers.py
+  s_c3a26e56dda46d::t_0ccb153951a769 292
+src/dashboard/apigateway/apigateway/apis/v2/inner/serializers.py
+  s_c3a26e56dda46d::t_71c71caa1993f8 65,1004
+src/dashboard/apigateway/apigateway/apis/v2/inner/views.py
+  s_c3a26e56dda46d::t_5bf3185855a364 75,631
+src/dashboard/apigateway/apigateway/apis/v2/open/views.py
+  s_c3a26e56dda46d::t_b0e769d2125238 53,80,299
+src/dashboard/apigateway/apigateway/apis/v2/sync/serializers.py
+  s_c3a26e56dda46d::t_e4999b5910f2b7 464,635-636
+src/dashboard/apigateway/apigateway/apis/validators.py
+  s_c3a26e56dda46d::t_7ee6a53a3f141f 38,209,307-320,378
+src/dashboard/apigateway/apigateway/apis/web/docs/gateway/permission/views.py
+  s_c3a26e56dda46d::t_3fb00596252b77 25,29,63
+src/dashboard/apigateway/apigateway/apis/web/gateway/serializers.py
+  s_c3a26e56dda46d::t_c91f65d100eba0 31,148
+src/dashboard/apigateway/apigateway/apis/web/mcp_server_metrics/serializers.py
+  s_c3a26e56dda46d::t_c425c117b5d734 21,31-44,59-72
+src/dashboard/apigateway/apigateway/apis/web/metrics/serializers.py
+  s_c3a26e56dda46d::t_d74eb59144cbb2 24,37-43,60-66
+src/dashboard/apigateway/apigateway/apis/web/plugin/AGENTS.md
+  s_c3a26e56dda46d::t_1b95324179f97d 12-14,17-18
+src/dashboard/apigateway/apigateway/apis/web/plugin/views.py
+  s_c3a26e56dda46d::t_785888a33600a0 51,135,145,206-211,213-216,218-220,281,383
+src/dashboard/apigateway/apigateway/apis/web/resource/serializers.py
+  s_c3a26e56dda46d::t_1b87df08bcc50c 701,866-867
+src/dashboard/apigateway/apigateway/apis/web/serializers.py
+  s_c3a26e56dda46d::t_55d0d3f4ffc33f 182
+src/dashboard/apigateway/apigateway/biz/backend/connectivity.py
+  s_c3a26e56dda46d::t_aa3f792a80e4dd 6,51,60-69,92,126-127
+src/dashboard/apigateway/apigateway/biz/backend/http_adapter.py
+  s_c3a26e56dda46d::t_9392e18b3b7633 1-57
+src/dashboard/apigateway/apigateway/biz/mcp_server/permission.py
+  s_c3a26e56dda46d::t_c5e8216d7f0782 44,149-151,154-159,176,179
+src/dashboard/apigateway/apigateway/biz/openapi/diff.py
+  s_c3a26e56dda46d::t_686b9a4d946db3 83
+src/dashboard/apigateway/apigateway/biz/openapi/validate.py
+  s_c3a26e56dda46d::t_8845a69a3c2017 20,28,33-37,78,470-473,498,519-522,526-527,543,548-566
+src/dashboard/apigateway/apigateway/biz/permission/__init__.py
+  s_c3a26e56dda46d::t_5184f2d3bfc62b 19
+src/dashboard/apigateway/apigateway/biz/plugin/synchronizers.py
+  s_c3a26e56dda46d::t_81d22a10510cc2 20,25,46-54,78,99
+src/dashboard/apigateway/apigateway/biz/stage/sync.py
+  s_c3a26e56dda46d::t_3db3240b5f0d66 33,186-188,193
+src/dashboard/apigateway/apigateway/common/fields.py
+  s_c3a26e56dda46d::t_e3a49d17c4a1ca 21,23-25,27,30,33-34,60-117
+src/dashboard/apigateway/apigateway/common/security.py
+  s_c3a26e56dda46d::t_25f0ce65bd2ec4 20-21,27-29,32-34,37-39,41-45,47-50,52-54
+src/dashboard/apigateway/apigateway/components/bkpaas.py
+  s_c3a26e56dda46d::t_95f8691a80f5a1 37,282,289
+src/dashboard/apigateway/apigateway/components/http.py
+  s_c3a26e56dda46d::t_cc28e98ec9f222 30-31,76,84,94,164,186,205
+src/dashboard/apigateway/apigateway/conf/default.py
+  s_c3a26e56dda46d::t_93a6189a1a407a 43,607-610,772-774,1026-1027,1096-1104
+src/dashboard/apigateway/apigateway/conf/kms.py
+  s_c3a26e56dda46d::t_77f7fd520a6069 106-112
+src/dashboard/apigateway/apigateway/conf/utils.py
+  s_c3a26e56dda46d::t_faae8259b42453 19,23,242-262,279-280,284-288,321
+src/dashboard/apigateway/apigateway/controller/convertor/service.py
+  s_c3a26e56dda46d::t_09567aa20bf8bf 28,177-178
+src/dashboard/apigateway/apigateway/core/backend_config.py
+  s_c3a26e56dda46d::t_7c7dafdd3c09a8 68-71
+src/dashboard/apigateway/apigateway/data/apidocs/zh/sync_resources.md
+  s_c3a26e56dda46d::t_fb5d2408b41b83 50-59
+src/dashboard/apigateway/apigateway/data/apidocs/zh/v2_sync_resources.md
+  s_c3a26e56dda46d::t_cbc1974716f13b 68-77
+src/dashboard/apigateway/apigateway/data/apidocs/zh/v2_sync_stages.md
+  s_c3a26e56dda46d::t_8f2ec43971ca4a 87
+src/dashboard/apigateway/apigateway/locale/en/LC_MESSAGES/django.po
+  s_c3a26e56dda46d::t_e7f093b2d76987 845-876,3234-3241
+src/dashboard/apigateway/apigateway/service/alert_flow/handlers/app_request.py
+  s_c3a26e56dda46d::t_841614106e0289 22,80,97-98,106,113-114
+src/dashboard/apigateway/apigateway/service/app_tenant.py
+  s_c3a26e56dda46d::t_05e00a2b820865 1-57
+src/dashboard/apigateway/apigateway/service/plugin/__init__.py
+  s_c3a26e56dda46d::t_b8b06ffc1fb8dc 18,109
+src/dashboard/apigateway/apigateway/service/plugin/binding.py
+  s_c3a26e56dda46d::t_49d7bf1ccb17ac 1-47
+src/dashboard/apigateway/apigateway/service/plugin/validator.py
+  s_c3a26e56dda46d::t_09bf14ec93e02a 20,23,31-41,45,54-55,64
+src/dashboard/apigateway/apigateway/service/prometheus/base.py
+  s_c3a26e56dda46d::t_4513bec487e899 19,31,33-35
+src/dashboard/apigateway/apigateway/service/release/validation.py
+  s_c3a26e56dda46d::t_ddd39cafc47f4d 29,121-127,156-157
+src/dashboard/apigateway/apigateway/tests/account/test_middlewares.py
+  s_c3a26e56dda46d::t_4f6e152aee9fa1 38-40,67-73
+src/dashboard/apigateway/apigateway/tests/apis/open/stage/test_serializers.py
+  s_c3a26e56dda46d::t_faac1f938c9df0 188-194
+src/dashboard/apigateway/apigateway/tests/apis/test_resource_sync.py
+  s_c3a26e56dda46d::t_03abe5823d1d64 26,146-172
+src/dashboard/apigateway/apigateway/tests/apis/test_validators.py
+  s_c3a26e56dda46d::t_a13193952033a5 336-350,735-739
+src/dashboard/apigateway/apigateway/tests/apis/v2/inner/test_monitor_views.py
+  s_c3a26e56dda46d::t_7ca0b3d92c65c4 87-92
+src/dashboard/apigateway/apigateway/tests/apis/v2/sync/test_serializers.py
+  s_c3a26e56dda46d::t_4322246b87c2d8 27,255-261
+src/dashboard/apigateway/apigateway/tests/apis/web/backend/test_serializers.py
+  s_c3a26e56dda46d::t_0b03b1f978bc86 94-106
+src/dashboard/apigateway/apigateway/tests/apis/web/backend/test_views.py
+  s_c3a26e56dda46d::t_c76218a2a2107a 520,571
+src/dashboard/apigateway/apigateway/tests/apis/web/docs/gateway/permission/test_views.py
+  s_c3a26e56dda46d::t_cb76a5f0f6cc68 189,231
+src/dashboard/apigateway/apigateway/tests/apis/web/metrics/test_time_range.py
+  s_c3a26e56dda46d::t_255136cf2fdafc 21,28,80-98,105-106,128,130,132,138,140
+src/dashboard/apigateway/apigateway/tests/apis/web/metrics/test_views.py
+  s_c3a26e56dda46d::t_2506f85ca0651c 581-623
+src/dashboard/apigateway/apigateway/tests/apis/web/plugin/test_views.py
+  s_c3a26e56dda46d::t_45e37be41824c8 110,134,353,385-389,859-883
+src/dashboard/apigateway/apigateway/tests/apis/web/resource/test_serializers.py
+  s_c3a26e56dda46d::t_3cb13d2f177bcb 33-34,359-369
+src/dashboard/apigateway/apigateway/tests/apis/web/test_csv_exports.py
+  s_c3a26e56dda46d::t_0dce130c50509a 29,32,59-61,64-71,77-97,100-102,105,119-129,131-132,135
+src/dashboard/apigateway/apigateway/tests/biz/backend/test_connectivity.py
+  s_c3a26e56dda46d::t_60af6da33351b0 4,14,62-65,81,83-88,109-127
+src/dashboard/apigateway/apigateway/tests/biz/backend/test_http_adapter.py
+  s_c3a26e56dda46d::t_b845dd42696a83 1-157
+src/dashboard/apigateway/apigateway/tests/biz/mcp_server/test_permission.py
+  s_c3a26e56dda46d::t_cc586294e0e47e 31-33,268-342
+src/dashboard/apigateway/apigateway/tests/biz/permission/test_application.py
+  s_c3a26e56dda46d::t_cdcce3ba5be25f 24,26
+src/dashboard/apigateway/apigateway/tests/biz/plugin/test_synchronizers.py
+  s_c3a26e56dda46d::t_9ac768fc441339 18-20,26,86-131
+src/dashboard/apigateway/apigateway/tests/biz/resource/importer/test_openapi.py
+  s_c3a26e56dda46d::t_cf3da63dea74dd 22,27,31,41,59,61-83,95,106,1868-1900
+src/dashboard/apigateway/apigateway/tests/biz/resource/importer/test_validate.py
+  s_c3a26e56dda46d::t_dc3fd519d5ff1d 580-610
+src/dashboard/apigateway/apigateway/tests/biz/stage/test_stage.py
+  s_c3a26e56dda46d::t_920388ddf3090c 26,174,200-243
+src/dashboard/apigateway/apigateway/tests/common/test_fields.py
+  s_c3a26e56dda46d::t_86ca6eca4386cf 1-133
+src/dashboard/apigateway/apigateway/tests/common/test_security.py
+  s_c3a26e56dda46d::t_5d2f994f1bf5ed 20,24,30-52
+src/dashboard/apigateway/apigateway/tests/components/test_bkpaas.py
+  s_c3a26e56dda46d::t_fbfc640684363d 19-21,23,30,271-306
+src/dashboard/apigateway/apigateway/tests/conf/test_kms.py
+  s_c3a26e56dda46d::t_c0a29bb3648892 376-393
+src/dashboard/apigateway/apigateway/tests/conf/test_utils.py
+  s_c3a26e56dda46d::t_3f58cc98a5fe61 20-23,30,89-108,112,119-164
+src/dashboard/apigateway/apigateway/tests/controller/convertor/test_service.py
+  s_c3a26e56dda46d::t_146f769cfa516a 149-158
+src/dashboard/apigateway/apigateway/tests/core/test_backend_config.py
+  s_c3a26e56dda46d::t_26f1d273110acc 405-417,421
+src/dashboard/apigateway/apigateway/tests/service/alert_flow/handlers/test_app_request.py
+  s_c3a26e56dda46d::t_70612cd9512bb6 106,111-117,123,129,148-149
+src/dashboard/apigateway/apigateway/tests/service/plugin/test_validators.py
+  s_c3a26e56dda46d::t_0bedee39a5e6ce 53-60
+src/dashboard/apigateway/apigateway/tests/service/prometheus/test_base.py
+  s_c3a26e56dda46d::t_2f8f87b547c0a7 1-30
+src/dashboard/apigateway/apigateway/tests/service/test_app_tenant.py
+  s_c3a26e56dda46d::t_62836edb657645 1-34
+src/dashboard/apigateway/apigateway/utils/crypto.py
+  s_c3a26e56dda46d::t_b3a684c68060ca 21,24-26,28,36-46,141-162
+test-bdd/cases/14-统计报表/01-统计报表.md
+  s_c3a26e56dda46d::t_0f0f2be73e1c7c 33-40
+test-bdd/cases/29-AI网关/01-AI网关模型服务.md
+  s_c3a26e56dda46d::t_05096045176481 52,54-61
+test-bdd/scripts/14-统计报表/01-统计报表.spec.js
+  s_c3a26e56dda46d::t_2cbab5dc9eccf5 5,65-85
+test/cases/dashboard/01-open-api/01-v2-sync/03-sync-stages.bru
+  s_c3a26e56dda46d::t_9788621d18cba7 49-55
+test/cases/dashboard/01-open-api/01-v2-sync/04-sync-resources.bru
+  s_c3a26e56dda46d::t_5b21ed8ab4e96c 33-36
+test/cases/dashboard/03-v2-native/plan.js
+  s_c3a26e56dda46d::t_4fda8719e96584 52-57,60,133-153
+test/sync/smoke/definition.yaml
+  s_c3a26e56dda46d::t_7abc04237dec36 52-53
+test/sync/smoke/resources.yaml
+  s_c3a26e56dda46d::t_f0e8700e36262b 470,608
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6511d25d75f993cd10a0ebd8b466c25ab7186b06",
+  "prompts": {},
+  "sessions": {
+    "s_c3a26e56dda46d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "cc28c08f-8664-40d5-b481-4855680353ce",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

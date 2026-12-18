@@ -1,0 +1,56 @@
+src/dashboard/apigateway/apigateway/tests/apps/permission/test_tasks.py
+  s_fd7d40a01974c0::t_0a64f35dfc9369 24
+  s_fd7d40a01974c0::t_ec2bd62820b589 360,374,408,421,425-442
+  s_fd7d40a01974c0::t_9c879789de055b 40
+  s_fd7d40a01974c0::t_659d75a54b82b6 361-364,366-373,375-407,409-420,422-424,443-444
+src/dashboard/apigateway/apigateway/biz/bk_itsm/approver.py
+  s_fd7d40a01974c0::t_d9e7835afbce39 33
+src/dashboard/apigateway/apigateway/tests/biz/bk_itsm/test_ticket_sync.py
+  s_fd7d40a01974c0::t_d22663df5b063a 162-163
+  s_fd7d40a01974c0::t_8cd3e03c47f285 133-134
+  s_fd7d40a01974c0::t_643a88ae81df02 39
+src/dashboard/apigateway/apigateway/tests/biz/bk_itsm/test_approver.py
+  s_fd7d40a01974c0::t_84f7c0ed0698d6 53-54,56-57
+  s_fd7d40a01974c0::t_450fe244fd4feb 215-222,230-260
+src/dashboard/apigateway/apigateway/tests/biz/bk_itsm/test_bk_itsm.py
+  s_fd7d40a01974c0::t_f19acfc233da01 183-184
+  s_fd7d40a01974c0::t_d0112e497a3722 240-241
+  s_fd7d40a01974c0::t_58b39c9de8d812 39
+  s_fd7d40a01974c0::t_78d318c3212be6 591-596
+src/dashboard/apigateway/apigateway/apps/permission/tasks.py
+  s_fd7d40a01974c0::t_7fb1e997eed926 250,254-258,263-267
+  s_fd7d40a01974c0::t_d5cd61427e1c1f 55
+  s_fd7d40a01974c0::t_33b796b0a29216 29
+  s_fd7d40a01974c0::t_bba2945a94e857 251-253,259-262,268
+src/dashboard/apigateway/apigateway/apps/permission/management/commands/backfill_itsm_approver.py
+  s_fd7d40a01974c0::t_e0b5ba5ddd78ee 115-122,124-127,142,144-147
+  s_fd7d40a01974c0::t_074a2d064119b6 195,197-200
+  s_fd7d40a01974c0::t_f836e64c78249f 21,24,26
+  s_fd7d40a01974c0::t_d6d912bc663cdc 196
+  s_fd7d40a01974c0::t_5253e838598f31 59
+  s_fd7d40a01974c0::t_6a19fe2d3f125a 123,128,132,143
+src/dashboard/apigateway/apigateway/tests/apps/permission/management/commands/test_backfill_itsm_approver.py
+  s_fd7d40a01974c0::t_98c732a8f18a02 24,26,28,46,56-57,85,110,119-120,130,134-171,209,218-219,251,260,277-278,294,299-303,337-344,349-356,370-371,377-380
+  s_fd7d40a01974c0::t_75a81ed17f246b 388
+  s_fd7d40a01974c0::t_c257dacde52c2f 29-31
+  s_fd7d40a01974c0::t_a44b6081306b9e 386-387,389-442
+src/dashboard/apigateway/apigateway/biz/bk_itsm/bk_itsm.py
+  s_fd7d40a01974c0::t_bd9f476b9b7c0e 49-55
+  s_fd7d40a01974c0::t_6a4c5e77901dde 235-240
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0a93c8b457c3fea5662d9a2aa639a0196fd381d6",
+  "prompts": {},
+  "sessions": {
+    "s_fd7d40a01974c0": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "6d8ffd5e-d855-4f52-b604-70fcd5a9b2b4",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

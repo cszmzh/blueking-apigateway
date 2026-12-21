@@ -1,0 +1,33 @@
+src/dashboard/apigateway/apigateway/biz/skill/schema_converter.py
+  s_1dbe964ac1a017::t_2e8df42e8363e4 262,266,274,279,286,290,292,303-304,308-309,330,332-336,340-342
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_schema_converter.py
+  s_1dbe964ac1a017::t_4243c97c54ecf1 382-424,437-441,447-451
+  s_1dbe964ac1a017::t_641ba694cd0caf 442-446
+src/dashboard/apigateway/apigateway/data/apigw-definitions/bk-apigateway-resources.yaml
+  s_1dbe964ac1a017::t_c69abc6a0a0133 2757,2759,2761-2764,2766-2767,2769-2771,2773-2786,2788-2789,2791-2795,2797-2822
+  s_1dbe964ac1a017::t_0b4b9cbd2fc8d8 2638-2680,2683-2703
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_resource_loader.py
+  s_1dbe964ac1a017::t_61a3107727e638 494,497
+  s_1dbe964ac1a017::t_2ee0b84992e14d 495-496,508,512-517
+  s_1dbe964ac1a017::t_641ba694cd0caf 509-511
+src/dashboard/apigateway/apigateway/biz/skill/resource_loader.py
+  s_1dbe964ac1a017::t_bc2d051ae14bfe 72,75
+  s_1dbe964ac1a017::t_0e388c4bfd7e5c 150
+  s_1dbe964ac1a017::t_9c0f68d0d798da 184,216
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b7165f312b81fc9d67257b1dfbafc8ca16a90512",
+  "prompts": {},
+  "sessions": {
+    "s_1dbe964ac1a017": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d31f9114-31fa-4c79-9434-b659633aa41d",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

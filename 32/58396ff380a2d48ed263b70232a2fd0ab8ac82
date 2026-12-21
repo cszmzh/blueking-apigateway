@@ -1,0 +1,30 @@
+test/cases/dashboard/03-v2-native/native-dashboard-mcp-marketplace-categories.bru
+  s_32dfe9758d9fa7::t_7e241373838d9d 1-31
+test/cases/dashboard/03-v2-native/native-dashboard-mcp-marketplace-servers.bru
+  s_32dfe9758d9fa7::t_b380c7a798af5b 1-44
+test/cases/dashboard/03-v2-native/native-dashboard-mcp-marketplace-stages.bru
+  s_32dfe9758d9fa7::t_21c7c0d0bac2b1 1-28,30-32,34-43
+  s_32dfe9758d9fa7::t_7193d962a3702e 29
+  s_32dfe9758d9fa7::t_a320fd6ebcb87b 33
+test/cases/dashboard/03-v2-native/plan.js
+  s_32dfe9758d9fa7::t_eea39ca79ae2df 508,517-518,520,526,530-531
+  s_32dfe9758d9fa7::t_c1c8533b59500b 652-676
+test/cases/dashboard/03-v2-native/requests.js
+  s_32dfe9758d9fa7::t_49aaaf06c18c07 100-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3258396ff380a2d48ed263b70232a2fd0ab8ac82",
+  "prompts": {},
+  "sessions": {
+    "s_32dfe9758d9fa7": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2ce87b77-22e5-4923-8caf-a476a9cc784c",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

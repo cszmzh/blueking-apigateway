@@ -1,0 +1,41 @@
+src/dashboard/apigateway/apigateway/apis/web/mcp_marketplace/urls.py
+  s_32dfe9758d9fa7::t_371d535ee2c7e5 29,35-36
+src/dashboard/apigateway/apigateway/apis/web/mcp_marketplace/views.py
+  s_32dfe9758d9fa7::t_48d70bb98096c7 45,52,82-85
+  s_32dfe9758d9fa7::t_f1d9bb824a047d 57-60,86
+  s_32dfe9758d9fa7::t_0803536b6a754f 364
+  s_32dfe9758d9fa7::t_874e7ac80577c5 346-363,365-370,376-387
+  s_32dfe9758d9fa7::t_cd794c3e2dcd73 371-375
+  s_32dfe9758d9fa7::t_8bce190badcfe7 345
+src/dashboard/apigateway/apigateway/tests/apis/web/mcp_marketplace/test_serializers.py
+  s_32dfe9758d9fa7::t_a18eee07505dd6 25-30
+  s_32dfe9758d9fa7::t_664a5eaad63caf 86-94,96-117
+  s_32dfe9758d9fa7::t_888af613fbe97c 95
+src/dashboard/apigateway/apigateway/tests/apis/web/mcp_marketplace/test_views.py
+  s_32dfe9758d9fa7::t_a32b6f41e7d8eb 468-594
+  s_32dfe9758d9fa7::t_76bc60d89e7320 133-136
+  s_32dfe9758d9fa7::t_16c97237b2673b 1437,1477-1478
+  s_32dfe9758d9fa7::t_1370f9dd9e8097 1663,1672,1686,1689,1697,1702,1710
+  s_32dfe9758d9fa7::t_e5a223e10b9bc7 1364-1436,1438-1476,1479-1662,1664-1671,1673-1685,1687-1688,1690-1696,1698-1701,1703-1709,1711-1714
+  s_32dfe9758d9fa7::t_cd91cc280a0d08 635-638
+src/dashboard/apigateway/apigateway/apis/web/mcp_marketplace/serializers.py
+  s_32dfe9758d9fa7::t_ef418dd0666d8a 34
+  s_32dfe9758d9fa7::t_0665a1054adc30 90,122,126
+  s_32dfe9758d9fa7::t_f218efc9ade582 65-89,91-92,100-102,120,123-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bd87a1aef55c55a2485ac46d4bc60b11ddda21d4",
+  "prompts": {},
+  "sessions": {
+    "s_32dfe9758d9fa7": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2ce87b77-22e5-4923-8caf-a476a9cc784c",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

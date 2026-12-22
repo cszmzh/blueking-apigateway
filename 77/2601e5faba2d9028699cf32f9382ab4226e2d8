@@ -1,0 +1,44 @@
+src/dashboard/apigateway/apigateway/biz/mcp_server/mcp_server.py
+  s_d27adea783eaa1::t_5d2f83521f5e93 533-540,555,571,575-577,584,606
+  s_d27adea783eaa1::t_85b1451ae70477 585-588,593-598
+  s_d27adea783eaa1::t_2e4e87ce70552f 578-583,589-592,599-605,607-610
+src/dashboard/apigateway/apigateway/apps/mcp_server/models.py
+  s_d27adea783eaa1::t_6e0a5af66c776d 310-314
+src/dashboard/apigateway/apigateway/tests/biz/bk_itsm/test_bk_itsm.py
+  s_d27adea783eaa1::t_6ce5dc9a15c9cf 612-797,799-844
+  s_d27adea783eaa1::t_ffa16b351fdbf5 21,30,32,34-39,47-50
+  s_d27adea783eaa1::t_1b07aea8fdab9b 798
+src/dashboard/apigateway/apigateway/apps/mcp_server/migrations/0017_mcpserver_permission_auto_approve_enabled.py
+  s_d27adea783eaa1::t_1e5edd41d9f2de 37-45
+src/dashboard/apigateway/apigateway/biz/bk_itsm/bk_itsm.py
+  s_d27adea783eaa1::t_1436a861d5a87d 26,28,41,43,48
+  s_d27adea783eaa1::t_aea1a8b246f68b 348-349,351-376,394-400
+  s_d27adea783eaa1::t_ebb524d09a7cb2 350
+src/dashboard/apigateway/apigateway/tests/biz/bk_itsm/test_ticket_sync.py
+  s_d27adea783eaa1::t_15e013152804b2 20,29,31,43,45-46
+  s_d27adea783eaa1::t_43d250f656e923 171-298
+src/dashboard/apigateway/apigateway/biz/mcp_server/permission.py
+  s_d27adea783eaa1::t_c99f9a7be3ffaf 262
+  s_d27adea783eaa1::t_70528af3317351 263-270,272,277,286-288
+  s_d27adea783eaa1::t_1a0998348dc883 335,337-338
+  s_d27adea783eaa1::t_f689fc2f45360c 289
+src/dashboard/apigateway/apigateway/tests/biz/mcp_server/test_permission.py
+  s_d27adea783eaa1::t_8b03e1f8fe9cdb 716-724
+  s_d27adea783eaa1::t_9d845d5fb91b45 785,801,803-912
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "772601e5faba2d9028699cf32f9382ab4226e2d8",
+  "prompts": {},
+  "sessions": {
+    "s_d27adea783eaa1": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "458c2889-24e5-4bde-83b2-7f860861dcd9",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

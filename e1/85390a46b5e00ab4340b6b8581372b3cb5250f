@@ -1,0 +1,106 @@
+src/dashboard/apigateway/apigateway/data/skill/declarations/devops-pipeline-build-start.yaml
+  s_5255b857191805::t_c4ebf3c4289d84 4,27-33,69,75,228,230,238,242,246
+  s_5255b857191805::t_2fb47684c86dff 12-13
+  s_5255b857191805::t_c4d61c363523c4 1-3,5-11,14-26,34-68,70-74,76-227,229,231-237,239-241,243-245
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_renderer.py
+  s_5255b857191805::t_910cc22114fce2 443-458
+src/dashboard/apigateway/apigateway/data/skill/declarations/itsm4-ticket-list-detail.yaml
+  s_5255b857191805::t_83c6fe8977cef3 2-3,7,12-13
+  s_5255b857191805::t_c4d61c363523c4 1,4-6,8-11,14-316
+src/dashboard/apigateway/apigateway/data/skill/declarations/sops-template-recent-tasks.yaml
+  s_5255b857191805::t_c4d61c363523c4 1-11,14-86
+  s_5255b857191805::t_80c1f66744602f 12-13
+src/dashboard/apigateway/apigateway/biz/skill/schema_converter.py
+  s_5255b857191805::t_282c36fab12b0b 190-191,193-195,198-200
+  s_5255b857191805::t_829a36e840d262 216
+  s_5255b857191805::t_a33a4f7137481d 31
+  s_5255b857191805::t_92518cefd4237e 205-206
+src/dashboard/apigateway/apigateway/data/skill/declarations/nodeman-install-track.yaml
+  s_5255b857191805::t_f475f5c3680665 2-4,12-13
+  s_5255b857191805::t_6d892bf35a1e01 87-89,91
+  s_5255b857191805::t_c4d61c363523c4 1,5-11,14-19,21-25,30-76,78-82,84-86,90
+  s_5255b857191805::t_1bdd760896ac13 20,26-29,77,83
+src/dashboard/apigateway/apigateway/data/skill/declarations/monitor-alert-list-detail.yaml
+  s_5255b857191805::t_8756ac2846472b 12-13
+  s_5255b857191805::t_c4d61c363523c4 1-11,14-273
+src/dashboard/apigateway/apigateway/data/skill/declarations/job-script-status-log.yaml
+  s_5255b857191805::t_c4d61c363523c4 1-3,5-6,8-11,14-496
+  s_5255b857191805::t_891aa464cd6be1 4,7,12-13
+src/dashboard/apigateway/apigateway/data/skill/declarations/paasv3-deploy-track.yaml
+  s_5255b857191805::t_c4d61c363523c4 1,5-11,14-77,190-206
+  s_5255b857191805::t_32c76a2f67e505 13
+  s_5255b857191805::t_2c9e06ef3e53f3 2-4,12
+  s_5255b857191805::t_1894d096429971 78-189
+src/dashboard/apigateway/apigateway/data/skill/declarations/devops-pipeline-build-artifact-url.yaml
+  s_5255b857191805::t_80c90e114855a8 8,13-14
+  s_5255b857191805::t_c4d61c363523c4 11,33,35-36,60-61,79,86,91-92,102-160,163-164,169,172,174,182
+src/dashboard/apigateway/apigateway/biz/skill/renderer.py
+  s_5255b857191805::t_5ec6ad64c89a43 424
+  s_5255b857191805::t_f67910aebef4d8 353
+src/dashboard/apigateway/apigateway/biz/skill/resource_loader.py
+  s_5255b857191805::t_e8de0866b65997 177
+  s_5255b857191805::t_548b4051a7c9dd 98
+src/dashboard/apigateway/apigateway/biz/skill/AGENTS.md
+  s_5255b857191805::t_9f58fecfd5ac2c 324-326
+  s_5255b857191805::t_ce14d2b1f8626a 318-321
+  s_5255b857191805::t_6763f947ca7725 197-199
+  s_5255b857191805::t_2da63b1bb55ee2 312-313,315-317,322-323,327-329
+src/dashboard/apigateway/apigateway/data/skill/declarations/devops-build-list-detail-log.yaml
+  s_5255b857191805::t_c4d61c363523c4 1-11,14-319
+  s_5255b857191805::t_db1afb57b60d87 12-13
+src/dashboard/apigateway/apigateway/data/skill/declarations/sops-create-and-start.yaml
+  s_5255b857191805::t_cce60f1bcf7ae0 12-13
+  s_5255b857191805::t_c4d61c363523c4 4,10,15,59-66,93-99,102,104,123-124
+src/dashboard/apigateway/apigateway/tests/biz/skill/fixtures/shipped_resources.json
+  s_5255b857191805::t_16c8edeab3df39 10,12-34,36-58,67,69-84,86-100,130-143,157-215,217,225-236,238-260,268-278,280-306,315,317-344,346-368,377,379-395,397-415,424,426-461,463-481,490,492-508,510-528,537,539-555,557-575,584,586-597,599-617,626,628-639,641-655,669-696,698,712-728,730,741,743-765,767-777,788,790-819,821-835,846,848-855,866,868-906,920-931,933-943,954,956-963,972,985,987-1009,1011-1029,1038,1049,1060,1071,1085-1114,1116-1122,1131,1133-1150,1152-1166
+  s_5255b857191805::t_7597597226fa5c 35,85,108,116,216,237,279,345,396,462,509,556,598,640,975,1010,1040,1051,1062,1073
+  s_5255b857191805::t_0d2ca3acafa20e 1-9,11,59-66,68,101-107,109-115,117-129,144-156,218-224,261-267,307-314,316,369-376,378,416-423,425,482-489,491,529-536,538,576-583,585,618-625,627,656-668,697,699-711,729,731-740,742,766,778-787,789,820,836-845,847,856-865,867,907-919,932,944-953,955,964-971,973-974,976-984,986,1030-1037,1039,1041-1048,1050,1052-1059,1061,1063-1070,1072,1074-1084,1115,1123-1130,1132,1151,1167-1169
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_schema_converter.py
+  s_5255b857191805::t_bd8f6c3e08a526 287-308
+  s_5255b857191805::t_7bfc97180347b2 251-252
+src/dashboard/apigateway/apigateway/data/skill/declarations/job-plan-run-and-log.yaml
+  s_5255b857191805::t_9ef03592e45cc3 84-192
+  s_5255b857191805::t_0d4c3cfc2857e3 12-13
+  s_5255b857191805::t_c4d61c363523c4 2-3,10,40,83,193-443,446-447
+src/dashboard/apigateway/apigateway/data/skill/declarations/sops-task-list-and-status.yaml
+  s_5255b857191805::t_6086b1034c1bcf 93-222
+  s_5255b857191805::t_c4d61c363523c4 4,10,15,31-35,39-41,59-64,69,75,77-88,92,225,227,229-231,234,236-237,242,245-247
+  s_5255b857191805::t_ffb55fe13bbae8 13
+  s_5255b857191805::t_f1214695723577 12
+src/dashboard/apigateway/apigateway/tests/biz/skill/static_provider.py
+  s_5255b857191805::t_206d1816849466 50-51
+  s_5255b857191805::t_35e094485bc544 103-105,107-108
+src/dashboard/apigateway/apigateway/data/skill/declarations/job-transfer-status-log.yaml
+  s_5255b857191805::t_c4d61c363523c4 1-3,5-6,8-11,14-538
+  s_5255b857191805::t_bc6c070666ea7f 4,7,12-13
+src/dashboard/apigateway/apigateway/tests/apps/skill/management/commands/test_sync_platform_skill_declarations.py
+  s_5255b857191805::t_ebe986f36e9eaa 152-166
+  s_5255b857191805::t_7d6c9ce7140e44 129-130,132-133,135-139,142,149
+src/dashboard/apigateway/apigateway/data/skill/declarations/cmdb-biz-hosts.yaml
+  s_5255b857191805::t_109251208d06ef 12
+  s_5255b857191805::t_8ea7a40182109a 80-220
+  s_5255b857191805::t_c4d61c363523c4 1-11,14-79,221-240
+  s_5255b857191805::t_88539c8233d2b9 13
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_shipped_declarations.py
+  s_5255b857191805::t_ba5269c4c5c50c 34-46
+  s_5255b857191805::t_8d95e9ff9db649 82,90-95
+  s_5255b857191805::t_bf2489c684578e 70-71
+  s_5255b857191805::t_2032a8279bdd3c 18-19,24,27-28,47-50,53-61,65-69
+  s_5255b857191805::t_22ad7f004e9022 89,96-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e185390a46b5e00ab4340b6b8581372b3cb5250f",
+  "prompts": {},
+  "sessions": {
+    "s_5255b857191805": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "7e2e380b-b00f-40cc-8ac1-3a6ad4fe638f",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

@@ -1,0 +1,125 @@
+src/dashboard-front/docs/coding-style.md
+  s_4189495e9940a2::t_581beac59ada48 37,288,293,296-297,299,301,306,387,424
+src/dashboard-front/eslint.config.ts
+  s_4189495e9940a2::t_2c83c75a60632c 353-357
+src/dashboard-front/scripts/__tests__/eslint-gates.spec.ts
+  s_4189495e9940a2::t_6b4ed0d6a8288e 28,37-43,46,51-55,57-60,148-180
+src/dashboard-front/src/locales/cn.json
+  s_4189495e9940a2::t_ecb4366ad448b4 1569
+src/dashboard-front/src/locales/en.json
+  s_4189495e9940a2::t_80f9847f2f09d9 1569
+src/dashboard-front/src/types/skill.ts
+  s_4189495e9940a2::t_cf3b47581aeecb 80-83,97-100
+src/dashboard-front/src/views/agent/components/AgentMarketHome.vue
+  s_4189495e9940a2::t_3645ccd33784d1 148-151,346-349
+src/dashboard-front/src/views/agent/components/__tests__/market-home-first-load.browser.spec.ts
+  s_4189495e9940a2::t_e8cb700cceec48 16-19,127-130,138-141,166-169
+src/dashboard-front/src/views/agent/mcp-market/Index.vue
+  s_4189495e9940a2::t_2b7a6f9a1e9358 211-214,216-217,219-220,235-238
+src/dashboard-front/src/views/agent/mcp-market/__tests__/mcp-market-first-load.browser.spec.ts
+  s_4189495e9940a2::t_3d047143b0562d 10-13,54-57
+src/dashboard-front/src/views/agent/skill/__tests__/skill-market-banner.browser.spec.ts
+  s_4189495e9940a2::t_95d0ccb071643f 10-13,34-37
+src/dashboard-front/src/views/agent/skill/detail/Index.vue
+  s_4189495e9940a2::t_8e583907188e28 92-95
+src/dashboard-front/src/views/api-docs/Index.vue
+  s_4189495e9940a2::t_58dd159ea8989f 294-295,297-298,300-301,303-306,308-309
+src/dashboard-front/src/views/basic-info/components/EditAPIDoc.vue
+  s_4189495e9940a2::t_b05ad876940801 310-313
+src/dashboard-front/src/views/mcp-server/components/DashboardLineChart.vue
+  s_4189495e9940a2::t_ce3a3bc95f7bc9 340-341,343-346,349-350,354-355,357-360,363-364,434-441,448-451,495-498
+src/dashboard-front/src/views/model-services/components/AddModelService.vue
+  s_4189495e9940a2::t_427129058b4847 21,151-152,170,188,245-249,273-275,278,300-322,334-336,343,350-352,366-370,391-392,395-398,404-433,437,441-444,479-498,500-510,516-525,527-535
+src/dashboard-front/src/views/model-services/components/__tests__/add-model-service.spec.ts
+  s_4189495e9940a2::t_f5b373745834c0 1-434
+src/dashboard-front/src/views/online-debugging/Index.vue
+  s_4189495e9940a2::t_f052ba8a6a9234 80-82,122,138,419-420,469,539,555,566-578,592-594,597-602,604-605,632,652,786-787,803,890-904,906-907,925-928,930-934,937,939-946,949-957,959,969-976,979-980,982-983,985,1003-1006,1008-1017,1019-1035,1037-1049,1053-1059,1061-1062,1064-1067,1071,1073,1075,1077,1079-1081,1084-1086,1088-1101,1103,1105-1106,1108-1111,1189-1190,1196-1197,1203-1204,1210,1240-1246,1248,1250-1251,1253-1254,1260,1285-1291,1295-1302,1304-1307,1309-1323,1325-1341,1344-1349,1351-1386,1388-1391
+src/dashboard-front/src/views/online-debugging/__tests__/debug-context.spec.ts
+  s_4189495e9940a2::t_e5a6b65b441b75 1-583
+src/dashboard-front/src/views/online-debugging/components/EditTable.vue
+  s_4189495e9940a2::t_b5c0604c243ae8 440-442,445
+src/dashboard-front/src/views/online-debugging/components/PayloadBody.vue
+  s_4189495e9940a2::t_9f70473dcccfe2 59,62,65,87,102-103
+src/dashboard-front/src/views/online-debugging/components/PayloadHeaders.vue
+  s_4189495e9940a2::t_4c16042a8fb621 437-438
+src/dashboard-front/src/views/online-debugging/components/PayloadParams.vue
+  s_4189495e9940a2::t_add21764d1f25b 112-113,126
+src/dashboard-front/src/views/online-debugging/components/RequestPayload.vue
+  s_4189495e9940a2::t_a5eff2658f23ea 136-139
+src/dashboard-front/src/views/online-debugging/types.ts
+  s_4189495e9940a2::t_753a515721195c 72-74,76
+src/dashboard-front/src/views/online-debugging/use-online-debugging.ts
+  s_4189495e9940a2::t_eb35d4bf054c5c 20,22,24-25,28-30,34-37,39-61,65
+src/dashboard-front/src/views/online-debugging/utils.ts
+  s_4189495e9940a2::t_b3a547086cab6f 65-72
+src/dashboard-front/src/views/resource-management/components/__tests__/parameter-types.browser.spec.ts
+  s_4189495e9940a2::t_ca0226c3418f42 22-28,30-38,48-58,62-63,67-70,73-93,96-107,114-120
+src/dashboard-front/src/views/resource-management/components/__tests__/parameter-types.spec.ts
+  s_4189495e9940a2::t_6f3e4621f0c88e 32-33,35-38,40-45,47-50,56-73,75-76,88-89,93-99,101-104,106-114,127-128,131-141,143-146,160-179,247-257,267-270,370-377
+src/dashboard-front/src/views/resource-management/components/__tests__/response-schema-json.spec.ts
+  s_4189495e9940a2::t_f074412cff2c60 36-74,81-87,335-338,340-341,344-345,349-350,353-354
+src/dashboard-front/src/views/resource-management/components/__tests__/schema-fields.spec.ts
+  s_4189495e9940a2::t_7ce8736483a932 634-637,641-648
+src/dashboard-front/src/views/resource-management/components/request-params/components/FieldSettingsPopover.vue
+  s_4189495e9940a2::t_68e25b62616a35 532-535
+src/dashboard-front/src/views/resource-management/components/request-params/import-utils.ts
+  s_4189495e9940a2::t_30ec51879e97fa 192-195
+src/dashboard-front/src/views/resource-management/components/request-params/utils.ts
+  s_4189495e9940a2::t_a2665c1182d64d 305-308,311-314
+src/dashboard-front/src/views/resource-management/settings/components/__tests__/delete-resource-confirm-dialog.spec.ts
+  s_4189495e9940a2::t_c637a2612214d4 87-88,90-91,124-125,127-128,150-151,153-154,177-178,180-183,185-186,210-211,213-216,218-221,223-224,248-251,265-268
+src/dashboard-front/src/views/resource-management/settings/edit/__tests__/edit-leave-guard.spec.ts
+  s_4189495e9940a2::t_b5cf389c31c66b 200-201,203-204,206-207,209-212,214-215
+src/dashboard/apigateway/apigateway/biz/openapi/parser.py
+  s_4189495e9940a2::t_f471eafaac7f79 32,67,74-75,423-425,428-443,445-462,524-537
+src/dashboard/apigateway/apigateway/biz/openapi/validate.py
+  s_4189495e9940a2::t_9f0247d8e68ac3 166-179
+src/dashboard/apigateway/apigateway/biz/resource/path_conflicts.py
+  s_4189495e9940a2::t_a65280038cd2b0 24,138
+src/dashboard/apigateway/apigateway/locale/en/LC_MESSAGES/django.po
+  s_4189495e9940a2::t_8620a6fc8e3c3a 2726-2735
+src/dashboard/apigateway/apigateway/tests/apis/v2/sync/test_views.py
+  s_4189495e9940a2::t_8ba575689a6cf8 155-212
+src/dashboard/apigateway/apigateway/tests/apis/web/resource/test_import_changes.py
+  s_4189495e9940a2::t_878b67b53ea1e4 90-118
+src/dashboard/apigateway/apigateway/tests/biz/resource/importer/test_openapi.py
+  s_4189495e9940a2::t_b04089e5a495ce 36,45,47-53,57,59,95,697,752,807,1844-1889
+src/dashboard/apigateway/apigateway/utils/url.py
+  s_4189495e9940a2::t_3ad782183c0894 19-22
+src/mcp-proxy/pkg/infra/proxy/proxy.go
+  s_4189495e9940a2::t_4a8dcd1c010047 602-610,1039-1040,1042,1045,1056,1072,1076-1077,1080,1087,1480
+src/mcp-proxy/pkg/infra/proxy/proxy_test.go
+  s_4189495e9940a2::t_cfd8b1ac99fa46 53,462-520,614-615,1580-1599,1800-1808
+src/mcp-proxy/pkg/infra/proxy/request_payload.go
+  s_4189495e9940a2::t_381b6ae63f26d1 24-25,34-35,38,46-47,62-65,90
+src/mcp-proxy/pkg/infra/proxy/request_payload_test.go
+  s_4189495e9940a2::t_9931c9c2eb2ef4 39,57,76,88
+src/mcp-proxy/pkg/mcp/middleware.go
+  s_4189495e9940a2::t_1b3134d4fdc8f9 144-149
+src/mcp-proxy/pkg/util/mask.go
+  s_4189495e9940a2::t_c47961d738b245 22-23,26-27,29-37,39-40,42-52,60-61
+src/mcp-proxy/pkg/util/mask_test.go
+  s_4189495e9940a2::t_8bef3b6016717e 104-153
+src/mcp-proxy/pkg/util/tool_log_headers.go
+  s_4189495e9940a2::t_739f2b3ff776ee 1-121
+test/cases/dashboard/01-open-api/01-v2-sync/04-sync-resources.bru
+  s_4189495e9940a2::t_547f12052ccc0f 48-62
+test/cases/dashboard/03-v2-native/plan.js
+  s_4189495e9940a2::t_48644189c487f0 260-289
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "38559a5e26998e95ad14f8ee95c2765e090e4bce",
+  "prompts": {},
+  "sessions": {
+    "s_4189495e9940a2": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2c031251-85a3-45f1-a2a9-27c6b21f85d9",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

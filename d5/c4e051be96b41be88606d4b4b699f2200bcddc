@@ -1,0 +1,240 @@
+src/dashboard/apigateway/apigateway/data/skill/bundles/bk-apigateway-skill-creator/SKILL.md
+  s_0a18a87c9d7cb9::t_b0e2a46b28d17b 54
+src/dashboard/apigateway/apigateway/data/skill/references/how-to-call-apis.md
+  s_0a18a87c9d7cb9::t_5373e56c605df5 8
+  s_0a18a87c9d7cb9::t_f25f4e13da5c9d 93-97
+  s_0a18a87c9d7cb9::t_339112113bd6df 90-92
+  s_0a18a87c9d7cb9::t_79be2cf0b27c72 98
+docs/ddd-ubiquitous-language.md
+  s_0a18a87c9d7cb9::t_e73d162cc7c9c1 203
+src/dashboard-front/.oxlintrc.json
+  s_0a18a87c9d7cb9::t_c7bd4ece1ce975 7-8,14-15
+src/dashboard-front/AGENTS.md
+  s_0a18a87c9d7cb9::t_77e4322905d6b4 43,45-47,51,74,76-77,82-88,92-93
+src/dashboard-front/docs/architecture.md
+  s_0a18a87c9d7cb9::t_234ed1d23849d4 18,60,67-68,178,182-183,189,193,196-198
+src/dashboard-front/docs/coding-style.md
+  s_0a18a87c9d7cb9::t_5b1a998f548950 22,24-25,51,194,276,432-433,506,604-617
+src/dashboard-front/eslint.config.ts
+  s_0a18a87c9d7cb9::t_8102ba1dff19c1 38-59,87-105,111-112,146-301,336,414-417,443-485,508-526,531,540-542,557-574,614-661
+src/dashboard-front/package.json
+  s_0a18a87c9d7cb9::t_6080585edf3bb9 29-30,118
+src/dashboard-front/scripts/__tests__/check-conventions.spec.ts
+  s_0a18a87c9d7cb9::t_71af070a77ee1d 1-312
+src/dashboard-front/scripts/__tests__/check-i18n.spec.ts
+  s_0a18a87c9d7cb9::t_9862974b60cbb2 1-162
+src/dashboard-front/scripts/__tests__/eslint-gates.spec.ts
+  s_0a18a87c9d7cb9::t_77b2908fd339d2 1-132
+src/dashboard-front/scripts/__tests__/report-component-reuse.spec.ts
+  s_0a18a87c9d7cb9::t_4c20a98847f394 1-114
+src/dashboard-front/scripts/check-conventions.d.mts
+  s_0a18a87c9d7cb9::t_128ef4ba8215bd 1-52
+src/dashboard-front/scripts/check-conventions.mjs
+  s_0a18a87c9d7cb9::t_37e3f088f3f63b 3,5-11,16-17,22,26-30,41-42,45-46,48-54,57,60-93,96-133,136-155,158-166,169-211,213-219,221,223-225,228-460,462-474,476-481,483-488,490-706,708-733,735,738-741,744-782,784-942,945-975
+src/dashboard-front/scripts/check-i18n.d.mts
+  s_0a18a87c9d7cb9::t_816ab6c9d85c2c 1-54
+src/dashboard-front/scripts/check-i18n.mjs
+  s_0a18a87c9d7cb9::t_03230dfe165097 3,6-7,12-13,16,20-29,251-417,439-443,453-456
+src/dashboard-front/scripts/report-component-reuse.d.mts
+  s_0a18a87c9d7cb9::t_12c7608bc1acf1 1-26
+src/dashboard-front/scripts/report-component-reuse.mjs
+  s_0a18a87c9d7cb9::t_27c4324c1480f2 1-224
+src/dashboard-front/src/components/mcp/trace-view/hooks/index.ts
+  s_0a18a87c9d7cb9::t_b5e30052aab73f 19,23-27,42-46
+src/dashboard-front/src/components/mcp/trace-view/trace-timeline-viewer/index.tsx
+  s_0a18a87c9d7cb9::t_f3e36490a48054 20,71
+src/dashboard-front/src/components/mcp/trace-view/trace-timeline-viewer/list-view/index.tsx
+  s_0a18a87c9d7cb9::t_62acc132185f3d 33
+src/dashboard-front/src/components/mcp/trace-view/trace-timeline-viewer/row-states.ts
+  s_0a18a87c9d7cb9::t_15a5bffd267cef 1-96
+src/dashboard-front/src/components/mcp/trace-view/trace-timeline-viewer/span-bar-row.tsx
+  s_0a18a87c9d7cb9::t_8f0d0ac332ec9a 586,591
+src/dashboard-front/src/components/mcp/trace-view/trace-timeline-viewer/virtualized-trace-view.tsx
+  s_0a18a87c9d7cb9::t_f0e2f715bf53a8 20,25,59
+src/dashboard-front/src/components/plugin/plugin-manage/config-display/Index.vue
+  s_0a18a87c9d7cb9::t_795555f9e0a693 65-66
+src/dashboard-front/src/components/plugin/plugin-manage/config-display/__tests__/index.spec.ts
+  s_0a18a87c9d7cb9::t_8919db3f099187 1-67
+src/dashboard-front/src/components/user/user-selector/Index.vue
+  s_0a18a87c9d7cb9::t_9032b90e79336d 27,63,97-103
+src/dashboard-front/src/components/user/user-selector/__tests__/user-selector.spec.ts
+  s_0a18a87c9d7cb9::t_ebd0be92f3e334 23,29,82-84,100,172-180
+src/dashboard-front/src/constants/index.ts
+  s_0a18a87c9d7cb9::t_a3971c6f0b512d 374-385
+src/dashboard-front/src/hooks/__tests__/use-gateway-display-name-check.spec.ts
+  s_0a18a87c9d7cb9::t_95621692d3f2b5 1-144
+src/dashboard-front/src/hooks/__tests__/use-mcp-config-divide-ratio.spec.ts
+  s_0a18a87c9d7cb9::t_977a84bba8fc99 1-79
+src/dashboard-front/src/locales/cn.json
+  s_0a18a87c9d7cb9::t_d4c68dcb4432b5 3074-3097
+src/dashboard-front/src/locales/en.json
+  s_0a18a87c9d7cb9::t_757d0fc31898e0 3074-3097
+src/dashboard-front/src/main.ts
+  s_0a18a87c9d7cb9::t_35dc93d9332acd 47-48,72-74
+src/dashboard-front/src/router/__tests__/routes-contract.spec.ts
+  s_0a18a87c9d7cb9::t_021b7be17c0a92 1-113
+src/dashboard-front/src/router/audit-route-permissions.ts
+  s_0a18a87c9d7cb9::t_099b49e6eb025b 52,63
+src/dashboard-front/src/router/index.ts
+  s_0a18a87c9d7cb9::t_0bfe5d9557a520 62
+src/dashboard-front/src/services/http/__tests__/env-provider.spec.ts
+  s_0a18a87c9d7cb9::t_8d6f394614cdad 1-44
+src/dashboard-front/src/services/http/__tests__/request.spec.ts
+  s_0a18a87c9d7cb9::t_ce39f7bdc53b39 61,68
+src/dashboard-front/src/services/http/__tests__/response-middleware.spec.ts
+  s_0a18a87c9d7cb9::t_5ee0baf78efd8e 61,65,67
+src/dashboard-front/src/services/http/index.ts
+  s_0a18a87c9d7cb9::t_8bc7f6033c53b2 21
+src/dashboard-front/src/services/http/lib/cancel-token.ts
+  s_0a18a87c9d7cb9::t_b2c701a68ae71f 1-27
+src/dashboard-front/src/services/http/lib/env-provider.ts
+  s_0a18a87c9d7cb9::t_703e26612d8ccd 1-47
+src/dashboard-front/src/services/http/lib/request.ts
+  s_0a18a87c9d7cb9::t_85426cd8286692 27-28,101
+src/dashboard-front/src/services/http/middleware/response.ts
+  s_0a18a87c9d7cb9::t_2bc0c0d00302f1 26,51
+src/dashboard-front/src/stores/__tests__/useGatewayRole.spec.ts
+  s_0a18a87c9d7cb9::t_98bc931707dbe9 178-196
+src/dashboard-front/src/stores/useGatewayRole.ts
+  s_0a18a87c9d7cb9::t_6e7b524ed0b070 143-144,150
+src/dashboard-front/src/utils/__tests__/echarts.spec.ts
+  s_0a18a87c9d7cb9::t_af1794753873b0 1-77
+src/dashboard-front/src/utils/__tests__/skill.spec.ts
+  s_0a18a87c9d7cb9::t_cc2725afa83a76 1-79
+src/dashboard-front/src/utils/skill.ts
+  s_0a18a87c9d7cb9::t_f4bacb10172a1b 1-73
+src/dashboard-front/src/views/agent/components/AgentMarketHome.vue
+  s_0a18a87c9d7cb9::t_db0291d6f4e757 246-248,300-303,308-312,320,341-342,344-345,363,368-377,400-408,411,414,436-437,443,446-450,452-453,458-469,474-476,482
+src/dashboard-front/src/views/agent/components/SkillFiles.vue
+  s_0a18a87c9d7cb9::t_d38eb94b15336b 386-387,393-413,419-420
+src/dashboard-front/src/views/agent/components/SkillVersionTable.vue
+  s_0a18a87c9d7cb9::t_2bfd1b37625ccd 46,74
+src/dashboard-front/src/views/agent/components/__tests__/market-home-first-load.browser.spec.ts
+  s_0a18a87c9d7cb9::t_3e4a1b22bbfda2 1-189
+src/dashboard-front/src/views/agent/hooks/__tests__/use-market-query-filter.spec.ts
+  s_0a18a87c9d7cb9::t_e3e616d55bd98b 1-198
+src/dashboard-front/src/views/agent/hooks/use-market-query-filter.ts
+  s_0a18a87c9d7cb9::t_3d00bbb73d0bae 1-135
+src/dashboard-front/src/views/agent/mcp-market/__tests__/mcp-market-first-load.browser.spec.ts
+  s_0a18a87c9d7cb9::t_ef276a8316cd1c 1-142
+src/dashboard-front/src/views/agent/skill/Index.vue
+  s_0a18a87c9d7cb9::t_b7c769e7d9c347 163-166,177,191,195,197-214,254-260,265,286,325-328,341-342
+src/dashboard-front/src/views/agent/skill/__tests__/skill-market-banner.browser.spec.ts
+  s_0a18a87c9d7cb9::t_101a23cb83dc1f 1-111
+src/dashboard-front/src/views/api-docs/components/ComponentSearcher.vue
+  s_0a18a87c9d7cb9::t_009e05ca733f25 70
+src/dashboard-front/src/views/api-docs/detail/Index.vue
+  s_0a18a87c9d7cb9::t_eacd8908a49d8b 684,714-715,720,724-725,730
+src/dashboard-front/src/views/basic-info/components/EditMember.vue
+  s_0a18a87c9d7cb9::t_f0f0fdb1f75e4e 72,134,174,213,237
+src/dashboard-front/src/views/mcp-server/components/ServerBasicForm.vue
+  s_0a18a87c9d7cb9::t_141659dd6062cd 344,356-361
+src/dashboard-front/src/views/mcp-server/skill/Index.vue
+  s_0a18a87c9d7cb9::t_27083ac6d998b7 44
+src/dashboard-front/src/views/mcp-server/skill/components/UploadSlider.vue
+  s_0a18a87c9d7cb9::t_a3875e40381f67 280-287,424,441,451,467,474
+src/dashboard-front/src/views/operate-data/report/Index.vue
+  s_0a18a87c9d7cb9::t_23035a2901260e 189,419
+src/dashboard-front/src/views/operate-data/utils/__tests__/date-picker-range.spec.ts
+  s_0a18a87c9d7cb9::t_22d7160d543086 19,21,53-75
+src/dashboard-front/src/views/operate-data/utils/date-picker-range.ts
+  s_0a18a87c9d7cb9::t_5e3ef7bf39282c 27,29,49-65
+src/dashboard-front/src/views/permission/apply/Index.vue
+  s_0a18a87c9d7cb9::t_f2800161cb3617 68-70,159,265-271
+src/dashboard-front/src/views/personal-workbench/common/constants.ts
+  s_0a18a87c9d7cb9::t_6efd43cf3f956f 19-29
+src/dashboard-front/src/views/personal-workbench/components/ApplyTable.vue
+  s_0a18a87c9d7cb9::t_3960271245ff0c 113,209,1155
+src/dashboard-front/src/views/personal-workbench/components/Form.vue
+  s_0a18a87c9d7cb9::t_62de5a341e85f9 73-75,94,108-109,135-145
+src/dashboard-front/src/views/resource-management/settings/components/ResourceDetail.vue
+  s_0a18a87c9d7cb9::t_1f0cb4234f8df5 799
+src/dashboard-front/src/views/resource-management/versions/components/ResourceDetail.vue
+  s_0a18a87c9d7cb9::t_da983b6e4e653b 181,536-543
+src/dashboard-front/src/views/resource-management/versions/components/SdkLanguageSelector.vue
+  s_0a18a87c9d7cb9::t_0630c9067f985a 31
+src/dashboard-front/src/views/resource-management/versions/components/VersionList.vue
+  s_0a18a87c9d7cb9::t_303d053d9a37fc 631-640
+src/dashboard-front/src/views/stage-management/overview/components/CreateStage.vue
+  s_0a18a87c9d7cb9::t_124f501ec91e84 835,953,993-1000
+src/dashboard-front/src/views/stage-management/overview/detail-mode/components/ResourceDetails.vue
+  s_0a18a87c9d7cb9::t_72ebce099deb06 74,415-423
+src/dashboard-front/tsconfig.node.json
+  s_0a18a87c9d7cb9::t_05953bd61e0edd 10-11
+src/dashboard-front/vitest.config.ts
+  s_0a18a87c9d7cb9::t_ab7eb2587943d6 145-148
+src/dashboard/apigateway/apigateway/account/middlewares.py
+  s_0a18a87c9d7cb9::t_6352e91486667e 56
+src/dashboard/apigateway/apigateway/biz/resource_doc/importer/parsers.py
+  s_0a18a87c9d7cb9::t_30c841a99a2e02 88-89,95-98
+src/dashboard/apigateway/apigateway/biz/skill/AGENTS.md
+  s_0a18a87c9d7cb9::t_e24ec9231502da 118-146,161-166,168,170-173,180-181,183-185,196-202,204-205,211-212,218
+src/dashboard/apigateway/apigateway/biz/skill/declaration.py
+  s_0a18a87c9d7cb9::t_6ce075d7aec098 23,30,411-567,588-589,607-608,634-661
+src/dashboard/apigateway/apigateway/biz/skill/renderer.py
+  s_0a18a87c9d7cb9::t_3f534809108121 27,41,169-175,336-346,349,352-354,366,380-383,385,397-398,406-407,409,417-425,427-429,431,434-437,440-442
+src/dashboard/apigateway/apigateway/biz/skill/resource_loader.py
+  s_0a18a87c9d7cb9::t_23bc28f87fb9b8 20-23,26,46,48,54-59,75-80,96-100,138-142,150,155-156,162-164,166,172-298,300-304,306,308-310,315-317,323-324,328,331-338,340-351,362,364-366,408-412,425
+src/dashboard/apigateway/apigateway/biz/skill/schema_converter.py
+  s_0a18a87c9d7cb9::t_86bcba3bf2b0e6 29-33,162-163,178-179,183,186-196,200-201,209-211,227-240,278-294
+src/dashboard/apigateway/apigateway/biz/skill/syncer.py
+  s_0a18a87c9d7cb9::t_4c263b42fb2bbb 180-181,184,186-191,195-203
+src/dashboard/apigateway/apigateway/biz/skill/uploader.py
+  s_0a18a87c9d7cb9::t_798942ad2ea041 50,266,268,272,278-295
+src/dashboard/apigateway/apigateway/biz/skill/validator.py
+  s_0a18a87c9d7cb9::t_2ba56832a20486 20-23,50-51,64-65,68-69,77,80,139,152-157,159,172-173,201,227,229-230,236-238,288-323
+src/dashboard/apigateway/apigateway/data/skill/bundles/bk-apigateway-skill-creator/assets/declaration.yaml
+  s_0a18a87c9d7cb9::t_08296a9d8e8ff1 24,47-48,51-61
+src/dashboard/apigateway/apigateway/data/skill/bundles/bk-apigateway-skill-creator/skill.yaml
+  s_0a18a87c9d7cb9::t_77a3fbf9b7ebcb 10,12
+src/dashboard/apigateway/apigateway/data/skill/templates/SKILL.md.j2
+  s_0a18a87c9d7cb9::t_6966d26ef0af36 71-82
+src/dashboard/apigateway/apigateway/locale/en/LC_MESSAGES/django.po
+  s_0a18a87c9d7cb9::t_a5ab8fc1bb32ad 3831-3898,4005-4008,4033,4035-4071,4130-4180,4218-4222
+src/dashboard/apigateway/apigateway/tests/account/test_middlewares.py
+  s_0a18a87c9d7cb9::t_9f4ba0e52db92e 64,75-76
+src/dashboard/apigateway/apigateway/tests/apis/v2/sync/test_views.py
+  s_0a18a87c9d7cb9::t_df39bdd61a88b3 26,28,30,124-154
+src/dashboard/apigateway/apigateway/tests/apis/web/mcp_server_log/test_views.py
+  s_0a18a87c9d7cb9::t_d1eaca470ce546 24,182
+src/dashboard/apigateway/apigateway/tests/biz/resource_doc/impoter/test_parsers.py
+  s_0a18a87c9d7cb9::t_4ce38498c89b06 18-19,23,26,29,131-146,156-163,171-174
+src/dashboard/apigateway/apigateway/tests/biz/skill/conftest.py
+  s_0a18a87c9d7cb9::t_1aa2e74a4d265d 111-131
+src/dashboard/apigateway/apigateway/tests/biz/skill/static_provider.py
+  s_0a18a87c9d7cb9::t_51a112398b9a8f 22,34-35,38-42,44-45,49-50,52,54-56,58,61,63-71,103-104,131-136,150-152
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_declaration.py
+  s_0a18a87c9d7cb9::t_166ab65fa822cf 525-703
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_package.py
+  s_0a18a87c9d7cb9::t_3ff944c6617128 225-247
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_renderer.py
+  s_0a18a87c9d7cb9::t_2d6dee8c4a8224 27-33,387-500
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_resource_loader.py
+  s_0a18a87c9d7cb9::t_94ed787277d489 22-28,39,62,65,142-143,153,202,205,212-232,352-588
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_schema_converter.py
+  s_0a18a87c9d7cb9::t_a76d9fb01bed90 21,27,29,193,211,224,230,232-236,239-240,242-308
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_syncer.py
+  s_0a18a87c9d7cb9::t_62d8c05c3fef8f 29,371-403
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_uploader.py
+  s_0a18a87c9d7cb9::t_20b1f07d2984c9 32-33,206-258
+src/dashboard/apigateway/apigateway/tests/biz/skill/test_validator.py
+  s_0a18a87c9d7cb9::t_c598fc7b9a11f8 23,160,162-163,171,174,232-269,417-556
+test/cases/dashboard/03-v2-native/integrations.js
+  s_0a18a87c9d7cb9::t_5f22b7830d97d6 185,188-191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d5c4e051be96b41be88606d4b4b699f2200bcddc",
+  "prompts": {},
+  "sessions": {
+    "s_0a18a87c9d7cb9": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "da3b9365-af2e-4480-9445-8f0aab9fba68",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

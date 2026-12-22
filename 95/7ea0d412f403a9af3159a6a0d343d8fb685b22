@@ -1,0 +1,19 @@
+src/dashboard/apigateway/apigateway/tests/apps/skill/management/commands/test_sync_platform_skill_declarations.py
+  s_08c8be4c4e8267::t_09db918913eb29 148,164
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "957ea0d412f403a9af3159a6a0d343d8fb685b22",
+  "prompts": {},
+  "sessions": {
+    "s_08c8be4c4e8267": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "710423b8-1b5f-4029-a8ab-3f73446af1ab",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

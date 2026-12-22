@@ -1,0 +1,19 @@
+src/dashboard/apigateway/apigateway/biz/bk_itsm/approver.py
+  s_fb7a443494dad1::t_820cdd4dba46cf 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "00da8e28367d6636d3552195a0cb9e298eb56e6a",
+  "prompts": {},
+  "sessions": {
+    "s_fb7a443494dad1": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "a4498837-f41c-4509-8ab2-d55ef9058661",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

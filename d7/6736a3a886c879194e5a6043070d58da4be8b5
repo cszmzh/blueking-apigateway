@@ -1,0 +1,23 @@
+src/dashboard/apigateway/apigateway/tests/components/test_bkitsm.py
+  s_c3a26e56dda46d::t_99ddf83e08bd05 388-402
+  s_c3a26e56dda46d::t_34a00564f269a0 28
+src/dashboard/apigateway/apigateway/components/bkitsm.py
+  s_c3a26e56dda46d::t_eb2579d98d2505 120
+  s_c3a26e56dda46d::t_9d504066696a32 119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d76736a3a886c879194e5a6043070d58da4be8b5",
+  "prompts": {},
+  "sessions": {
+    "s_c3a26e56dda46d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "cc28c08f-8664-40d5-b481-4855680353ce",
+        "model": "grok-4.7"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

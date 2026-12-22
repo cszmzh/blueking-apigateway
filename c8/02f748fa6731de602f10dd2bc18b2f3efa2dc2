@@ -1,0 +1,29 @@
+src/dashboard/apigateway/apigateway/tests/biz/mcp_server/test_permission.py
+  s_209f6ec6215f9b::t_f14415c6fedfad 862-864,892,895-896,918-1092
+  s_209f6ec6215f9b::t_3dfb40fc41d2cd 26-28
+src/dashboard/apigateway/apigateway/tests/service/test_bk_itsm.py
+  s_209f6ec6215f9b::t_77560c7a54004f 384-423
+src/dashboard/apigateway/apigateway/service/bk_itsm.py
+  s_209f6ec6215f9b::t_792ef329ebf44d 77,86-92,96-97,103-104
+src/dashboard/apigateway/apigateway/biz/mcp_server/permission.py
+  s_209f6ec6215f9b::t_d5132da557166b 324-329,331,334-341
+  s_209f6ec6215f9b::t_06036330308e8f 242-252,263-267
+  s_209f6ec6215f9b::t_eba86da1f91dee 189-190,194-208,212-218
+  s_209f6ec6215f9b::t_47b3d6356436b0 241
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c802f748fa6731de602f10dd2bc18b2f3efa2dc2",
+  "prompts": {},
+  "sessions": {
+    "s_209f6ec6215f9b": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "97c2632c-bc59-4714-ae6f-31ed2f610543",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

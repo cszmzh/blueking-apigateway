@@ -1,0 +1,26 @@
+src/dashboard/apigateway/apigateway/tests/apis/web/personal_workbench/test_views.py
+  s_acbcf6cbfcf262::t_f11e33da297bfb 1624-1674
+src/dashboard/apigateway/apigateway/apis/web/personal_workbench/views.py
+  s_acbcf6cbfcf262::t_e4533c9099b639 444-448
+test-bdd/cases/28-个人工作台/01-我的申请.md
+  s_acbcf6cbfcf262::t_23ae16acc4441d 17
+test-bdd/scripts/28-个人工作台/01-我的申请.spec.js
+  s_acbcf6cbfcf262::t_e7a5cebf0b9807 15-17,22-32
+  s_acbcf6cbfcf262::t_98a2de1a79c4d9 33-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "21fa5747197ee7b1861e61a7e06ea9005e9ad257",
+  "prompts": {},
+  "sessions": {
+    "s_acbcf6cbfcf262": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "7bf71b98-3ac9-4448-b137-713899337fe0",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+test/cases/dashboard/03-v2-native/requests.js
+  s_c8e3a36f35a0ba::t_1b2a9a4ec0ac44 97
+src/dashboard/apigateway/apigateway/biz/mcp_server/permission.py
+  s_d3421bc9d99f44::t_305119224bc95f 188,190,211,274
+  s_d3421bc9d99f44::t_530e27bc8b48c9 240,242-250,252,254,259-260,262-265,267,272-273,275,277,293,295
+  s_d3421bc9d99f44::t_91b39dcc6b5af9 192,195,204,207-208,210,212,237-238,241,251,261,271,278,288,296-297,309
+  s_d3421bc9d99f44::t_a62ce8fa674990 24,220,232
+  s_d3421bc9d99f44::t_d463ac7727ac5a 161,186-187,239,256-258,266,287
+  s_d3421bc9d99f44::t_e87da59385c8c9 160,253
+  s_d3421bc9d99f44::t_2d4e79791045dc 284-285
+src/dashboard/apigateway/apigateway/tests/service/test_bk_itsm.py
+  s_d3421bc9d99f44::t_70c596ba74f689 570-580
+test/cases/dashboard/03-v2-native/plan.js
+  s_d3421bc9d99f44::t_25b627a755b2b2 652
+  s_d3421bc9d99f44::t_d47cab47a053bf 651,653-681
+src/dashboard/apigateway/apigateway/tests/apis/web/mcp_server/test_serializers.py
+  s_a5842c75e6a91c::t_23361248d73739 48
+  s_a5842c75e6a91c::t_cd5f38c9fbcc02 291-309
+src/dashboard/apigateway/apigateway/biz/bk_itsm/bk_itsm.py
+  s_d3421bc9d99f44::t_2f5c4bd04e467c 348
+src/dashboard/apigateway/apigateway/tests/biz/mcp_server/test_permission.py
+  s_d3421bc9d99f44::t_bccdfe3fdde086 557-559,566,569-571,573-582,584,586-590,592-595,597,599-601,604-616,620,622,624-630,632-633,635-643,645-647,652,656-658,677,680-683,686-687
+  s_d3421bc9d99f44::t_7f3d15820e6ea0 617,619,621,661-670,672,674,678
+  s_d3421bc9d99f44::t_570e461f470d9b 259,400,424,452,602-603,623,631,675-676,684-685
+  s_d3421bc9d99f44::t_ed62f3fa90b6b3 648-649
+src/dashboard/apigateway/apigateway/tests/biz/bk_itsm/test_bk_itsm.py
+  s_d3421bc9d99f44::t_b8571ab2a7adf4 30,32
+  s_d3421bc9d99f44::t_d5a47859051b07 356-357
+test/cases/dashboard/03-v2-native/native-dashboard-mcp.bru
+  s_c8e3a36f35a0ba::t_6b64c2a2953bd3 26-29
+src/dashboard/apigateway/apigateway/service/bk_itsm.py
+  s_d3421bc9d99f44::t_35473ab9a75657 77,86,90,126,139,163-164
+src/dashboard/apigateway/apigateway/tests/apis/web/mcp_server/test_views.py
+  s_a5842c75e6a91c::t_aa0fc8d2132c81 664,4115-4123,4125-4126,4136,4144,4147,4152,4154
+test/cases/dashboard/03-v2-native/open-lookup-mcp-server-app-permission-apply-records.bru
+  s_d3421bc9d99f44::t_dd23959027e5a4 28-31
+  s_d3421bc9d99f44::t_19728cfbc7f1f9 32
+src/dashboard/apigateway/apigateway/tests/biz/bk_itsm/test_ticket_sync.py
+  s_d3421bc9d99f44::t_381b47b7e06d34 29
+src/dashboard/apigateway/apigateway/biz/mcp_server/mcp_server.py
+  s_a5842c75e6a91c::t_fe08639f07b3a9 524-530
+test/cases/dashboard/03-v2-native/native-dashboard-update-mcp.bru
+  s_c8e3a36f35a0ba::t_7a5040c25108b8 1-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bf7ced5bd0cc1ce0f9647c3b5b343fd0f668d894",
+  "prompts": {},
+  "sessions": {
+    "s_a5842c75e6a91c": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "71b4f31c-8f75-4b15-b4f1-67f1198c5262",
+        "model": "gpt-6.3-astra-high"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    },
+    "s_c8e3a36f35a0ba": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "51496317-1bb8-47e1-97f7-e4ee17927767",
+        "model": "gpt-6.3-astra-high"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    },
+    "s_d3421bc9d99f44": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "75965f52-9251-4bb2-8b5c-ec86b1ed2bd7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

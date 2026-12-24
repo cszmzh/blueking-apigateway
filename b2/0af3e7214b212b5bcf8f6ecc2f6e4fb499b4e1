@@ -1,0 +1,35 @@
+src/dashboard/apigateway/apigateway/tests/apis/web/mcp_server/test_serializers.py
+  s_f85b01847753dc::t_352c5cdf934708 19,49,863-1059
+src/dashboard/apigateway/apigateway/biz/mcp_server/permission.py
+  s_f85b01847753dc::t_352c5cdf934708 22,30,36-40,44,56-57,63-64,151-153,188-189,191,202,204,206-211,235-261,271,273-276,278-285,290-308,310,319,322-329,340-343,352,360,363,369
+src/dashboard/apigateway/apigateway/apis/web/mcp_server/serializers.py
+  s_f85b01847753dc::t_352c5cdf934708 92-127,309-313,333,372-391,463-466,575-578,615-638,655
+src/dashboard/apigateway/apigateway/biz/mcp_server/mcp_server.py
+  s_f85b01847753dc::t_352c5cdf934708 498-532,541-554,556-570,572-574,637-639
+src/dashboard/apigateway/apigateway/apps/mcp_server/models.py
+  s_f85b01847753dc::t_352c5cdf934708 135-140
+src/dashboard/apigateway/apigateway/tests/apis/web/mcp_server/test_views.py
+  s_f85b01847753dc::t_352c5cdf934708 4111-4260
+src/dashboard/apigateway/apigateway/tests/biz/mcp_server/test_mcp_server.py
+  s_f85b01847753dc::t_352c5cdf934708 1208-1325
+src/dashboard/apigateway/apigateway/tests/biz/mcp_server/test_permission.py
+  s_f85b01847753dc::t_352c5cdf934708 21,26-30,33,36,38,40,398-399,425-426,453-454,483-484,587-715,725-784,786-800,802
+src/dashboard/apigateway/apigateway/apps/mcp_server/migrations/0017_mcpserver_permission_auto_approve_enabled.py
+  s_f85b01847753dc::t_352c5cdf934708 1-36,46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b20af3e7214b212b5bcf8f6ecc2f6e4fb499b4e1",
+  "prompts": {},
+  "sessions": {
+    "s_f85b01847753dc": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "0f06870f-7582-456f-adf7-94d34a2a1c11",
+        "model": "grok-4.7"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

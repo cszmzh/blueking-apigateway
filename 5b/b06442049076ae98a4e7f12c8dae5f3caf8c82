@@ -1,0 +1,69 @@
+src/dashboard/apigateway/apigateway/biz/mcp_server/permission.py
+  s_162ec7f0bb4f22::t_c507c2faf6dc14 42
+  s_162ec7f0bb4f22::t_acb6c515351187 241,252
+src/dashboard/apigateway/apigateway/tests/biz/mcp_server/test_permission.py
+  s_162ec7f0bb4f22::t_d22592c71ae494 398-443
+src/dashboard/apigateway/apigateway/tests/biz/bk_itsm/test_ticket_sync.py
+  s_162ec7f0bb4f22::t_16c4ddb503a832 230,233-234,237-256,265
+  s_162ec7f0bb4f22::t_9ab4ac084810ba 119
+src/dashboard/apigateway/apigateway/tests/biz/bk_itsm/test_approver.py
+  s_162ec7f0bb4f22::t_7c067c9a270b9e 185-187,191-203,206
+  s_162ec7f0bb4f22::t_c3f77704476857 204-205
+  s_162ec7f0bb4f22::t_3390c8a904b0cb 188-190
+  s_162ec7f0bb4f22::t_dcfbb27c8ba6c8 93
+src/dashboard/apigateway/apigateway/biz/permission/manager.py
+  s_162ec7f0bb4f22::t_fee84aa7af18b9 47
+  s_162ec7f0bb4f22::t_afcc600d88d9dc 311,322
+src/dashboard/apigateway/apigateway/biz/personal_workbench/permission.py
+  s_162ec7f0bb4f22::t_602c4dfe21b0c9 277-283
+  s_162ec7f0bb4f22::t_01156588fb84ca 42
+  s_162ec7f0bb4f22::t_1a3f3064d32947 179-184
+src/dashboard/apigateway/apigateway/tests/apps/permission/management/commands/test_backfill_itsm_approver.py
+  s_162ec7f0bb4f22::t_18bc4cedb9143a 360
+src/dashboard/apigateway/apigateway/tests/components/test_bkitsm.py
+  s_162ec7f0bb4f22::t_215e81576a7b29 41,46,51,53-58
+  s_162ec7f0bb4f22::t_a3cd8e80da1e95 487,493
+  s_162ec7f0bb4f22::t_8c273d6033e224 312,317
+  s_162ec7f0bb4f22::t_aa4c35829ec154 349,360,380-385,392
+src/dashboard/apigateway/apigateway/tests/apis/web/personal_workbench/test_views.py
+  s_162ec7f0bb4f22::t_3a853e02b4f25f 1761
+  s_162ec7f0bb4f22::t_0e883de770a98e 1765-1805
+  s_162ec7f0bb4f22::t_9d5315fe3b10c7 2214
+  s_162ec7f0bb4f22::t_5fa9c10ee30841 2219-2252
+src/dashboard/apigateway/apigateway/tests/biz/permission/test_manager.py
+  s_162ec7f0bb4f22::t_8790a3c961ff4b 590-631
+src/dashboard/apigateway/apigateway/biz/bk_itsm/ticket_sync.py
+  s_162ec7f0bb4f22::t_6d0092f760274f 22,27
+  s_162ec7f0bb4f22::t_6bce00c2129cf8 61-82,85-94,105-107,110,112-114,117,119-121
+src/dashboard/apigateway/apigateway/biz/bk_itsm/approver.py
+  s_162ec7f0bb4f22::t_cf66ccf8740f17 23-24,30-31,41,46-50,78-85,89
+src/dashboard/apigateway/apigateway/service/bk_itsm.py
+  s_162ec7f0bb4f22::t_06023a3eac4eb5 30
+  s_162ec7f0bb4f22::t_a151f31d3702df 202,205-210,222
+  s_162ec7f0bb4f22::t_a0c87f6e706ced 127
+src/dashboard/apigateway/apigateway/tests/service/test_bk_itsm.py
+  s_162ec7f0bb4f22::t_6b1377a9e2dd61 107,113
+  s_162ec7f0bb4f22::t_bfc7630cbeeeae 70,78
+src/dashboard/apigateway/apigateway/tests/apps/permission/test_tasks.py
+  s_162ec7f0bb4f22::t_01fd33e01f3adc 471
+src/dashboard/apigateway/apigateway/components/bkitsm.py
+  s_162ec7f0bb4f22::t_ade165bb46a8cc 291,320,328,345,350-355,373,378,390
+  s_162ec7f0bb4f22::t_7b4ca3167bccc6 26-27
+  s_162ec7f0bb4f22::t_5314dd8e7870ba 149,155-156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5bb06442049076ae98a4e7f12c8dae5f3caf8c82",
+  "prompts": {},
+  "sessions": {
+    "s_162ec7f0bb4f22": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "7d65a6f9-6781-4230-b248-509886f2380a",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

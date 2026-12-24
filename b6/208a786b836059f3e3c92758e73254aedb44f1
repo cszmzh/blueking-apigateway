@@ -1,0 +1,32 @@
+src/dashboard/apigateway/apigateway/tests/apis/v2/sync/test_views.py
+  s_aad2419310cb3d::t_23a837dd093a10 2946
+  s_aad2419310cb3d::t_0b91c6ab6c735a 2982,2992,2996
+test/cases/dashboard/03-v2-native/plan.js
+  s_aad2419310cb3d::t_d638c6005137cb 651
+src/dashboard/apigateway/apigateway/apis/v2/sync/views.py
+  s_aad2419310cb3d::t_f97dda67dc74ad 35,37
+src/dashboard/apigateway/apigateway/apis/v2/sync/serializers.py
+  s_aad2419310cb3d::t_5ade8e53abe23a 1046-1048,1058,1060-1067
+src/dashboard/apigateway/apigateway/data/apidocs/zh/v2_sync_list_mcp_servers.md
+  s_aad2419310cb3d::t_84d98124ede4ac 70
+src/dashboard/apigateway/apigateway/tests/apis/v2/test_openapi_contracts.py
+  s_aad2419310cb3d::t_9f19327a3b6b5e 93,104,107
+test/cases/dashboard/03-v2-native/sync-retrieve-mcp-server.bru
+  s_aad2419310cb3d::t_8f3af1829ef0c7 25,36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b6208a786b836059f3e3c92758e73254aedb44f1",
+  "prompts": {},
+  "sessions": {
+    "s_aad2419310cb3d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "94a8fecd-9b65-463a-83f0-ce8a6a13d807",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

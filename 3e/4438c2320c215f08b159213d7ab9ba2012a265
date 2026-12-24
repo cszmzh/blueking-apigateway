@@ -1,0 +1,44 @@
+test/cases/dashboard/03-v2-native/requests.js
+  s_aad2419310cb3d::t_271fbe5148d376 76-77
+src/dashboard/apigateway/apigateway/apis/v2/sync/urls.py
+  s_aad2419310cb3d::t_271fbe5148d376 63-72
+src/dashboard/apigateway/apigateway/apis/v2/sync/views.py
+  s_aad2419310cb3d::t_271fbe5148d376 24,35-36,38,56,62,789-865
+src/dashboard/apigateway/apigateway/data/apidocs/zh/v2_sync_list_mcp_servers.md
+  s_aad2419310cb3d::t_271fbe5148d376 1-77
+src/dashboard/apigateway/apigateway/data/apidocs/zh/v2_sync_retrieve_mcp_server.md
+  s_aad2419310cb3d::t_271fbe5148d376 1-98
+test/cases/dashboard/03-v2-native/sync-list-mcp-servers.bru
+  s_aad2419310cb3d::t_271fbe5148d376 1-44
+src/dashboard/apigateway/apigateway/tests/apis/v2/test_openapi_contracts.py
+  s_aad2419310cb3d::t_271fbe5148d376 20-21,64-108
+  s_aad2419310cb3d::t_805e1f25296f6c 109-110
+test/cases/dashboard/03-v2-native/plan.js
+  s_aad2419310cb3d::t_271fbe5148d376 608-624,651-656
+test/README.md
+  s_aad2419310cb3d::t_0f926b481672f3 152
+src/dashboard/apigateway/apigateway/tests/apis/v2/sync/test_views.py
+  s_aad2419310cb3d::t_271fbe5148d376 21,37,62,2867-3055
+src/dashboard/apigateway/apigateway/apis/v2/sync/serializers.py
+  s_aad2419310cb3d::t_271fbe5148d376 54,1024-1092
+src/dashboard/apigateway/apigateway/data/apigw-definitions/bk-apigateway-resources.yaml
+  s_aad2419310cb3d::t_271fbe5148d376 5767-5915
+test/cases/dashboard/03-v2-native/sync-retrieve-mcp-server.bru
+  s_aad2419310cb3d::t_271fbe5148d376 1-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3e4438c2320c215f08b159213d7ab9ba2012a265",
+  "prompts": {},
+  "sessions": {
+    "s_aad2419310cb3d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "94a8fecd-9b65-463a-83f0-ce8a6a13d807",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

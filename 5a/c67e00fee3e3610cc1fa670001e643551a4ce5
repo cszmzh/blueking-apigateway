@@ -1,0 +1,55 @@
+src/dashboard/apigateway/apigateway/biz/personal_workbench/permission.py
+  s_af8edd1b383761::t_96642c37267ac2 178,277
+  s_af8edd1b383761::t_da3902221a49fa 42
+src/dashboard/apigateway/apigateway/tests/service/test_bk_itsm.py
+  s_af8edd1b383761::t_de0f5ca38dd3ed 33
+  s_af8edd1b383761::t_3eedbfd1f7c56f 45-58
+src/dashboard/apigateway/apigateway/service/bk_itsm.py
+  s_af8edd1b383761::t_886adf764e0b29 46-56
+  s_af8edd1b383761::t_c3e6bc6f5087e0 31
+src/dashboard/apigateway/apigateway/tests/biz/mcp_server/test_permission.py
+  s_af8edd1b383761::t_4318a058e25b49 398
+src/dashboard/apigateway/apigateway/tests/biz/bk_itsm/test_ticket_sync.py
+  s_af8edd1b383761::t_c150e898dee6d7 119
+  s_af8edd1b383761::t_e2cb8d29911847 230,233-234
+  s_af8edd1b383761::t_3c68c8d6e139f9 265
+src/dashboard/apigateway/apigateway/tests/biz/permission/test_manager.py
+  s_af8edd1b383761::t_fbca2d31aeb254 590
+src/dashboard/apigateway/apigateway/tests/apis/web/personal_workbench/test_views.py
+  s_af8edd1b383761::t_e96390ea69d061 1761
+  s_af8edd1b383761::t_2043fff8653d07 2214
+src/dashboard/apigateway/apigateway/biz/bk_itsm/ticket_sync.py
+  s_af8edd1b383761::t_65068dbf734612 28
+  s_af8edd1b383761::t_af610d1007f91b 112,119
+src/dashboard/apigateway/apigateway/tests/apps/permission/management/commands/test_backfill_itsm_approver.py
+  s_af8edd1b383761::t_7b38cc34630d89 360
+src/dashboard/apigateway/apigateway/biz/mcp_server/permission.py
+  s_af8edd1b383761::t_02af4c56d50229 45
+  s_af8edd1b383761::t_4096c138ae02a7 240
+src/dashboard/apigateway/apigateway/tests/apps/permission/test_tasks.py
+  s_af8edd1b383761::t_8fbedda7fb8945 471
+src/dashboard/apigateway/apigateway/biz/permission/manager.py
+  s_af8edd1b383761::t_74af2a29bf1048 310
+  s_af8edd1b383761::t_d5b16f33621971 49
+src/dashboard/apigateway/apigateway/tests/biz/bk_itsm/test_approver.py
+  s_af8edd1b383761::t_6aff50e1f45e1a 93,185
+src/dashboard/apigateway/apigateway/biz/bk_itsm/approver.py
+  s_af8edd1b383761::t_0ec244f4e1aebf 46,84
+  s_af8edd1b383761::t_403e2d545d98e8 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5ac67e00fee3e3610cc1fa670001e643551a4ce5",
+  "prompts": {},
+  "sessions": {
+    "s_af8edd1b383761": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "c448d211-c6dd-4f3d-9317-1a9c3cd5a049",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

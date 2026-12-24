@@ -1,0 +1,56 @@
+src/dashboard/apigateway/apigateway/apis/v2/sync/serializers.py
+  s_b5412fc81dbbf0::t_4477f5fe1cb6ae 54,1014-1024,1026,1037-1039,1041,1046,1068-1082
+  s_b5412fc81dbbf0::t_f70140c4229d3c 1025,1027,1040,1042,1050-1062,1066-1067
+  s_b5412fc81dbbf0::t_81d637a3bcea84 1028-1036,1043-1045,1047-1049,1063-1065
+test/cases/dashboard/03-v2-native/sync-retrieve-mcp-server.bru
+  s_b5412fc81dbbf0::t_e12ffd9dffc1c7 1-41
+src/dashboard/apigateway/apigateway/tests/apis/v2/test_openapi_contracts.py
+  s_b5412fc81dbbf0::t_97cb89b374b771 20-21,64-90,92,106-108
+  s_b5412fc81dbbf0::t_b293006b8bce9a 91,93-103
+  s_b5412fc81dbbf0::t_0306af87dfe1ae 104-105
+  s_b5412fc81dbbf0::t_879b3f0037185a 109-110
+src/dashboard/apigateway/apigateway/data/apidocs/zh/v2_sync_retrieve_mcp_server.md
+  s_b5412fc81dbbf0::t_b9cce6bacdfa77 1-98
+src/dashboard/apigateway/apigateway/data/apigw-definitions/bk-apigateway-resources.yaml
+  s_b5412fc81dbbf0::t_17f1d47250c3f1 5768-5770,5772-5801,5803-5818,5820-5842,5844-5916
+  s_b5412fc81dbbf0::t_705356b8734cfa 5771,5802,5819,5843
+test/cases/dashboard/03-v2-native/sync-list-mcp-servers.bru
+  s_b5412fc81dbbf0::t_d6117a1b760735 30,32-34
+  s_b5412fc81dbbf0::t_8cab07a2b03db1 1-29,31,35-44
+src/dashboard/apigateway/apigateway/tests/apis/v2/sync/test_views.py
+  s_b5412fc81dbbf0::t_de07aabab1901a 21,37,62,2867-2880,2883-2887,2889-2895,2897-2931,2934-2936,2938,2950-3055
+  s_b5412fc81dbbf0::t_f2062c9409fb5f 2932-2933,2937,2939-2949
+  s_b5412fc81dbbf0::t_ce032769d0481a 2881-2882,2888,2896
+src/dashboard/apigateway/apigateway/apis/v2/sync/views.py
+  s_b5412fc81dbbf0::t_55f65effb5319b 24,35-36,38,56,62,789-797,799-813,816-828,830-844,851-865
+  s_b5412fc81dbbf0::t_89384d8c737ddd 798,815,829,845-849
+  s_b5412fc81dbbf0::t_33a37c85a3b526 814
+  s_b5412fc81dbbf0::t_feab38f34abbcf 850
+test/README.md
+  s_b5412fc81dbbf0::t_a545b75e9c9df5 152
+test/cases/dashboard/03-v2-native/requests.js
+  s_b5412fc81dbbf0::t_6fe2d5f6253888 77-78
+src/dashboard/apigateway/apigateway/apis/v2/sync/urls.py
+  s_b5412fc81dbbf0::t_5f4fbad302d910 63-72
+test/cases/dashboard/03-v2-native/plan.js
+  s_b5412fc81dbbf0::t_ccc0b3eec8391f 650-666,693-698
+src/dashboard/apigateway/apigateway/data/apidocs/zh/v2_sync_list_mcp_servers.md
+  s_b5412fc81dbbf0::t_5d2d4fc0c1610d 3,48,72,76
+  s_b5412fc81dbbf0::t_b7f764dbb8135d 1-2,4-47,49-71,73-75,77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "990be53b7d61f92fc34cb2d202cc3283853a1f4d",
+  "prompts": {},
+  "sessions": {
+    "s_b5412fc81dbbf0": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "bb6f1d41-7d04-44d8-87bf-b4ea5ce526c3",
+        "model": "grok-4.7"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    }
+  }
+}

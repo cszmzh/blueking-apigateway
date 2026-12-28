@@ -9,6 +9,7 @@ src/dashboard/apigateway/apigateway/biz/mcp_server_log/constants.py
   s_ec9001990208e8::t_861d6c56c9ff4d 48
 src/mcp-proxy/pkg/middleware/request_handling_test.go
   s_ec9001990208e8::t_87592f39caa39c 97-98
+  s_d5ae6092f0e8fb::t_b8990eadb40abf 116-121,129-134
 src/mcp-proxy/pkg/middleware/logger_test.go
   s_ec9001990208e8::t_adc3978bc48152 23,32,158-182
 src/dashboard/apigateway/apigateway/locale/en/LC_MESSAGES/django.po
@@ -16,6 +17,8 @@ src/dashboard/apigateway/apigateway/locale/en/LC_MESSAGES/django.po
 src/dashboard/apigateway/apigateway/tests/apis/web/mcp_server_log/test_views.py
   s_ec9001990208e8::t_45177213291ef4 31-50,52-57
   s_ec9001990208e8::t_02f14a55f525d8 51
+  s_d5ae6092f0e8fb::t_926f23e583f7b8 58-94
+  s_d5ae6092f0e8fb::t_3709c2fada3ef9 18,20
 src/dashboard/apigateway/apigateway/biz/mcp_server_log/log_search.py
   s_ec9001990208e8::t_2463a5a88b545e 177,187
   s_ec9001990208e8::t_20084dc8eb2d60 308-338
@@ -28,10 +31,13 @@ src/dashboard/apigateway/apigateway/biz/mcp_server_log/__init__.py
   s_ec9001990208e8::t_d63b73cd0c0e0f 25
 src/dashboard/apigateway/apigateway/tests/biz/mcp_server_log/test_chain_query.py
   s_ec9001990208e8::t_ac0a77d36d1a17 28-57,59-70
+  s_d5ae6092f0e8fb::t_6f0e13739ed3dd 58
 src/mcp-proxy/pkg/middleware/logger.go
   s_ec9001990208e8::t_4b941e312c43d5 39-45,57-58,150-151
   s_ec9001990208e8::t_e73a667d9e9b1a 38
   s_ec9001990208e8::t_89544e03c68536 135-136
+src/mcp-proxy/pkg/util/context_test.go
+  s_d5ae6092f0e8fb::t_b8990eadb40abf 369-372
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -39,6 +45,14 @@ src/mcp-proxy/pkg/middleware/logger.go
   "base_commit_sha": "b41cc784a524549fb6afd99302326582a02c6f66",
   "prompts": {},
   "sessions": {
+    "s_d5ae6092f0e8fb": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "97b5027b-4521-456c-a22a-e6729c80762a",
+        "model": "auto-smart"
+      },
+      "human_author": "Zach <cszmzh@gmail.com>"
+    },
     "s_ec9001990208e8": {
       "agent_id": {
         "tool": "cursor",

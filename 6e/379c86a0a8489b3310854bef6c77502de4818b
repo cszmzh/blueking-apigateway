@@ -36,6 +36,8 @@ src/mcp-proxy/pkg/middleware/logger.go
   s_ec9001990208e8::t_89544e03c68536 135-136
 src/mcp-proxy/pkg/util/context_test.go
   s_d5ae6092f0e8fb::t_b8990eadb40abf 369-372
+src/dashboard/apigateway/apigateway/tests/acceptance/mcp_server/test_logs.py
+  s_d5ae6092f0e8fb::t_e1d4c52cce0706 1-58
 ---
 {
   "schema_version": "authorship/3.0.0",
